@@ -1805,14 +1805,14 @@
         "matchCode": "4526852",
         "home": "NK Dugopolje",
         "away": "NK Orijent 1919",
-        "firstHalf": "-",
-        "finalScore": "-",
+        "firstHalf": "0 - 0",
+        "finalScore": "2 - 1",
         "prediction": "Double Chance 1X",
         "ihtimal": "77.62",
         "odds": "1.07",
         "matchCount": "210",
         "matchLink": "4526852",
-        "status": "Pending",
+        "status": "Won",
         "predictedScore": "1-0",
         "predictedScoreText": "17/109",
         "mbs": 3,
@@ -3927,7 +3927,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 79
     },
     {
         "date": "27.11.2026 19:45",
@@ -5097,7 +5097,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "28.11.2026 15:00",
@@ -5247,7 +5247,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 77
     },
     {
         "date": "28.11.2026 15:00",
@@ -7032,7 +7032,7 @@
         "odds": "1.08",
         "matchCount": "28",
         "matchLink": "4541310",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-2",
         "predictedScoreText": "4/28",
         "mbs": 3,
@@ -7062,7 +7062,7 @@
         "odds": "1.20",
         "matchCount": "28",
         "matchLink": "4541310",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-2",
         "predictedScoreText": "4/28",
         "mbs": 3,
@@ -7227,7 +7227,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 83
     },
     {
         "date": "28.11.2026 15:00",
@@ -7767,7 +7767,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "28.11.2026 15:00",
@@ -8967,7 +8967,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 75
     },
     {
         "date": "28.11.2026 15:30",
@@ -9357,7 +9357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "28.11.2026 16:00",
@@ -11610,156 +11610,6 @@
         "aiScore": 88
     },
     {
-        "date": "29.11.2026 04:00",
-        "league": "JAP3",
-        "matchCode": "4488084",
-        "home": "Roasso Kumamoto",
-        "away": "Cerezo Osaka",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "70.95",
-        "odds": "1.14",
-        "matchCount": "148",
-        "matchLink": "4488084",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "30/212",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "28.11.2026 22:19",
-        "patternScore": 70.34,
-        "patternText": "307.348/436.935",
-        "patternInfo": {
-            "m": 78,
-            "s": 18,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 81
-    },
-    {
-        "date": "29.11.2026 04:00",
-        "league": "JAP3",
-        "matchCode": "4488084",
-        "home": "Roasso Kumamoto",
-        "away": "Cerezo Osaka",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "70.95",
-        "odds": "1.16",
-        "matchCount": "148",
-        "matchLink": "4488084",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "30/212",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "28.11.2026 22:19",
-        "patternScore": 69.52,
-        "patternText": "252.021/362.522",
-        "patternInfo": {
-            "m": 56,
-            "s": 10,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 77
-    },
-    {
-        "date": "29.11.2026 04:00",
-        "league": "JAP2",
-        "matchCode": "4487697",
-        "home": "Vanraure Hachinohe",
-        "away": "Fujieda MYFC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 1X",
-        "ihtimal": "72.19",
-        "odds": "1.14",
-        "matchCount": "187",
-        "matchLink": "4487697",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "31/248",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "28.11.2026 22:17",
-        "patternScore": 69.44,
-        "patternText": "256.764/369.739",
-        "patternInfo": {
-            "m": 69,
-            "s": 8,
-            "f": 0,
-            "e": 85,
-            "b": 92.31
-        },
-        "aiScore": 75
-    },
-    {
-        "date": "29.11.2026 04:00",
-        "league": "JAP2",
-        "matchCode": "4487697",
-        "home": "Vanraure Hachinohe",
-        "away": "Fujieda MYFC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "77.01",
-        "odds": "1.08",
-        "matchCount": "187",
-        "matchLink": "4487697",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "31/248",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "28.11.2026 22:17",
-        "patternScore": 69.4,
-        "patternText": "255.096/367.569",
-        "patternInfo": {
-            "m": 78,
-            "s": 6,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 82
-    },
-    {
-        "date": "29.11.2026 04:00",
-        "league": "JAP2",
-        "matchCode": "4487697",
-        "home": "Vanraure Hachinohe",
-        "away": "Fujieda MYFC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "78.07",
-        "odds": "1.07",
-        "matchCount": "187",
-        "matchLink": "4487697",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "31/248",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "28.11.2026 22:17",
-        "patternScore": 70.01,
-        "patternText": "257.042/367.129",
-        "patternInfo": {
-            "m": 76,
-            "s": 10,
-            "f": 0,
-            "e": 85,
-            "b": 94.44
-        },
-        "aiScore": 88
-    },
-    {
         "date": "29.11.2026 05:00",
         "league": "JAP3",
         "matchCode": "4488077",
@@ -11877,7 +11727,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 80
     },
     {
         "date": "29.11.2026 05:00",
@@ -16047,7 +15897,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "29.11.2026 11:30",
@@ -16287,7 +16137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 71
     },
     {
         "date": "29.11.2026 11:30",
@@ -17217,7 +17067,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 83
     },
     {
         "date": "29.11.2026 12:00",
@@ -18237,7 +18087,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 89
     },
     {
         "date": "29.11.2026 13:00",
@@ -19047,7 +18897,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 82
     },
     {
         "date": "29.11.2026 13:00",
@@ -20637,7 +20487,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "29.11.2026 13:30",
@@ -21567,7 +21417,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 80
+        "aiScore": 81
     },
     {
         "date": "29.11.2026 14:00",
@@ -21687,7 +21537,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 77
     },
     {
         "date": "29.11.2026 14:00",
@@ -22137,7 +21987,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 97
+        "aiScore": 98
     },
     {
         "date": "29.11.2026 14:00",
@@ -25017,7 +24867,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 76
     },
     {
         "date": "29.11.2026 15:00",
@@ -25467,7 +25317,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "29.11.2026 15:15",
@@ -26547,7 +26397,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 78
     },
     {
         "date": "29.11.2026 16:00",
@@ -28017,7 +27867,7 @@
             "e": 85,
             "b": 86.36
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "29.11.2026 17:00",
@@ -28077,7 +27927,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 95
     },
     {
         "date": "29.11.2026 17:00",
@@ -28167,7 +28017,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "29.11.2026 17:00",
@@ -31467,7 +31317,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 96
+        "aiScore": 97
     },
     {
         "date": "29.11.2026 20:00",
@@ -36987,7 +36837,7 @@
             "e": 85,
             "b": 85.0
         },
-        "aiScore": 68
+        "aiScore": 69
     },
     {
         "date": "29.11.2026 11:00",
@@ -37377,7 +37227,7 @@
             "e": 85,
             "b": 85.96
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "29.11.2026 16:00",
@@ -37497,7 +37347,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "29.11.2026 16:30",
@@ -38757,7 +38607,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 58
+        "aiScore": 57
     },
     {
         "date": "27.11.2026 17:30",
@@ -41157,7 +41007,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 56
     },
     {
         "date": "29.11.2026 13:00",
@@ -41518,246 +41368,6 @@
             "b": 88.0
         },
         "aiScore": 66
-    },
-    {
-        "date": "27.11.2026 16:30",
-        "league": "BUL1",
-        "matchCode": "4476066",
-        "home": "Lokomotiv Sofia",
-        "away": "FC Slavia Sofia",
-        "firstHalf": "0 - 0",
-        "finalScore": "0 - 0",
-        "prediction": "Double Chance 12",
-        "ihtimal": "74.16",
-        "odds": "1.13",
-        "matchCount": "178",
-        "matchLink": "4476066",
-        "status": "Lost",
-        "predictedScore": "1-0",
-        "predictedScoreText": "26/178",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.11.2026 15:07",
-        "patternScore": 70.23,
-        "patternText": "308.551/439.353",
-        "patternInfo": {
-            "m": 64,
-            "s": 6,
-            "f": 4,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 73
-    },
-    {
-        "date": "27.11.2026 16:30",
-        "league": "BUL1",
-        "matchCode": "4476066",
-        "home": "Lokomotiv Sofia",
-        "away": "FC Slavia Sofia",
-        "firstHalf": "0 - 0",
-        "finalScore": "0 - 0",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "83.71",
-        "odds": "1.06",
-        "matchCount": "178",
-        "matchLink": "4476066",
-        "status": "Won",
-        "predictedScore": "1-0",
-        "predictedScoreText": "26/178",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.11.2026 15:07",
-        "patternScore": 71.13,
-        "patternText": "168.874/237.403",
-        "patternInfo": {
-            "m": 54,
-            "s": 12,
-            "f": 4,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 99
-    },
-    {
-        "date": "27.11.2026 16:30",
-        "league": "BUL1",
-        "matchCode": "4476066",
-        "home": "Lokomotiv Sofia",
-        "away": "FC Slavia Sofia",
-        "firstHalf": "0 - 0",
-        "finalScore": "0 - 0",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "72.47",
-        "odds": "1.21",
-        "matchCount": "178",
-        "matchLink": "4476066",
-        "status": "Won",
-        "predictedScore": "1-0",
-        "predictedScoreText": "26/178",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.11.2026 15:07",
-        "patternScore": 68.07,
-        "patternText": "241.559/354.851",
-        "patternInfo": {
-            "m": 57,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 92.31
-        },
-        "aiScore": 59
-    },
-    {
-        "date": "27.11.2026 16:30",
-        "league": "POL2",
-        "matchCode": "4486589",
-        "home": "Stal Stalowa Wola",
-        "away": "Legia Warsaw",
-        "firstHalf": "0 - 2",
-        "finalScore": "3 - 2",
-        "prediction": "Double Chance 12",
-        "ihtimal": "74.85",
-        "odds": "1.09",
-        "matchCount": "167",
-        "matchLink": "4486589",
-        "status": "Won",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.11.2026 15:07",
-        "patternScore": 70.82,
-        "patternText": "324.836/458.696",
-        "patternInfo": {
-            "m": 71,
-            "s": 6,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 85
-    },
-    {
-        "date": "27.11.2026 16:30",
-        "league": "POL2",
-        "matchCode": "4486589",
-        "home": "Stal Stalowa Wola",
-        "away": "Legia Warsaw",
-        "firstHalf": "0 - 2",
-        "finalScore": "3 - 2",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "71.86",
-        "odds": "1.12",
-        "matchCount": "167",
-        "matchLink": "4486589",
-        "status": "Lost",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.11.2026 15:07",
-        "patternScore": 69.7,
-        "patternText": "258.756/371.225",
-        "patternInfo": {
-            "m": 72,
-            "s": 5,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 70
-    },
-    {
-        "date": "27.11.2026 16:30",
-        "league": "ÜRD",
-        "matchCode": "4571294",
-        "home": "Al Wehdat",
-        "away": "Doqarah",
-        "firstHalf": "1 - 0",
-        "finalScore": "2 - 0",
-        "prediction": "Match Result 1",
-        "ihtimal": "70.0",
-        "odds": "1.39",
-        "matchCount": "40",
-        "matchLink": "4571294",
-        "status": "Won",
-        "predictedScore": "1-0",
-        "predictedScoreText": "10/40",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.11.2026 15:08",
-        "patternScore": 68.21,
-        "patternText": "226.288/331.755",
-        "patternInfo": {
-            "m": 55,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 90.91
-        },
-        "aiScore": 56
-    },
-    {
-        "date": "27.11.2026 16:30",
-        "league": "ÜRD",
-        "matchCode": "4571294",
-        "home": "Al Wehdat",
-        "away": "Doqarah",
-        "firstHalf": "1 - 0",
-        "finalScore": "2 - 0",
-        "prediction": "Double Chance 12",
-        "ihtimal": "80.0",
-        "odds": "1.09",
-        "matchCount": "40",
-        "matchLink": "4571294",
-        "status": "Won",
-        "predictedScore": "1-0",
-        "predictedScoreText": "10/40",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.11.2026 15:08",
-        "patternScore": 71.86,
-        "patternText": "225.860/314.321",
-        "patternInfo": {
-            "m": 69,
-            "s": 7,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 93
-    },
-    {
-        "date": "27.11.2026 16:30",
-        "league": "ÜRD",
-        "matchCode": "4571294",
-        "home": "Al Wehdat",
-        "away": "Doqarah",
-        "firstHalf": "1 - 0",
-        "finalScore": "2 - 0",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "75.0",
-        "odds": "1.38",
-        "matchCount": "40",
-        "matchLink": "4571294",
-        "status": "Lost",
-        "predictedScore": "1-0",
-        "predictedScoreText": "10/40",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.11.2026 15:08",
-        "patternScore": 68.75,
-        "patternText": "237.080/344.819",
-        "patternInfo": {
-            "m": 52,
-            "s": 4,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 62
     },
     {
         "date": "27.11.2026 21:00",
@@ -42747,7 +42357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 96
     },
     {
         "date": "27.11.2026 17:30",
@@ -43497,7 +43107,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 86
     },
     {
         "date": "27.11.2026 19:30",
@@ -45387,7 +44997,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 98
+        "aiScore": 99
     },
     {
         "date": "27.11.2026 19:00",
@@ -45597,7 +45207,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 80
     },
     {
         "date": "27.11.2026 19:00",
@@ -46707,7 +46317,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 80
     },
     {
         "date": "27.11.2026 19:45",
@@ -48208,66 +47818,6 @@
             "b": 86.67
         },
         "aiScore": 67
-    },
-    {
-        "date": "29.11.2026 04:00",
-        "league": "JAPF",
-        "matchCode": "4536445",
-        "home": "J-Lease Fc",
-        "away": "Maruyasu Indust",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "72.7",
-        "odds": "1.14",
-        "matchCount": "348",
-        "matchLink": "4536445",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "28/231",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "28.11.2026 22:16",
-        "patternScore": 70.23,
-        "patternText": "302.134/430.176",
-        "patternInfo": {
-            "m": 63,
-            "s": 5,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 71
-    },
-    {
-        "date": "29.11.2026 04:00",
-        "league": "JAPF",
-        "matchCode": "4536445",
-        "home": "J-Lease Fc",
-        "away": "Maruyasu Indust",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "76.15",
-        "odds": "1.08",
-        "matchCount": "348",
-        "matchLink": "4536445",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "28/231",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "28.11.2026 22:16",
-        "patternScore": 69.99,
-        "patternText": "258.776/369.740",
-        "patternInfo": {
-            "m": 56,
-            "s": 6,
-            "f": 4,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 84
     },
     {
         "date": "29.11.2026 05:00",
@@ -50007,7 +49557,7 @@
             "e": 85,
             "b": 86.67
         },
-        "aiScore": 72
+        "aiScore": 73
     },
     {
         "date": "28.11.2026 04:00",
@@ -50967,7 +50517,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "28.11.2026 09:00",
@@ -51987,7 +51537,7 @@
             "e": 85,
             "b": 87.88
         },
-        "aiScore": 58
+        "aiScore": 57
     },
     {
         "date": "28.11.2026 11:30",
@@ -52227,7 +51777,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 92
     },
     {
         "date": "28.11.2026 12:00",
@@ -53322,7 +52872,7 @@
         "odds": "1.15",
         "matchCount": "234",
         "matchLink": "4572880",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-0",
         "predictedScoreText": "32/234",
         "mbs": 3,
@@ -53607,7 +53157,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 83
+        "aiScore": 84
     },
     {
         "date": "28.11.2026 08:40",
@@ -54777,7 +54327,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 82
     },
     {
         "date": "28.11.2026 09:00",
@@ -58767,7 +58317,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 75
     },
     {
         "date": "28.11.2026 14:00",
@@ -61437,7 +60987,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 80
+        "aiScore": 81
     },
     {
         "date": "28.11.2026 14:00",
@@ -63867,7 +63417,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 77
     },
     {
         "date": "28.11.2026 15:00",
@@ -63927,7 +63477,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 80
+        "aiScore": 81
     },
     {
         "date": "28.11.2026 15:00",
@@ -67557,7 +67107,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 87
     },
     {
         "date": "28.11.2026 16:30",
@@ -67707,7 +67257,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 86
     },
     {
         "date": "28.11.2026 16:15",
@@ -67917,7 +67467,7 @@
             "e": 85,
             "b": 84.0
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "28.11.2026 17:00",
@@ -67977,7 +67527,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "28.11.2026 17:00",
@@ -69597,7 +69147,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 89
     },
     {
         "date": "28.11.2026 17:30",
@@ -70047,7 +69597,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 80
     },
     {
         "date": "28.11.2026 17:45",
@@ -70437,7 +69987,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 78
     },
     {
         "date": "28.11.2026 18:00",
@@ -72057,7 +71607,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 85
     },
     {
         "date": "28.11.2026 20:00",
@@ -72417,7 +71967,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "28.11.2026 21:00",
@@ -74457,7 +74007,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 87
+        "aiScore": 88
     },
     {
         "date": "29.11.2026 12:30",
@@ -76767,7 +76317,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 76
     },
     {
         "date": "29.11.2026 01:00",
@@ -77640,66 +77190,6 @@
         "aiScore": 55
     },
     {
-        "date": "28.11.2026 23:30",
-        "league": "ŞİL",
-        "matchCode": "4436020",
-        "home": "Colo-Colo",
-        "away": "Club Deportivo La Serena",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "81.13",
-        "odds": "1.06",
-        "matchCount": "53",
-        "matchLink": "4436020",
-        "status": "Pending",
-        "predictedScore": "3-1",
-        "predictedScoreText": "7/45",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "28.11.2026 22:16",
-        "patternScore": 71.73,
-        "patternText": "217.150/302.728",
-        "patternInfo": {
-            "m": 70,
-            "s": 6,
-            "f": 0,
-            "e": 85,
-            "b": 88.24
-        },
-        "aiScore": 96
-    },
-    {
-        "date": "28.11.2026 23:30",
-        "league": "ŞİL",
-        "matchCode": "4436020",
-        "home": "Colo-Colo",
-        "away": "Club Deportivo La Serena",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "73.58",
-        "odds": "1.28",
-        "matchCount": "53",
-        "matchLink": "4436020",
-        "status": "Pending",
-        "predictedScore": "3-1",
-        "predictedScoreText": "7/45",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "28.11.2026 22:16",
-        "patternScore": 68.1,
-        "patternText": "225.152/330.639",
-        "patternInfo": {
-            "m": 55,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 56
-    },
-    {
         "date": "29.11.2026 03:00",
         "league": "MEK2",
         "matchCode": "4581383",
@@ -78327,7 +77817,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 79
     },
     {
         "date": "28.11.2026 23:00",
@@ -78568,5 +78058,395 @@
             "b": 86.67
         },
         "aiScore": 58
+    },
+    {
+        "date": "28.11.2026 23:30",
+        "league": "ŞİL",
+        "matchCode": "4436020",
+        "home": "Colo-Colo",
+        "away": "Club Deportivo La Serena",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "77.78",
+        "odds": "1.06",
+        "matchCount": "45",
+        "matchLink": "4436020",
+        "status": "Pending",
+        "predictedScore": "3-1",
+        "predictedScoreText": "7/45",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "28.11.2026 22:16",
+        "patternScore": 70.76,
+        "patternText": "327.492/462.826",
+        "patternInfo": {
+            "m": 75,
+            "s": 7,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 95
+    },
+    {
+        "date": "29.11.2026 04:00",
+        "league": "JAPF",
+        "matchCode": "4536445",
+        "home": "J-Lease Fc",
+        "away": "Maruyasu Indust",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "74.89",
+        "odds": "1.11",
+        "matchCount": "231",
+        "matchLink": "4536445",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "28/231",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "28.11.2026 22:16",
+        "patternScore": 70.44,
+        "patternText": "307.432/436.452",
+        "patternInfo": {
+            "m": 65,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 87.5
+        },
+        "aiScore": 75
+    },
+    {
+        "date": "29.11.2026 04:00",
+        "league": "JAPF",
+        "matchCode": "4536445",
+        "home": "J-Lease Fc",
+        "away": "Maruyasu Indust",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 1X",
+        "ihtimal": "82.68",
+        "odds": "1.10",
+        "matchCount": "231",
+        "matchLink": "4536445",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "28/231",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "28.11.2026 22:16",
+        "patternScore": 70.64,
+        "patternText": "159.628/225.972",
+        "patternInfo": {
+            "m": 45,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 85
+    },
+    {
+        "date": "29.11.2026 04:00",
+        "league": "JAP2",
+        "matchCode": "4487697",
+        "home": "Vanraure Hachinohe",
+        "away": "Fujieda MYFC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "70.16",
+        "odds": "1.15",
+        "matchCount": "248",
+        "matchLink": "4487697",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "31/248",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "28.11.2026 22:17",
+        "patternScore": 70.38,
+        "patternText": "311.274/442.299",
+        "patternInfo": {
+            "m": 79,
+            "s": 9,
+            "f": 6,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 72
+    },
+    {
+        "date": "29.11.2026 04:00",
+        "league": "JAP2",
+        "matchCode": "4487697",
+        "home": "Vanraure Hachinohe",
+        "away": "Fujieda MYFC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "72.58",
+        "odds": "1.18",
+        "matchCount": "248",
+        "matchLink": "4487697",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "31/248",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "28.11.2026 22:17",
+        "patternScore": 69.09,
+        "patternText": "237.859/344.294",
+        "patternInfo": {
+            "m": 56,
+            "s": 4,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 68
+    },
+    {
+        "date": "29.11.2026 04:00",
+        "league": "JAP2",
+        "matchCode": "4487697",
+        "home": "Vanraure Hachinohe",
+        "away": "Fujieda MYFC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "70.97",
+        "odds": "1.08",
+        "matchCount": "248",
+        "matchLink": "4487697",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "31/248",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "28.11.2026 22:17",
+        "patternScore": 69.38,
+        "patternText": "253.826/365.865",
+        "patternInfo": {
+            "m": 68,
+            "s": 5,
+            "f": 3,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 73
+    },
+    {
+        "date": "29.11.2026 04:00",
+        "league": "JAP2",
+        "matchCode": "4487697",
+        "home": "Vanraure Hachinohe",
+        "away": "Fujieda MYFC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 1X",
+        "ihtimal": "75.0",
+        "odds": "1.07",
+        "matchCount": "248",
+        "matchLink": "4487697",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "31/248",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "28.11.2026 22:17",
+        "patternScore": 69.99,
+        "patternText": "255.686/365.327",
+        "patternInfo": {
+            "m": 62,
+            "s": 4,
+            "f": 0,
+            "e": 85,
+            "b": 90.91
+        },
+        "aiScore": 79
+    },
+    {
+        "date": "29.11.2026 04:00",
+        "league": "JAP3",
+        "matchCode": "4488084",
+        "home": "Roasso Kumamoto",
+        "away": "Cerezo Osaka",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "71.23",
+        "odds": "1.16",
+        "matchCount": "212",
+        "matchLink": "4488084",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "30/212",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "28.11.2026 22:19",
+        "patternScore": 70.09,
+        "patternText": "298.420/425.787",
+        "patternInfo": {
+            "m": 65,
+            "s": 13,
+            "f": 0,
+            "e": 85,
+            "b": 94.12
+        },
+        "aiScore": 76
+    },
+    {
+        "date": "29.11.2026 04:00",
+        "league": "JAP3",
+        "matchCode": "4488084",
+        "home": "Roasso Kumamoto",
+        "away": "Cerezo Osaka",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 1X",
+        "ihtimal": "75.0",
+        "odds": "1.09",
+        "matchCount": "212",
+        "matchLink": "4488084",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "30/212",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "28.11.2026 22:19",
+        "patternScore": 70.37,
+        "patternText": "271.713/386.122",
+        "patternInfo": {
+            "m": 63,
+            "s": 16,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 94
+    },
+    {
+        "date": "29.11.2026 04:00",
+        "league": "JAP3",
+        "matchCode": "4488084",
+        "home": "Roasso Kumamoto",
+        "away": "Cerezo Osaka",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Under 1.5",
+        "ihtimal": "70.28",
+        "odds": "1.22",
+        "matchCount": "212",
+        "matchLink": "4488084",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "30/212",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "28.11.2026 22:19",
+        "patternScore": 68.14,
+        "patternText": "232.499/341.220",
+        "patternInfo": {
+            "m": 52,
+            "s": 10,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 64
+    },
+    {
+        "date": "29.11.2026 04:00",
+        "league": "JAPF",
+        "matchCode": "4536444",
+        "home": "Honda Lock",
+        "away": "Azul Claro Numa",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "74.1",
+        "odds": "1.14",
+        "matchCount": "166",
+        "matchLink": "4536444",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "20/166",
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 70.25,
+        "patternText": "305.066/434.250",
+        "patternInfo": {
+            "m": 74,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 86.67
+        },
+        "aiScore": 69
+    },
+    {
+        "date": "29.11.2026 04:00",
+        "league": "JAPF",
+        "matchCode": "4536444",
+        "home": "Honda Lock",
+        "away": "Azul Claro Numa",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance X2",
+        "ihtimal": "71.69",
+        "odds": "1.09",
+        "matchCount": "166",
+        "matchLink": "4536444",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "20/166",
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 69.91,
+        "patternText": "258.546/369.812",
+        "patternInfo": {
+            "m": 56,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 74
+    },
+    {
+        "date": "29.11.2026 04:00",
+        "league": "JAPF",
+        "matchCode": "4536444",
+        "home": "Honda Lock",
+        "away": "Azul Claro Numa",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Under 1.5",
+        "ihtimal": "75.9",
+        "odds": "1.23",
+        "matchCount": "166",
+        "matchLink": "4536444",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "20/166",
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 68.21,
+        "patternText": "235.118/344.686",
+        "patternInfo": {
+            "m": 44,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 62
     }
 ]
