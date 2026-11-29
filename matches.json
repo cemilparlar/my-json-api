@@ -9147,7 +9147,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 85
     },
     {
         "date": "28.11.2026 17:00",
@@ -11907,7 +11907,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "29.11.2026 11:00",
@@ -12627,7 +12627,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 87
     },
     {
         "date": "29.11.2026 11:00",
@@ -13737,7 +13737,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 55
+        "aiScore": 56
     },
     {
         "date": "29.11.2026 11:30",
@@ -15327,7 +15327,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 89
     },
     {
         "date": "29.11.2026 13:00",
@@ -17037,7 +17037,7 @@
             "e": 85,
             "b": 89.47
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "29.11.2026 13:30",
@@ -28797,7 +28797,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "29.11.2026 20:00",
@@ -29037,7 +29037,7 @@
             "e": 85,
             "b": 93.75
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "29.11.2026 21:00",
@@ -30327,7 +30327,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "29.11.2026 23:30",
@@ -33807,7 +33807,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "28.11.2026 16:30",
@@ -35593,11 +35593,11 @@
         "matchCount": "49",
         "matchLink": "4527605",
         "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "7/49",
+        "predictedScore": null,
+        "predictedScoreText": null,
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "29.11.2026 01:12",
         "patternScore": 71.0,
         "patternText": "341.884/481.545",
         "patternInfo": {
@@ -36914,10 +36914,10 @@
         "matchLink": "4566902",
         "status": "Pending",
         "predictedScore": "2-1",
-        "predictedScoreText": "7/45",
+        "predictedScoreText": "4/34",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "29.11.2026 01:10",
         "patternScore": 70.55,
         "patternText": "319.264/452.534",
         "patternInfo": {
@@ -36944,10 +36944,10 @@
         "matchLink": "4566902",
         "status": "Pending",
         "predictedScore": "2-1",
-        "predictedScoreText": "7/45",
+        "predictedScoreText": "4/34",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "29.11.2026 01:10",
         "patternScore": 69.97,
         "patternText": "269.018/384.480",
         "patternInfo": {
@@ -37647,7 +37647,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 52
+        "aiScore": 53
     },
     {
         "date": "30.11.2026 01:07",
@@ -38550,186 +38550,6 @@
         "aiScore": 80
     },
     {
-        "date": "27.11.2026 19:15",
-        "league": "İSV2",
-        "matchCode": "4482256",
-        "home": "FC Winterthur",
-        "away": "FC Rapperswil-Jona",
-        "firstHalf": "4 - 0",
-        "finalScore": "6 - 1",
-        "prediction": "Match Result 1",
-        "ihtimal": "76.19",
-        "odds": "1.28",
-        "matchCount": "21",
-        "matchLink": "4482256",
-        "status": "Won",
-        "predictedScore": "2-0",
-        "predictedScoreText": "5/21",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.11.2026 17:54",
-        "patternScore": 68.14,
-        "patternText": "247.705/363.512",
-        "patternInfo": {
-            "m": 66,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 59
-    },
-    {
-        "date": "27.11.2026 19:15",
-        "league": "İSV2",
-        "matchCode": "4482256",
-        "home": "FC Winterthur",
-        "away": "FC Rapperswil-Jona",
-        "firstHalf": "4 - 0",
-        "finalScore": "6 - 1",
-        "prediction": "Under 4.5 Goals",
-        "ihtimal": "71.43",
-        "odds": "1.17",
-        "matchCount": "21",
-        "matchLink": "4482256",
-        "status": "Lost",
-        "predictedScore": "2-0",
-        "predictedScoreText": "5/21",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.11.2026 17:54",
-        "patternScore": 68.69,
-        "patternText": "252.504/367.596",
-        "patternInfo": {
-            "m": 71,
-            "s": 7,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 79
-    },
-    {
-        "date": "27.11.2026 19:15",
-        "league": "İSV2",
-        "matchCode": "4482256",
-        "home": "FC Winterthur",
-        "away": "FC Rapperswil-Jona",
-        "firstHalf": "4 - 0",
-        "finalScore": "6 - 1",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "76.19",
-        "odds": "1.21",
-        "matchCount": "21",
-        "matchLink": "4482256",
-        "status": "Won",
-        "predictedScore": "2-0",
-        "predictedScoreText": "5/21",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.11.2026 17:54",
-        "patternScore": 68.1,
-        "patternText": "249.121/365.796",
-        "patternInfo": {
-            "m": 67,
-            "s": 5,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 64
-    },
-    {
-        "date": "27.11.2026 19:15",
-        "league": "İSV2",
-        "matchCode": "4482253",
-        "home": "Etoile Carouge",
-        "away": "Stade Ouchy",
-        "firstHalf": "0 - 2",
-        "finalScore": "0 - 2",
-        "prediction": "Double Chance 12",
-        "ihtimal": "81.48",
-        "odds": "1.10",
-        "matchCount": "54",
-        "matchLink": "4482253",
-        "status": "Won",
-        "predictedScore": "0-1",
-        "predictedScoreText": "8/56",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.11.2026 17:55",
-        "patternScore": 71.07,
-        "patternText": "214.414/301.686",
-        "patternInfo": {
-            "m": 73,
-            "s": 8,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 91
-    },
-    {
-        "date": "27.11.2026 19:15",
-        "league": "İSV2",
-        "matchCode": "4482253",
-        "home": "Etoile Carouge",
-        "away": "Stade Ouchy",
-        "firstHalf": "0 - 2",
-        "finalScore": "0 - 2",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "70.37",
-        "odds": "1.28",
-        "matchCount": "54",
-        "matchLink": "4482253",
-        "status": "Won",
-        "predictedScore": "0-1",
-        "predictedScoreText": "8/56",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.11.2026 17:55",
-        "patternScore": 68.43,
-        "patternText": "253.630/370.656",
-        "patternInfo": {
-            "m": 62,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 58
-    },
-    {
-        "date": "27.11.2026 19:15",
-        "league": "İSV2",
-        "matchCode": "4482253",
-        "home": "Etoile Carouge",
-        "away": "Stade Ouchy",
-        "firstHalf": "0 - 2",
-        "finalScore": "0 - 2",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "81.48",
-        "odds": "1.06",
-        "matchCount": "54",
-        "matchLink": "4482253",
-        "status": "Won",
-        "predictedScore": "0-1",
-        "predictedScoreText": "8/56",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.11.2026 17:55",
-        "patternScore": 70.31,
-        "patternText": "171.333/243.692",
-        "patternInfo": {
-            "m": 65,
-            "s": 12,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 97
-    },
-    {
         "date": "27.11.2026 19:30",
         "league": "POL1",
         "matchCode": "4486261",
@@ -39297,7 +39117,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "29.11.2026 15:00",
@@ -41187,7 +41007,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 54
+        "aiScore": 55
     },
     {
         "date": "29.11.2026 07:30",
@@ -41714,10 +41534,10 @@
         "matchLink": "4536447",
         "status": "Pending",
         "predictedScore": "1-1",
-        "predictedScoreText": "22/157",
+        "predictedScoreText": "26/191",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "29.11.2026 01:12",
         "patternScore": 68.97,
         "patternText": "242.354/351.385",
         "patternInfo": {
@@ -46017,7 +45837,7 @@
             "e": 85,
             "b": 83.33
         },
-        "aiScore": 57
+        "aiScore": 58
     },
     {
         "date": "28.11.2026 12:00",
@@ -47817,7 +47637,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 91
     },
     {
         "date": "28.11.2026 13:00",
@@ -48417,7 +48237,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "28.11.2026 12:30",
@@ -49077,7 +48897,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "28.11.2026 13:30",
@@ -51507,7 +51327,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 90
     },
     {
         "date": "28.11.2026 12:30",
@@ -63027,7 +62847,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 89
     },
     {
         "date": "28.11.2026 17:30",
@@ -63477,7 +63297,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "28.11.2026 17:45",
@@ -66477,7 +66297,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "28.11.2026 18:30",
@@ -70707,7 +70527,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "28.11.2026 21:00",
@@ -70994,10 +70814,10 @@
         "matchLink": "4581383",
         "status": "Pending",
         "predictedScore": "1-1",
-        "predictedScoreText": "37/239",
+        "predictedScoreText": "24/162",
         "mbs": 3,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "28.11.2026 21:06",
+        "tahminUpdatedAt": "29.11.2026 01:10",
         "patternScore": 70.41,
         "patternText": "307.179/436.302",
         "patternInfo": {
@@ -71024,10 +70844,10 @@
         "matchLink": "4581383",
         "status": "Pending",
         "predictedScore": "1-1",
-        "predictedScoreText": "37/239",
+        "predictedScoreText": "24/162",
         "mbs": 3,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "28.11.2026 21:06",
+        "tahminUpdatedAt": "29.11.2026 01:10",
         "patternScore": 69.99,
         "patternText": "258.604/369.480",
         "patternInfo": {
@@ -72597,7 +72417,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 96
     },
     {
         "date": "29.11.2026 05:00",
@@ -73017,7 +72837,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 78
+        "aiScore": 79
     },
     {
         "date": "29.11.2026 05:00",
@@ -74203,11 +74023,11 @@
         "matchCount": "7",
         "matchLink": "4555643",
         "status": "Pending",
-        "predictedScore": "4-1",
-        "predictedScoreText": "2/7",
+        "predictedScore": null,
+        "predictedScoreText": null,
         "mbs": 3,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 00:53",
+        "tahminUpdatedAt": "29.11.2026 01:11",
         "patternScore": 68.04,
         "patternText": "284.626/418.302",
         "patternInfo": {
