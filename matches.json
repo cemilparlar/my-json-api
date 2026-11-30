@@ -1407,7 +1407,7 @@
             "e": 85,
             "b": 92.11
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "29.11.2026 23:30",
@@ -1797,7 +1797,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "29.11.2026 14:00",
@@ -2803,8 +2803,8 @@
         "matchCount": "1",
         "matchLink": "4517061",
         "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "1/1",
+        "predictedScore": null,
+        "predictedScoreText": null,
         "mbs": 1,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -2833,8 +2833,8 @@
         "matchCount": "1",
         "matchLink": "4517061",
         "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "1/1",
+        "predictedScore": null,
+        "predictedScoreText": null,
         "mbs": 1,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -2863,8 +2863,8 @@
         "matchCount": "1",
         "matchLink": "4517061",
         "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "1/1",
+        "predictedScore": null,
+        "predictedScoreText": null,
         "mbs": 1,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -2893,8 +2893,8 @@
         "matchCount": "1",
         "matchLink": "4517061",
         "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "1/1",
+        "predictedScore": null,
+        "predictedScoreText": null,
         "mbs": 1,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -3267,7 +3267,7 @@
             "e": 85,
             "b": 92.59
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "30.11.2026 20:00",
@@ -4680,66 +4680,6 @@
         "aiScore": 99
     },
     {
-        "date": "29.11.2026 08:30",
-        "league": "HK1",
-        "matchCode": "4527606",
-        "home": "Hong Kong FC",
-        "away": "Buler Rangers",
-        "firstHalf": "0 - 0",
-        "finalScore": "1 - 1",
-        "prediction": "Double Chance X2",
-        "ihtimal": "70.42",
-        "odds": "1.21",
-        "matchCount": "71",
-        "matchLink": "4527606",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "11/71",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 06:26",
-        "patternScore": 68.76,
-        "patternText": "400.733/582.834",
-        "patternInfo": {
-            "m": 60,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 60
-    },
-    {
-        "date": "29.11.2026 08:30",
-        "league": "HK1",
-        "matchCode": "4527606",
-        "home": "Hong Kong FC",
-        "away": "Buler Rangers",
-        "firstHalf": "0 - 0",
-        "finalScore": "1 - 1",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "71.83",
-        "odds": "1.22",
-        "matchCount": "71",
-        "matchLink": "4527606",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "11/71",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 06:26",
-        "patternScore": 69.44,
-        "patternText": "412.635/594.246",
-        "patternInfo": {
-            "m": 61,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 64
-    },
-    {
         "date": "29.11.2026 09:30",
         "league": "HK2",
         "matchCode": "4555649",
@@ -4918,36 +4858,6 @@
             "b": 90.0
         },
         "aiScore": 72
-    },
-    {
-        "date": "29.11.2026 08:30",
-        "league": "ENDL1",
-        "matchCode": "4550416",
-        "home": "Arema FC",
-        "away": "Persebaya Surabaya",
-        "firstHalf": "1 - 0",
-        "finalScore": "1 - 0",
-        "prediction": "Double Chance 12",
-        "ihtimal": "80.0",
-        "odds": "1.12",
-        "matchCount": "130",
-        "matchLink": "4550416",
-        "status": "Won",
-        "predictedScore": "0-1",
-        "predictedScoreText": "12/130",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 06:43",
-        "patternScore": 71.33,
-        "patternText": "202.563/283.987",
-        "patternInfo": {
-            "m": 60,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 85
     },
     {
         "date": "29.11.2026 11:00",
@@ -5967,7 +5877,7 @@
             "e": 85,
             "b": 89.19
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "29.11.2026 12:30",
@@ -6867,7 +6777,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "29.11.2026 12:30",
@@ -7467,7 +7377,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 58
     },
     {
         "date": "29.11.2026 13:30",
@@ -7587,7 +7497,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "29.11.2026 13:30",
@@ -7647,7 +7557,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "29.11.2026 13:30",
@@ -7857,7 +7767,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "29.11.2026 10:00",
@@ -8457,7 +8367,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 54
+        "aiScore": 55
     },
     {
         "date": "29.11.2026 14:00",
@@ -8547,7 +8457,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "29.11.2026 14:00",
@@ -10347,7 +10257,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "29.11.2026 12:30",
@@ -11037,7 +10947,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "29.11.2026 14:30",
@@ -16287,7 +16197,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "29.11.2026 13:45",
@@ -19167,7 +19077,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "29.11.2026 16:00",
@@ -19437,7 +19347,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "29.11.2026 16:00",
@@ -20517,7 +20427,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 80
     },
     {
         "date": "29.11.2026 16:40",
@@ -22527,7 +22437,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "29.11.2026 19:00",
@@ -25437,7 +25347,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "29.11.2026 19:00",
@@ -26337,7 +26247,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "29.11.2026 20:00",
@@ -26847,7 +26757,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 98
+        "aiScore": 97
     },
     {
         "date": "29.11.2026 20:00",
@@ -30327,7 +30237,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "01.12.2026 19:45",
@@ -30687,7 +30597,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "01.12.2026 20:00",
@@ -31317,7 +31227,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "01.12.2026 19:00",
@@ -32157,7 +32067,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "02.12.2026 19:30",
@@ -32187,7 +32097,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "02.12.2026 19:30",
@@ -36447,7 +36357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "01.12.2026 23:20",
@@ -36687,7 +36597,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "02.12.2026 17:30",
@@ -38247,7 +38157,7 @@
             "e": 85,
             "b": 93.75
         },
-        "aiScore": 51
+        "aiScore": 52
     },
     {
         "date": "30.11.2026 11:00",
@@ -38518,36 +38428,6 @@
             "b": 93.33
         },
         "aiScore": 57
-    },
-    {
-        "date": "30.11.2026 15:00",
-        "league": "GUR",
-        "matchCode": "4435477",
-        "home": "FC Torpedo Kutaisi",
-        "away": "FC Gagra",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "81.54",
-        "odds": "1.08",
-        "matchCount": "65",
-        "matchLink": "4435477",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "11/84",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "30.11.2026 14:25",
-        "patternScore": 71.92,
-        "patternText": "194.282/270.137",
-        "patternInfo": {
-            "m": 61,
-            "s": 7,
-            "f": 0,
-            "e": 85,
-            "b": 90.48
-        },
-        "aiScore": 96
     },
     {
         "date": "30.11.2026 15:30",
@@ -39267,7 +39147,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 96
     },
     {
         "date": "03.12.2026 14:45",
@@ -41727,7 +41607,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "01.12.2026 12:00",
@@ -42691,36 +42571,6 @@
     },
     {
         "date": "30.11.2026 16:00",
-        "league": "UKR",
-        "matchCode": "4508217",
-        "home": "Shakhtar Donetsk",
-        "away": "Bukovyna",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Match Result 1",
-        "ihtimal": "77.78",
-        "odds": "1.15",
-        "matchCount": "9",
-        "matchLink": "4508217",
-        "status": "Pending",
-        "predictedScore": "3-0",
-        "predictedScoreText": "2/9",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "30.11.2026 12:46",
-        "patternScore": 67.7,
-        "patternText": "249.944/369.202",
-        "patternInfo": {
-            "m": 63,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 80
-    },
-    {
-        "date": "30.11.2026 16:00",
         "league": "BAH2",
         "matchCode": "4581993",
         "home": "Al Hala Muharr",
@@ -42748,66 +42598,6 @@
             "b": 100.0
         },
         "aiScore": 87
-    },
-    {
-        "date": "30.11.2026 16:15",
-        "league": "POL1",
-        "matchCode": "4486262",
-        "home": "Miedz Legnica",
-        "away": "Polonia Bytom",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "76.12",
-        "odds": "1.11",
-        "matchCount": "134",
-        "matchLink": "4486262",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "30.11.2026 12:48",
-        "patternScore": 70.37,
-        "patternText": "285.400/405.579",
-        "patternInfo": {
-            "m": 75,
-            "s": 4,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 81
-    },
-    {
-        "date": "30.11.2026 16:15",
-        "league": "POL1",
-        "matchCode": "4486262",
-        "home": "Miedz Legnica",
-        "away": "Polonia Bytom",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "77.61",
-        "odds": "1.12",
-        "matchCount": "134",
-        "matchLink": "4486262",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "30.11.2026 12:48",
-        "patternScore": 69.74,
-        "patternText": "236.719/339.424",
-        "patternInfo": {
-            "m": 68,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 90.48
-        },
-        "aiScore": 82
     },
     {
         "date": "30.11.2026 18:00",
@@ -44684,7 +44474,7 @@
         "matchLink": "4535594",
         "status": "Pending",
         "predictedScore": "1-0",
-        "predictedScoreText": "11/76",
+        "predictedScoreText": "8/56",
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -44713,8 +44503,8 @@
         "matchCount": "3",
         "matchLink": "4475162",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "1-2",
+        "predictedScoreText": "3/6",
         "mbs": 1,
         "tahminUpdated": true,
         "tahminUpdatedAt": "30.11.2026 13:50",
@@ -45148,5 +44938,125 @@
             "b": 100.0
         },
         "aiScore": 93
+    },
+    {
+        "date": "30.11.2026 15:00",
+        "league": "GUR",
+        "matchCode": "4435477",
+        "home": "FC Torpedo Kutaisi",
+        "away": "FC Gagra",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "73.81",
+        "odds": "1.08",
+        "matchCount": "84",
+        "matchLink": "4435477",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "11/84",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "30.11.2026 14:25",
+        "patternScore": 71.12,
+        "patternText": "374.692/526.869",
+        "patternInfo": {
+            "m": 73,
+            "s": 16,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 94
+    },
+    {
+        "date": "30.11.2026 16:00",
+        "league": "UKR",
+        "matchCode": "4508217",
+        "home": "Shakhtar Donetsk",
+        "away": "Bukovyna",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Match Result 1",
+        "ihtimal": "75.0",
+        "odds": "1.13",
+        "matchCount": "20",
+        "matchLink": "4508217",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "30.11.2026 14:26",
+        "patternScore": 68.57,
+        "patternText": "229.854/335.210",
+        "patternInfo": {
+            "m": 57,
+            "s": 4,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 79
+    },
+    {
+        "date": "30.11.2026 16:15",
+        "league": "POL1",
+        "matchCode": "4486262",
+        "home": "Miedz Legnica",
+        "away": "Polonia Bytom",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "78.07",
+        "odds": "1.12",
+        "matchCount": "187",
+        "matchLink": "4486262",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "20/187",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "30.11.2026 14:26",
+        "patternScore": 70.33,
+        "patternText": "282.796/402.073",
+        "patternInfo": {
+            "m": 71,
+            "s": 8,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 85
+    },
+    {
+        "date": "30.11.2026 16:15",
+        "league": "POL1",
+        "matchCode": "4486262",
+        "home": "Miedz Legnica",
+        "away": "Polonia Bytom",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 1X",
+        "ihtimal": "75.94",
+        "odds": "1.12",
+        "matchCount": "187",
+        "matchLink": "4486262",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "20/187",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "30.11.2026 14:26",
+        "patternScore": 69.71,
+        "patternText": "233.631/335.166",
+        "patternInfo": {
+            "m": 65,
+            "s": 10,
+            "f": 3,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 86
     }
 ]
