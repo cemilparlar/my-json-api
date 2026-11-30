@@ -117,7 +117,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "29.11.2026 22:30",
@@ -177,7 +177,7 @@
             "e": 85,
             "b": 95.45
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "29.11.2026 22:30",
@@ -207,7 +207,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "29.11.2026 22:30",
@@ -237,7 +237,7 @@
             "e": 85,
             "b": 74.07
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "29.11.2026 23:30",
@@ -267,7 +267,7 @@
             "e": 85,
             "b": 92.11
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "29.11.2026 23:30",
@@ -357,7 +357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "30.11.2026 12:30",
@@ -447,7 +447,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "30.11.2026 16:00",
@@ -477,7 +477,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "30.11.2026 20:30",
@@ -507,7 +507,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "08.12.2026 12:00",
@@ -567,7 +567,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "30.11.2026 20:15",
@@ -657,7 +657,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 53
+        "aiScore": 52
     },
     {
         "date": "30.11.2026 20:15",
@@ -717,7 +717,7 @@
             "e": 85,
             "b": 86.36
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "30.11.2026 20:00",
@@ -747,7 +747,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "30.11.2026 20:00",
@@ -777,577 +777,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 60
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "SLVK",
-        "matchCode": "4484238",
-        "home": "FC Spartak Trnava",
-        "away": "AS Trencin",
-        "firstHalf": "0 - 0",
-        "finalScore": "1 - 0",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "72.73",
-        "odds": "1.38",
-        "matchCount": "44",
-        "matchLink": "4484238",
-        "status": "Won",
-        "predictedScore": "2-1",
-        "predictedScoreText": "11/44",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.35,
-        "patternText": "284.125/415.694",
-        "patternInfo": {
-            "m": 66,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 90.91
-        },
-        "aiScore": 57
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "SLVK",
-        "matchCode": "4484238",
-        "home": "FC Spartak Trnava",
-        "away": "AS Trencin",
-        "firstHalf": "0 - 0",
-        "finalScore": "1 - 0",
-        "prediction": "Under 4.5 Goals",
-        "ihtimal": "84.09",
-        "odds": "1.08",
-        "matchCount": "44",
-        "matchLink": "4484238",
-        "status": "Won",
-        "predictedScore": "2-1",
-        "predictedScoreText": "11/44",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.98,
-        "patternText": "187.183/267.485",
-        "patternInfo": {
-            "m": 70,
-            "s": 9,
-            "f": 0,
-            "e": 85,
-            "b": 92.31
-        },
-        "aiScore": 93
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "SLVK",
-        "matchCode": "4484238",
-        "home": "FC Spartak Trnava",
-        "away": "AS Trencin",
-        "firstHalf": "0 - 0",
-        "finalScore": "1 - 0",
-        "prediction": "Both Teams to Score - Yes",
-        "ihtimal": "70.45",
-        "odds": "1.44",
-        "matchCount": "44",
-        "matchLink": "4484238",
-        "status": "Lost",
-        "predictedScore": "2-1",
-        "predictedScoreText": "11/44",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 67.59,
-        "patternText": "261.357/386.661",
-        "patternInfo": {
-            "m": 61,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 58
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "DAN",
-        "matchCode": "4474534",
-        "home": "Silkeborg IF",
-        "away": "AGF Aarhus",
-        "firstHalf": "0 - 1",
-        "finalScore": "0 - 3",
-        "prediction": "Match Result 2",
-        "ihtimal": "71.43",
-        "odds": "1.60",
-        "matchCount": "7",
-        "matchLink": "4474534",
-        "status": "Won",
-        "predictedScore": "0-3",
-        "predictedScoreText": "2/7",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:47",
-        "patternScore": 66.99,
-        "patternText": "283.615/423.359",
-        "patternInfo": {
-            "m": 64,
-            "s": 0,
-            "f": 0,
-            "e": 85,
-            "b": 83.33
-        },
-        "aiScore": 53
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "DAN",
-        "matchCode": "4474534",
-        "home": "Silkeborg IF",
-        "away": "AGF Aarhus",
-        "firstHalf": "0 - 1",
-        "finalScore": "0 - 3",
-        "prediction": "Double Chance 12",
-        "ihtimal": "85.71",
-        "odds": "1.13",
-        "matchCount": "7",
-        "matchLink": "4474534",
-        "status": "Won",
-        "predictedScore": "0-3",
-        "predictedScoreText": "2/7",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:47",
-        "patternScore": 69.52,
-        "patternText": "287.033/412.906",
-        "patternInfo": {
-            "m": 88,
-            "s": 4,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 89
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "DAN",
-        "matchCode": "4474534",
-        "home": "Silkeborg IF",
-        "away": "AGF Aarhus",
-        "firstHalf": "0 - 1",
-        "finalScore": "0 - 3",
-        "prediction": "Handicap (0:1) 2",
-        "ihtimal": "85.71428571428571",
-        "odds": "1.07",
-        "matchCount": "7",
-        "matchLink": "4474534",
-        "status": "Won",
-        "predictedScore": "0-3",
-        "predictedScoreText": "2/7",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:47",
-        "patternScore": 67.84,
-        "patternText": "219.675/323.832",
-        "patternInfo": {
-            "m": 76,
-            "s": 6,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 90
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "DAN",
-        "matchCode": "4474534",
-        "home": "Silkeborg IF",
-        "away": "AGF Aarhus",
-        "firstHalf": "0 - 1",
-        "finalScore": "0 - 3",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "85.71",
-        "odds": "1.07",
-        "matchCount": "7",
-        "matchLink": "4474534",
-        "status": "Won",
-        "predictedScore": "0-3",
-        "predictedScoreText": "2/7",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:47",
-        "patternScore": 68.73,
-        "patternText": "240.811/350.382",
-        "patternInfo": {
-            "m": 84,
-            "s": 10,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 97
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "DAN",
-        "matchCode": "4474534",
-        "home": "Silkeborg IF",
-        "away": "AGF Aarhus",
-        "firstHalf": "0 - 1",
-        "finalScore": "0 - 3",
-        "prediction": "Over 2.5 Goals",
-        "ihtimal": "71.43",
-        "odds": "1.50",
-        "matchCount": "7",
-        "matchLink": "4474534",
-        "status": "Won",
-        "predictedScore": "0-3",
-        "predictedScoreText": "2/7",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:47",
-        "patternScore": 66.76,
-        "patternText": "289.869/434.167",
-        "patternInfo": {
-            "m": 76,
-            "s": 0,
-            "f": 0,
-            "e": 85,
-            "b": 83.33
-        },
-        "aiScore": 53
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "DAN",
-        "matchCode": "4474534",
-        "home": "Silkeborg IF",
-        "away": "AGF Aarhus",
-        "firstHalf": "0 - 1",
-        "finalScore": "0 - 3",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "71.43",
-        "odds": "1.07",
-        "matchCount": "7",
-        "matchLink": "4474534",
-        "status": "Won",
-        "predictedScore": "0-3",
-        "predictedScoreText": "2/7",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:47",
-        "patternScore": 68.32,
-        "patternText": "325.145/475.943",
-        "patternInfo": {
-            "m": 82,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 85
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "DAN",
-        "matchCode": "4474534",
-        "home": "Silkeborg IF",
-        "away": "AGF Aarhus",
-        "firstHalf": "0 - 1",
-        "finalScore": "0 - 3",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "85.71",
-        "odds": "1.16",
-        "matchCount": "7",
-        "matchLink": "4474534",
-        "status": "Won",
-        "predictedScore": "0-3",
-        "predictedScoreText": "2/7",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:47",
-        "patternScore": 67.59,
-        "patternText": "228.426/337.934",
-        "patternInfo": {
-            "m": 84,
-            "s": 5,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 79
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "DAN",
-        "matchCode": "4474534",
-        "home": "Silkeborg IF",
-        "away": "AGF Aarhus",
-        "firstHalf": "0 - 1",
-        "finalScore": "0 - 3",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "71.43",
-        "odds": "1.37",
-        "matchCount": "7",
-        "matchLink": "4474534",
-        "status": "Won",
-        "predictedScore": "0-3",
-        "predictedScoreText": "2/7",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:47",
-        "patternScore": 67.01,
-        "patternText": "310.961/464.045",
-        "patternInfo": {
-            "m": 82,
-            "s": 2,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 60
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İS4",
-        "matchCode": "4494935",
-        "home": "Xerez",
-        "away": "Linares Deportivo",
-        "firstHalf": "1 - 0",
-        "finalScore": "1 - 0",
-        "prediction": "Double Chance 12",
-        "ihtimal": "80.85",
-        "odds": "1.11",
-        "matchCount": "47",
-        "matchLink": "4494935",
-        "status": "Won",
-        "predictedScore": "2-1",
-        "predictedScoreText": "7/47",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:49",
-        "patternScore": 70.89,
-        "patternText": "245.183/345.849",
-        "patternInfo": {
-            "m": 81,
-            "s": 9,
-            "f": 4,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 92
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İS4",
-        "matchCode": "4563531",
-        "home": "Manresa",
-        "away": "Girona B",
-        "firstHalf": "0 - 0",
-        "finalScore": "3 - 0",
-        "prediction": "Double Chance 12",
-        "ihtimal": "73.19",
-        "odds": "1.16",
-        "matchCount": "235",
-        "matchLink": "4563531",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "31/235",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:50",
-        "patternScore": 69.66,
-        "patternText": "343.787/493.500",
-        "patternInfo": {
-            "m": 69,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 70
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İS4",
-        "matchCode": "4563531",
-        "home": "Manresa",
-        "away": "Girona B",
-        "firstHalf": "0 - 0",
-        "finalScore": "3 - 0",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "70.64",
-        "odds": "1.20",
-        "matchCount": "235",
-        "matchLink": "4563531",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "31/235",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:50",
-        "patternScore": 68.51,
-        "patternText": "270.599/394.988",
-        "patternInfo": {
-            "m": 50,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 86.67
-        },
-        "aiScore": 64
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İS4",
-        "matchCode": "4563531",
-        "home": "Manresa",
-        "away": "Girona B",
-        "firstHalf": "0 - 0",
-        "finalScore": "3 - 0",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "72.77",
-        "odds": "1.22",
-        "matchCount": "235",
-        "matchLink": "4563531",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "31/235",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:50",
-        "patternScore": 67.87,
-        "patternText": "273.007/402.248",
-        "patternInfo": {
-            "m": 59,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 62
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "ÇEK",
-        "matchCode": "4503907",
-        "home": "FC Zlin",
-        "away": "AC Sparta Prague",
-        "firstHalf": "0 - 2",
-        "finalScore": "0 - 3",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "75.0",
-        "odds": "1.07",
-        "matchCount": "16",
-        "matchLink": "4503907",
-        "status": "Won",
-        "predictedScore": "0-2",
-        "predictedScoreText": "3/16",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:50",
-        "patternScore": 69.27,
-        "patternText": "320.018/461.957",
-        "patternInfo": {
-            "m": 81,
-            "s": 9,
-            "f": 4,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 91
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "ÇEK",
-        "matchCode": "4503907",
-        "home": "FC Zlin",
-        "away": "AC Sparta Prague",
-        "firstHalf": "0 - 2",
-        "finalScore": "0 - 3",
-        "prediction": "Both Teams to Score - No",
-        "ihtimal": "81.25",
-        "odds": "1.56",
-        "matchCount": "16",
-        "matchLink": "4503907",
-        "status": "Won",
-        "predictedScore": "0-2",
-        "predictedScoreText": "3/16",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:50",
-        "patternScore": 67.78,
-        "patternText": "174.934/258.078",
-        "patternInfo": {
-            "m": 50,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 86.36
-        },
-        "aiScore": 54
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "ÇEK",
-        "matchCode": "4503907",
-        "home": "FC Zlin",
-        "away": "AC Sparta Prague",
-        "firstHalf": "0 - 2",
-        "finalScore": "0 - 3",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "75.0",
-        "odds": "1.27",
-        "matchCount": "16",
-        "matchLink": "4503907",
-        "status": "Won",
-        "predictedScore": "0-2",
-        "predictedScoreText": "3/16",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:50",
-        "patternScore": 67.85,
-        "patternText": "278.005/409.705",
-        "patternInfo": {
-            "m": 62,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 86.36
-        },
         "aiScore": 59
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "ÇEK",
-        "matchCode": "4503907",
-        "home": "FC Zlin",
-        "away": "AC Sparta Prague",
-        "firstHalf": "0 - 2",
-        "finalScore": "0 - 3",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "81.25",
-        "odds": "1.31",
-        "matchCount": "16",
-        "matchLink": "4503907",
-        "status": "Lost",
-        "predictedScore": "0-2",
-        "predictedScoreText": "3/16",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 14:50",
-        "patternScore": 68.13,
-        "patternText": "193.412/283.904",
-        "patternInfo": {
-            "m": 63,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 64
     },
     {
         "date": "29.11.2026 17:15",
@@ -1377,7 +807,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "29.11.2026 17:15",
@@ -1467,7 +897,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "29.11.2026 17:30",
@@ -1557,7 +987,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 54
+        "aiScore": 53
     },
     {
         "date": "29.11.2026 17:30",
@@ -1587,7 +1017,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "29.11.2026 17:30",
@@ -1647,7 +1077,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "29.11.2026 17:30",
@@ -1707,7 +1137,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 56
+        "aiScore": 55
     },
     {
         "date": "29.11.2026 17:30",
@@ -1737,7 +1167,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "29.11.2026 18:00",
@@ -1857,7 +1287,7 @@
             "e": 85,
             "b": 94.12
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "29.11.2026 19:00",
@@ -1887,7 +1317,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "29.11.2026 19:00",
@@ -1917,7 +1347,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "29.11.2026 19:00",
@@ -2007,7 +1437,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "29.11.2026 19:00",
@@ -2097,7 +1527,7 @@
             "e": 85,
             "b": 84.62
         },
-        "aiScore": 56
+        "aiScore": 55
     },
     {
         "date": "29.11.2026 20:00",
@@ -2157,7 +1587,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "29.11.2026 20:00",
@@ -2397,37 +1827,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "ISPU18",
-        "matchCode": "4553577",
-        "home": "Sant Andreu U1",
-        "away": "Osasuna U19",
-        "firstHalf": "0 - 0",
-        "finalScore": "0 - 1",
-        "prediction": "Double Chance 12",
-        "ihtimal": "76.07",
-        "odds": "1.11",
-        "matchCount": "117",
-        "matchLink": "4553577",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "15/117",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.15,
-        "patternText": "359.668/512.684",
-        "patternInfo": {
-            "m": 68,
-            "s": 4,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 83
+        "aiScore": 71
     },
     {
         "date": "29.11.2026 18:00",
@@ -2517,7 +1917,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 53
+        "aiScore": 52
     },
     {
         "date": "29.11.2026 20:00",
@@ -2577,7 +1977,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "29.11.2026 20:00",
@@ -2607,67 +2007,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 63
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "YUN",
-        "matchCode": "4540176",
-        "home": "Aris",
-        "away": "Olympiakos",
-        "firstHalf": "0 - 0",
-        "finalScore": "0 - 2",
-        "prediction": "Double Chance 12",
-        "ihtimal": "80.0",
-        "odds": "1.11",
-        "matchCount": "35",
-        "matchLink": "4540176",
-        "status": "Won",
-        "predictedScore": "1-2",
-        "predictedScoreText": "8/33",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 15:35",
-        "patternScore": 70.82,
-        "patternText": "246.424/347.938",
-        "patternInfo": {
-            "m": 77,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 84
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "YUN",
-        "matchCode": "4540176",
-        "home": "Aris",
-        "away": "Olympiakos",
-        "firstHalf": "0 - 0",
-        "finalScore": "0 - 2",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "74.29",
-        "odds": "1.16",
-        "matchCount": "35",
-        "matchLink": "4540176",
-        "status": "Won",
-        "predictedScore": "1-2",
-        "predictedScoreText": "8/33",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 15:35",
-        "patternScore": 68.85,
-        "patternText": "297.912/432.697",
-        "patternInfo": {
-            "m": 80,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 69
+        "aiScore": 62
     },
     {
         "date": "29.11.2026 17:30",
@@ -2697,7 +2037,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "29.11.2026 17:30",
@@ -2727,7 +2067,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "29.11.2026 19:00",
@@ -2787,7 +2127,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "29.11.2026 19:00",
@@ -2817,7 +2157,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "29.11.2026 20:00",
@@ -2848,516 +2188,6 @@
             "b": 94.44
         },
         "aiScore": 78
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İSTL",
-        "matchCode": "4533490",
-        "home": "Bala Azul",
-        "away": "Bullas Deportiv",
-        "firstHalf": "0 - 0",
-        "finalScore": "0 - 0",
-        "prediction": "Match Result 1",
-        "ihtimal": "75.0",
-        "odds": "1.21",
-        "matchCount": "8",
-        "matchLink": "4533490",
-        "status": "Lost",
-        "predictedScore": "3-1",
-        "predictedScoreText": "3/8",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:14",
-        "patternScore": 67.36,
-        "patternText": "307.132/455.978",
-        "patternInfo": {
-            "m": 71,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 93.33
-        },
-        "aiScore": 69
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "HIR",
-        "matchCode": "4474329",
-        "home": "Hajduk Split",
-        "away": "Rudes",
-        "firstHalf": "2 - 0",
-        "finalScore": "4 - 1",
-        "prediction": "Over 2.5 Goals",
-        "ihtimal": "71.43",
-        "odds": "1.37",
-        "matchCount": "14",
-        "matchLink": "4474329",
-        "status": "Won",
-        "predictedScore": "3-0",
-        "predictedScoreText": "3/14",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:14",
-        "patternScore": 67.39,
-        "patternText": "284.604/422.355",
-        "patternInfo": {
-            "m": 71,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 55
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "HIR",
-        "matchCode": "4474329",
-        "home": "Hajduk Split",
-        "away": "Rudes",
-        "firstHalf": "2 - 0",
-        "finalScore": "4 - 1",
-        "prediction": "1st Half Result 1",
-        "ihtimal": "71.43",
-        "odds": "1.46",
-        "matchCount": "14",
-        "matchLink": "4474329",
-        "status": "Won",
-        "predictedScore": "3-0",
-        "predictedScoreText": "3/14",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:14",
-        "patternScore": 67.42,
-        "patternText": "273.490/405.635",
-        "patternInfo": {
-            "m": 59,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 53
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "HIR",
-        "matchCode": "4474329",
-        "home": "Hajduk Split",
-        "away": "Rudes",
-        "firstHalf": "2 - 0",
-        "finalScore": "4 - 1",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "71.43",
-        "odds": "1.20",
-        "matchCount": "14",
-        "matchLink": "4474329",
-        "status": "Won",
-        "predictedScore": "3-0",
-        "predictedScoreText": "3/14",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:14",
-        "patternScore": 67.69,
-        "patternText": "285.182/421.277",
-        "patternInfo": {
-            "m": 65,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 61
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İTA",
-        "matchCode": "4475167",
-        "home": "AS Roma",
-        "away": "AC Monza",
-        "firstHalf": "3 - 0",
-        "finalScore": "4 - 0",
-        "prediction": "Match Result 1",
-        "ihtimal": "100.0",
-        "odds": "1.11",
-        "matchCount": "1",
-        "matchLink": "4475167",
-        "status": "Won",
-        "predictedScore": "3-1",
-        "predictedScoreText": "1/1",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:15",
-        "patternScore": 58.53,
-        "patternText": "299.859/512.356",
-        "patternInfo": {
-            "m": 107,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 86.67
-        },
-        "aiScore": 73
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İTA",
-        "matchCode": "4475167",
-        "home": "AS Roma",
-        "away": "AC Monza",
-        "firstHalf": "3 - 0",
-        "finalScore": "4 - 0",
-        "prediction": "Handicap (0:2) X",
-        "ihtimal": "100.0",
-        "odds": "3.81",
-        "matchCount": "1",
-        "matchLink": "4475167",
-        "status": "Lost",
-        "predictedScore": "3-1",
-        "predictedScoreText": "1/1",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:15",
-        "patternScore": 57.18,
-        "patternText": "264.564/462.680",
-        "patternInfo": {
-            "m": 77,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 86.67
-        },
-        "aiScore": 50
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İTA",
-        "matchCode": "4475167",
-        "home": "AS Roma",
-        "away": "AC Monza",
-        "firstHalf": "3 - 0",
-        "finalScore": "4 - 0",
-        "prediction": "Handicap (0:1) 1",
-        "ihtimal": "100.0",
-        "odds": "1.45",
-        "matchCount": "1",
-        "matchLink": "4475167",
-        "status": "Won",
-        "predictedScore": "3-1",
-        "predictedScoreText": "1/1",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:15",
-        "patternScore": 57.15,
-        "patternText": "268.976/470.658",
-        "patternInfo": {
-            "m": 86,
-            "s": 5,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 52
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İTA",
-        "matchCode": "4475167",
-        "home": "AS Roma",
-        "away": "AC Monza",
-        "firstHalf": "3 - 0",
-        "finalScore": "4 - 0",
-        "prediction": "HT/FT 1/1",
-        "ihtimal": "100.0",
-        "odds": "1.46",
-        "matchCount": "1",
-        "matchLink": "4475167",
-        "status": "Won",
-        "predictedScore": "3-1",
-        "predictedScoreText": "1/1",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:15",
-        "patternScore": 57.18,
-        "patternText": "268.342/469.256",
-        "patternInfo": {
-            "m": 86,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 86.67
-        },
-        "aiScore": 52
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İTA",
-        "matchCode": "4475167",
-        "home": "AS Roma",
-        "away": "AC Monza",
-        "firstHalf": "3 - 0",
-        "finalScore": "4 - 0",
-        "prediction": "Over 2.5 Goals",
-        "ihtimal": "100.0",
-        "odds": "1.17",
-        "matchCount": "1",
-        "matchLink": "4475167",
-        "status": "Won",
-        "predictedScore": "3-1",
-        "predictedScoreText": "1/1",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:15",
-        "patternScore": 57.82,
-        "patternText": "288.088/498.254",
-        "patternInfo": {
-            "m": 110,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 86.67
-        },
-        "aiScore": 61
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İTA",
-        "matchCode": "4475167",
-        "home": "AS Roma",
-        "away": "AC Monza",
-        "firstHalf": "3 - 0",
-        "finalScore": "4 - 0",
-        "prediction": "Over 3.5 Goals",
-        "ihtimal": "100.0",
-        "odds": "1.61",
-        "matchCount": "1",
-        "matchLink": "4475167",
-        "status": "Won",
-        "predictedScore": "3-1",
-        "predictedScoreText": "1/1",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:15",
-        "patternScore": 57.01,
-        "patternText": "270.616/474.722",
-        "patternInfo": {
-            "m": 94,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 86.67
-        },
-        "aiScore": 51
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İTA",
-        "matchCode": "4475167",
-        "home": "AS Roma",
-        "away": "AC Monza",
-        "firstHalf": "3 - 0",
-        "finalScore": "4 - 0",
-        "prediction": "Under 4.5 Goals",
-        "ihtimal": "100.0",
-        "odds": "1.27",
-        "matchCount": "1",
-        "matchLink": "4475167",
-        "status": "Won",
-        "predictedScore": "3-1",
-        "predictedScoreText": "1/1",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:15",
-        "patternScore": 58.32,
-        "patternText": "288.108/494.044",
-        "patternInfo": {
-            "m": 102,
-            "s": 8,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 60
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İTA",
-        "matchCode": "4475167",
-        "home": "AS Roma",
-        "away": "AC Monza",
-        "firstHalf": "3 - 0",
-        "finalScore": "4 - 0",
-        "prediction": "Both Teams to Score - Yes",
-        "ihtimal": "100.0",
-        "odds": "1.47",
-        "matchCount": "1",
-        "matchLink": "4475167",
-        "status": "Lost",
-        "predictedScore": "3-1",
-        "predictedScoreText": "1/1",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:15",
-        "patternScore": 57.32,
-        "patternText": "283.159/494.031",
-        "patternInfo": {
-            "m": 106,
-            "s": 5,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 52
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İTA",
-        "matchCode": "4475167",
-        "home": "AS Roma",
-        "away": "AC Monza",
-        "firstHalf": "3 - 0",
-        "finalScore": "4 - 0",
-        "prediction": "Total Goals 4-5",
-        "ihtimal": "100.0",
-        "odds": "2.39",
-        "matchCount": "1",
-        "matchLink": "4475167",
-        "status": "Won",
-        "predictedScore": "3-1",
-        "predictedScoreText": "1/1",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:15",
-        "patternScore": 57.05,
-        "patternText": "265.908/466.074",
-        "patternInfo": {
-            "m": 89,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 86.67
-        },
-        "aiScore": 50
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İTA",
-        "matchCode": "4475167",
-        "home": "AS Roma",
-        "away": "AC Monza",
-        "firstHalf": "3 - 0",
-        "finalScore": "4 - 0",
-        "prediction": "1st Half Result 1",
-        "ihtimal": "100.0",
-        "odds": "1.44",
-        "matchCount": "1",
-        "matchLink": "4475167",
-        "status": "Won",
-        "predictedScore": "3-1",
-        "predictedScoreText": "1/1",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:15",
-        "patternScore": 57.01,
-        "patternText": "273.416/479.600",
-        "patternInfo": {
-            "m": 93,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 86.67
-        },
-        "aiScore": 52
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İTA",
-        "matchCode": "4475167",
-        "home": "AS Roma",
-        "away": "AC Monza",
-        "firstHalf": "3 - 0",
-        "finalScore": "4 - 0",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "100.0",
-        "odds": "1.18",
-        "matchCount": "1",
-        "matchLink": "4475167",
-        "status": "Won",
-        "predictedScore": "3-1",
-        "predictedScoreText": "1/1",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:15",
-        "patternScore": 57.83,
-        "patternText": "280.550/485.088",
-        "patternInfo": {
-            "m": 102,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 86.67
-        },
-        "aiScore": 63
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İTA",
-        "matchCode": "4475167",
-        "home": "AS Roma",
-        "away": "AC Monza",
-        "firstHalf": "3 - 0",
-        "finalScore": "4 - 0",
-        "prediction": "1st Half Over 1.5",
-        "ihtimal": "100.0",
-        "odds": "1.65",
-        "matchCount": "1",
-        "matchLink": "4475167",
-        "status": "Won",
-        "predictedScore": "3-1",
-        "predictedScoreText": "1/1",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:15",
-        "patternScore": 56.94,
-        "patternText": "270.768/475.532",
-        "patternInfo": {
-            "m": 98,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 86.67
-        },
-        "aiScore": 51
-    },
-    {
-        "date": "29.11.2026 17:00",
-        "league": "İTA",
-        "matchCode": "4475167",
-        "home": "AS Roma",
-        "away": "AC Monza",
-        "firstHalf": "3 - 0",
-        "finalScore": "4 - 0",
-        "prediction": "1st Half Over 2.5",
-        "ihtimal": "100.0",
-        "odds": "3.33",
-        "matchCount": "1",
-        "matchLink": "4475167",
-        "status": "Won",
-        "predictedScore": "3-1",
-        "predictedScoreText": "1/1",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.11.2026 16:15",
-        "patternScore": 57.15,
-        "patternText": "264.556/462.922",
-        "patternInfo": {
-            "m": 77,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 86.67
-        },
-        "aiScore": 50
     },
     {
         "date": "29.11.2026 17:30",
@@ -3447,7 +2277,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "29.11.2026 18:15",
@@ -3477,7 +2307,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "29.11.2026 18:30",
@@ -3507,7 +2337,7 @@
             "e": 85,
             "b": 83.33
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "29.11.2026 18:30",
@@ -3537,7 +2367,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "29.11.2026 18:30",
@@ -3567,7 +2397,7 @@
             "e": 85,
             "b": 83.33
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "29.11.2026 18:30",
@@ -3597,7 +2427,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "29.11.2026 19:00",
@@ -3627,7 +2457,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "29.11.2026 19:00",
@@ -3777,7 +2607,7 @@
             "e": 85,
             "b": 84.62
         },
-        "aiScore": 56
+        "aiScore": 55
     },
     {
         "date": "29.11.2026 19:15",
@@ -3867,7 +2697,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "29.11.2026 18:00",
@@ -3897,7 +2727,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 56
     },
     {
         "date": "29.11.2026 18:00",
@@ -3927,7 +2757,7 @@
             "e": 85,
             "b": 94.12
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "29.11.2026 18:00",
@@ -3957,7 +2787,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "29.11.2026 18:00",
@@ -3987,7 +2817,7 @@
             "e": 85,
             "b": 79.17
         },
-        "aiScore": 57
+        "aiScore": 56
     },
     {
         "date": "29.11.2026 19:00",
@@ -4077,7 +2907,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "29.11.2026 19:00",
@@ -4107,7 +2937,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "29.11.2026 20:00",
@@ -4137,7 +2967,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "29.11.2026 20:00",
@@ -4257,7 +3087,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "29.11.2026 23:30",
@@ -4317,7 +3147,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "29.11.2026 23:30",
@@ -4377,7 +3207,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 51
+        "aiScore": 50
     },
     {
         "date": "29.11.2026 18:30",
@@ -4437,7 +3267,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "29.11.2026 18:30",
@@ -4467,7 +3297,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 53
+        "aiScore": 52
     },
     {
         "date": "29.11.2026 18:30",
@@ -4557,7 +3387,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "29.11.2026 18:30",
@@ -4707,7 +3537,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "29.11.2026 22:30",
@@ -4737,7 +3567,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "29.11.2026 22:30",
@@ -4767,7 +3597,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "29.11.2026 22:30",
@@ -4797,7 +3627,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "29.11.2026 22:30",
@@ -4857,7 +3687,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "29.11.2026 22:30",
@@ -4887,7 +3717,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "29.11.2026 19:30",
@@ -5037,7 +3867,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "29.11.2026 20:00",
@@ -5127,7 +3957,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "29.11.2026 20:00",
@@ -5187,7 +4017,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 53
+        "aiScore": 52
     },
     {
         "date": "29.11.2026 20:00",
@@ -5217,7 +4047,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 55
+        "aiScore": 54
     },
     {
         "date": "29.11.2026 20:00",
@@ -5247,7 +4077,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "29.11.2026 20:00",
@@ -5307,7 +4137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "29.11.2026 21:30",
@@ -5367,7 +4197,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "29.11.2026 19:45",
@@ -5397,7 +4227,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "29.11.2026 19:45",
@@ -5487,7 +4317,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 58
+        "aiScore": 57
     },
     {
         "date": "29.11.2026 20:00",
@@ -5577,7 +4407,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "29.11.2026 20:00",
@@ -5727,7 +4557,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "29.11.2026 21:30",
@@ -5787,7 +4617,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "29.11.2026 21:30",
@@ -6027,7 +4857,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "29.11.2026 23:30",
@@ -6057,7 +4887,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "29.11.2026 23:30",
@@ -6087,7 +4917,7 @@
             "e": 85,
             "b": 89.06
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "29.11.2026 23:30",
@@ -6177,7 +5007,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "30.11.2026 03:00",
@@ -6207,7 +5037,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "30.11.2026 03:00",
@@ -6387,7 +5217,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "30.11.2026 12:00",
@@ -6447,7 +5277,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 55
+        "aiScore": 54
     },
     {
         "date": "30.11.2026 12:00",
@@ -6477,7 +5307,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 96
+        "aiScore": 95
     },
     {
         "date": "01.12.2026 19:00",
@@ -6507,7 +5337,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "01.12.2026 19:00",
@@ -6567,7 +5397,7 @@
             "e": 85,
             "b": 86.79
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "01.12.2026 11:00",
@@ -6597,7 +5427,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "01.12.2026 16:30",
@@ -6627,7 +5457,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "01.12.2026 16:30",
@@ -6657,7 +5487,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "01.12.2026 17:00",
@@ -6687,7 +5517,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "01.12.2026 17:00",
@@ -6717,7 +5547,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "01.12.2026 17:00",
@@ -6777,7 +5607,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "01.12.2026 17:00",
@@ -6837,7 +5667,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "01.12.2026 17:00",
@@ -6867,7 +5697,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "01.12.2026 17:00",
@@ -6897,7 +5727,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "01.12.2026 18:00",
@@ -6987,7 +5817,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "01.12.2026 19:45",
@@ -7017,7 +5847,7 @@
             "e": 85,
             "b": 86.67
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "01.12.2026 19:45",
@@ -7047,7 +5877,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "01.12.2026 19:45",
@@ -7077,7 +5907,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "01.12.2026 19:45",
@@ -7137,7 +5967,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "01.12.2026 19:45",
@@ -7167,7 +5997,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "01.12.2026 19:45",
@@ -7227,7 +6057,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "01.12.2026 19:45",
@@ -7317,7 +6147,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "01.12.2026 19:45",
@@ -7347,7 +6177,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "01.12.2026 19:45",
@@ -7407,7 +6237,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "01.12.2026 19:45",
@@ -7467,7 +6297,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "01.12.2026 19:45",
@@ -7497,7 +6327,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "01.12.2026 19:45",
@@ -7587,7 +6417,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 58
+        "aiScore": 57
     },
     {
         "date": "01.12.2026 19:45",
@@ -7767,7 +6597,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "01.12.2026 19:45",
@@ -7827,7 +6657,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "01.12.2026 19:45",
@@ -7917,7 +6747,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "01.12.2026 19:45",
@@ -8157,7 +6987,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "01.12.2026 19:45",
@@ -8187,7 +7017,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "01.12.2026 19:45",
@@ -8217,7 +7047,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "01.12.2026 19:45",
@@ -8307,7 +7137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "01.12.2026 19:45",
@@ -8427,7 +7257,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "01.12.2026 19:45",
@@ -8457,7 +7287,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "01.12.2026 19:45",
@@ -8517,7 +7347,7 @@
             "e": 85,
             "b": 88.24
         },
-        "aiScore": 58
+        "aiScore": 57
     },
     {
         "date": "01.12.2026 19:45",
@@ -8577,7 +7407,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "01.12.2026 19:45",
@@ -8607,7 +7437,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "01.12.2026 19:45",
@@ -8697,7 +7527,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "01.12.2026 19:45",
@@ -8727,7 +7557,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 99
+        "aiScore": 98
     },
     {
         "date": "01.12.2026 19:45",
@@ -8757,7 +7587,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "01.12.2026 19:45",
@@ -8877,7 +7707,7 @@
             "e": 85,
             "b": 86.11
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "01.12.2026 19:45",
@@ -9027,7 +7857,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "01.12.2026 19:45",
@@ -9057,7 +7887,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "01.12.2026 19:45",
@@ -9087,7 +7917,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "01.12.2026 19:45",
@@ -9147,7 +7977,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "01.12.2026 19:45",
@@ -9177,7 +8007,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "01.12.2026 19:45",
@@ -9207,7 +8037,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "01.12.2026 19:45",
@@ -9237,7 +8067,7 @@
             "e": 85,
             "b": 86.67
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "01.12.2026 19:45",
@@ -9297,7 +8127,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 96
+        "aiScore": 95
     },
     {
         "date": "01.12.2026 19:45",
@@ -9327,7 +8157,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "01.12.2026 19:45",
@@ -9387,7 +8217,7 @@
             "e": 85,
             "b": 90.48
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "01.12.2026 19:45",
@@ -9447,7 +8277,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "01.12.2026 20:00",
@@ -9537,7 +8367,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "01.12.2026 20:00",
@@ -9627,7 +8457,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "01.12.2026 20:00",
@@ -9687,7 +8517,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "30.11.2026 12:05",
@@ -9747,7 +8577,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "30.11.2026 11:30",
@@ -9867,7 +8697,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "01.12.2026 14:30",
@@ -9897,7 +8727,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "01.12.2026 14:30",
@@ -9927,7 +8757,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "01.12.2026 14:30",
@@ -9957,7 +8787,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "01.12.2026 15:00",
@@ -9987,7 +8817,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "01.12.2026 16:00",
@@ -10017,7 +8847,7 @@
             "e": 85,
             "b": 88.24
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "01.12.2026 16:00",
@@ -10077,7 +8907,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "01.12.2026 16:35",
@@ -10227,7 +9057,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "01.12.2026 19:45",
@@ -10257,7 +9087,7 @@
             "e": 85,
             "b": 86.96
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "01.12.2026 19:45",
@@ -10347,7 +9177,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "02.12.2026 17:00",
@@ -10377,7 +9207,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "02.12.2026 17:00",
@@ -10407,7 +9237,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "02.12.2026 17:00",
@@ -10437,7 +9267,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "02.12.2026 17:00",
@@ -10467,7 +9297,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 55
+        "aiScore": 54
     },
     {
         "date": "02.12.2026 17:00",
@@ -10527,7 +9357,7 @@
             "e": 85,
             "b": 94.12
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "02.12.2026 17:00",
@@ -10647,7 +9477,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "02.12.2026 19:00",
@@ -10677,7 +9507,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "02.12.2026 19:00",
@@ -10707,7 +9537,7 @@
             "e": 85,
             "b": 92.59
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "02.12.2026 19:30",
@@ -10737,7 +9567,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "02.12.2026 19:30",
@@ -10767,7 +9597,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 53
+        "aiScore": 52
     },
     {
         "date": "02.12.2026 19:30",
@@ -10887,7 +9717,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 54
+        "aiScore": 53
     },
     {
         "date": "02.12.2026 19:30",
@@ -10917,7 +9747,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "02.12.2026 19:30",
@@ -10947,7 +9777,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 55
+        "aiScore": 54
     },
     {
         "date": "02.12.2026 19:30",
@@ -10977,7 +9807,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "02.12.2026 19:30",
@@ -11067,7 +9897,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "02.12.2026 19:30",
@@ -11157,7 +9987,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "02.12.2026 19:30",
@@ -11217,7 +10047,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 58
+        "aiScore": 57
     },
     {
         "date": "02.12.2026 19:30",
@@ -11247,7 +10077,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 56
+        "aiScore": 55
     },
     {
         "date": "02.12.2026 19:45",
@@ -11277,7 +10107,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 54
+        "aiScore": 53
     },
     {
         "date": "02.12.2026 19:45",
@@ -11337,7 +10167,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 58
+        "aiScore": 57
     },
     {
         "date": "02.12.2026 19:45",
@@ -11367,7 +10197,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "02.12.2026 19:45",
@@ -11487,7 +10317,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "02.12.2026 19:45",
@@ -11547,7 +10377,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "02.12.2026 19:45",
@@ -11577,7 +10407,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 56
     },
     {
         "date": "02.12.2026 19:45",
@@ -11607,7 +10437,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 53
+        "aiScore": 52
     },
     {
         "date": "02.12.2026 19:45",
@@ -11637,7 +10467,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 51
+        "aiScore": 50
     },
     {
         "date": "02.12.2026 19:45",
@@ -11787,7 +10617,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 52
+        "aiScore": 51
     },
     {
         "date": "02.12.2026 19:45",
@@ -11847,7 +10677,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "02.12.2026 19:45",
@@ -11877,7 +10707,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 56
+        "aiScore": 55
     },
     {
         "date": "02.12.2026 19:45",
@@ -11997,7 +10827,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "02.12.2026 19:45",
@@ -12027,7 +10857,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "02.12.2026 19:45",
@@ -12057,7 +10887,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "02.12.2026 19:45",
@@ -12207,7 +11037,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 58
+        "aiScore": 57
     },
     {
         "date": "02.12.2026 19:45",
@@ -12267,7 +11097,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "02.12.2026 19:45",
@@ -12477,7 +11307,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "02.12.2026 20:15",
@@ -12507,7 +11337,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 57
+        "aiScore": 56
     },
     {
         "date": "02.12.2026 20:15",
@@ -12597,7 +11427,7 @@
             "e": 85,
             "b": 94.12
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "02.12.2026 20:15",
@@ -12627,7 +11457,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "02.12.2026 20:15",
@@ -12687,7 +11517,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "02.12.2026 20:15",
@@ -12717,7 +11547,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "02.12.2026 20:15",
@@ -12807,7 +11637,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "02.12.2026 20:15",
@@ -12957,7 +11787,7 @@
             "e": 85,
             "b": 87.1
         },
-        "aiScore": 58
+        "aiScore": 57
     },
     {
         "date": "02.12.2026 20:15",
@@ -13017,7 +11847,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "02.12.2026 20:15",
@@ -13107,7 +11937,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "02.12.2026 23:00",
@@ -13167,7 +11997,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "02.12.2026 23:00",
@@ -13287,7 +12117,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 58
+        "aiScore": 57
     },
     {
         "date": "02.12.2026 23:00",
@@ -13407,7 +12237,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "03.12.2026 00:00",
@@ -13467,7 +12297,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "03.12.2026 00:00",
@@ -13497,7 +12327,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "03.12.2026 00:30",
@@ -13527,7 +12357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "03.12.2026 00:30",
@@ -13617,7 +12447,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "03.12.2026 00:30",
@@ -13767,7 +12597,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 54
+        "aiScore": 53
     },
     {
         "date": "03.12.2026 00:30",
@@ -13917,7 +12747,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "03.12.2026 00:30",
@@ -14037,7 +12867,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "03.12.2026 00:30",
@@ -14097,7 +12927,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "03.12.2026 00:30",
@@ -14217,7 +13047,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "03.12.2026 00:30",
@@ -14307,7 +13137,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 57
+        "aiScore": 56
     },
     {
         "date": "30.11.2026 12:45",
@@ -14397,7 +13227,7 @@
             "e": 85,
             "b": 90.62
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "30.11.2026 14:00",
@@ -14427,7 +13257,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 55
+        "aiScore": 54
     },
     {
         "date": "30.11.2026 14:00",
@@ -14487,7 +13317,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "30.11.2026 15:00",
@@ -14637,7 +13467,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 54
+        "aiScore": 53
     },
     {
         "date": "01.12.2026 12:25",
@@ -14667,7 +13497,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "01.12.2026 15:00",
@@ -14697,7 +13527,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "01.12.2026 16:40",
@@ -14757,7 +13587,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 52
+        "aiScore": 51
     },
     {
         "date": "01.12.2026 16:40",
@@ -14907,7 +13737,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 56
     },
     {
         "date": "01.12.2026 18:00",
@@ -15297,7 +14127,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "02.12.2026 12:00",
@@ -15327,7 +14157,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "02.12.2026 17:00",
@@ -15447,7 +14277,7 @@
             "e": 85,
             "b": 92.59
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "02.12.2026 17:30",
@@ -15507,7 +14337,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "02.12.2026 17:30",
@@ -15597,7 +14427,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 57
+        "aiScore": 56
     },
     {
         "date": "02.12.2026 17:30",
@@ -15627,7 +14457,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "02.12.2026 17:30",
@@ -15807,7 +14637,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "03.12.2026 00:30",
@@ -15837,7 +14667,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "03.12.2026 00:30",
@@ -15987,7 +14817,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "03.12.2026 00:30",
@@ -16047,7 +14877,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "03.12.2026 00:30",
@@ -16167,7 +14997,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "03.12.2026 00:30",
@@ -16227,7 +15057,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "03.12.2026 00:30",
@@ -16377,7 +15207,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "03.12.2026 03:00",
@@ -16497,7 +15327,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "03.12.2026 03:00",
@@ -16587,7 +15417,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 56
+        "aiScore": 55
     },
     {
         "date": "03.12.2026 12:45",
@@ -16617,7 +15447,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "03.12.2026 12:45",
@@ -16677,7 +15507,7 @@
             "e": 85,
             "b": 94.74
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "03.12.2026 12:45",
@@ -16737,7 +15567,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "03.12.2026 14:40",
@@ -16797,7 +15627,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "03.12.2026 15:25",
@@ -16857,7 +15687,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "03.12.2026 16:30",
@@ -16887,7 +15717,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "03.12.2026 16:30",
@@ -16947,7 +15777,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "30.11.2026 11:00",
@@ -17037,7 +15867,7 @@
             "e": 85,
             "b": 93.75
         },
-        "aiScore": 52
+        "aiScore": 51
     },
     {
         "date": "30.11.2026 11:00",
@@ -17067,7 +15897,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 54
+        "aiScore": 53
     },
     {
         "date": "30.11.2026 12:00",
@@ -17217,7 +16047,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "30.11.2026 13:00",
@@ -17247,7 +16077,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "30.11.2026 15:30",
@@ -17307,7 +16137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "01.12.2026 10:00",
@@ -17427,7 +16257,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "01.12.2026 12:15",
@@ -17457,7 +16287,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "01.12.2026 12:15",
@@ -17517,7 +16347,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "01.12.2026 12:15",
@@ -17577,7 +16407,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "01.12.2026 12:15",
@@ -17607,7 +16437,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "01.12.2026 12:15",
@@ -17637,7 +16467,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "01.12.2026 12:15",
@@ -17697,7 +16527,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "02.12.2026 22:00",
@@ -17787,7 +16617,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "03.12.2026 00:00",
@@ -17847,7 +16677,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "03.12.2026 00:00",
@@ -17877,7 +16707,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "03.12.2026 00:30",
@@ -17907,7 +16737,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "03.12.2026 00:30",
@@ -18057,7 +16887,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "03.12.2026 15:30",
@@ -18087,7 +16917,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "03.12.2026 15:30",
@@ -18117,7 +16947,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 54
+        "aiScore": 53
     },
     {
         "date": "03.12.2026 15:30",
@@ -18147,7 +16977,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "03.12.2026 16:30",
@@ -18177,7 +17007,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "03.12.2026 16:45",
@@ -18447,7 +17277,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "03.12.2026 18:00",
@@ -18567,7 +17397,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "03.12.2026 18:00",
@@ -18597,7 +17427,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "03.12.2026 19:45",
@@ -18627,7 +17457,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "03.12.2026 19:45",
@@ -18717,7 +17547,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "03.12.2026 20:00",
@@ -18867,7 +17697,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "03.12.2026 21:00",
@@ -18927,7 +17757,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "30.11.2026 12:00",
@@ -18957,7 +17787,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "30.11.2026 12:35",
@@ -18987,7 +17817,7 @@
             "e": 85,
             "b": 89.47
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "30.11.2026 12:35",
@@ -19047,7 +17877,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "30.11.2026 15:00",
@@ -19107,7 +17937,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 56
+        "aiScore": 55
     },
     {
         "date": "30.11.2026 15:00",
@@ -19167,7 +17997,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "30.11.2026 15:00",
@@ -19197,7 +18027,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 52
+        "aiScore": 51
     },
     {
         "date": "30.11.2026 16:30",
@@ -19287,7 +18117,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 54
+        "aiScore": 53
     },
     {
         "date": "30.11.2026 16:30",
@@ -19347,7 +18177,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "30.11.2026 16:35",
@@ -19407,7 +18237,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "30.11.2026 16:35",
@@ -19437,7 +18267,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "30.11.2026 16:35",
@@ -19467,7 +18297,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 97
+        "aiScore": 96
     },
     {
         "date": "30.11.2026 16:35",
@@ -19497,7 +18327,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "30.11.2026 12:00",
@@ -19527,7 +18357,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "30.11.2026 12:00",
@@ -19647,7 +18477,7 @@
             "e": 85,
             "b": 89.47
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "30.11.2026 13:00",
@@ -19707,7 +18537,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "30.11.2026 13:00",
@@ -19737,7 +18567,7 @@
             "e": 85,
             "b": 94.12
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "01.12.2026 13:00",
@@ -19767,7 +18597,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "01.12.2026 13:00",
@@ -19917,7 +18747,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 58
+        "aiScore": 57
     },
     {
         "date": "01.12.2026 13:00",
@@ -19947,7 +18777,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "01.12.2026 15:00",
@@ -19977,7 +18807,7 @@
             "e": 85,
             "b": 90.48
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "01.12.2026 15:00",
@@ -20037,7 +18867,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "01.12.2026 18:00",
@@ -20067,7 +18897,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "30.11.2026 12:30",
@@ -20127,7 +18957,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "01.12.2026 12:00",
@@ -20187,7 +19017,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "01.12.2026 12:00",
@@ -20247,7 +19077,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "01.12.2026 17:00",
@@ -20277,7 +19107,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 55
+        "aiScore": 54
     },
     {
         "date": "01.12.2026 17:00",
@@ -20397,7 +19227,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "30.11.2026 18:00",
@@ -20457,7 +19287,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "30.11.2026 18:00",
@@ -20547,7 +19377,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "30.11.2026 15:00",
@@ -20607,7 +19437,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "30.11.2026 15:00",
@@ -20727,7 +19557,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "30.11.2026 16:00",
@@ -20787,7 +19617,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "01.12.2026 19:00",
@@ -20817,7 +19647,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "01.12.2026 19:00",
@@ -20967,7 +19797,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "04.12.2026 00:00",
@@ -20997,7 +19827,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "30.11.2026 19:00",
@@ -21057,7 +19887,7 @@
             "e": 85,
             "b": 84.62
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "30.11.2026 14:00",
@@ -21147,7 +19977,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "30.11.2026 14:15",
@@ -21177,7 +20007,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "01.12.2026 13:00",
@@ -21207,7 +20037,7 @@
             "e": 85,
             "b": 88.14
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "01.12.2026 13:00",
@@ -21267,7 +20097,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "01.12.2026 16:00",
@@ -21417,7 +20247,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "30.11.2026 14:20",
@@ -21447,7 +20277,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 55
+        "aiScore": 54
     },
     {
         "date": "30.11.2026 14:20",
@@ -21597,7 +20427,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "30.11.2026 18:00",
@@ -21627,7 +20457,7 @@
             "e": 85,
             "b": 83.33
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "30.11.2026 19:30",
@@ -21657,7 +20487,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "30.11.2026 19:30",
@@ -21747,7 +20577,7 @@
             "e": 85,
             "b": 95.0
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "01.12.2026 12:00",
@@ -21807,7 +20637,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "30.11.2026 16:00",
@@ -22017,7 +20847,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "03.12.2026 11:00",
@@ -22047,7 +20877,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "03.12.2026 11:00",
@@ -22107,7 +20937,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "30.11.2026 15:30",
@@ -22197,7 +21027,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 53
+        "aiScore": 52
     },
     {
         "date": "30.11.2026 19:00",
@@ -22227,7 +21057,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "30.11.2026 16:00",
@@ -22377,7 +21207,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "01.12.2026 19:00",
@@ -22407,7 +21237,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "01.12.2026 19:00",
@@ -22467,7 +21297,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "01.12.2026 20:00",
@@ -22527,7 +21357,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "01.12.2026 20:00",
@@ -22587,7 +21417,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "02.12.2026 20:30",
@@ -22707,7 +21537,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "01.12.2026 17:00",
@@ -22767,7 +21597,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "02.12.2026 12:15",
@@ -22797,7 +21627,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 55
+        "aiScore": 54
     },
     {
         "date": "02.12.2026 12:15",
@@ -22947,7 +21777,7 @@
             "e": 85,
             "b": 88.0
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "30.11.2026 17:30",
@@ -23007,7 +21837,7 @@
             "e": 85,
             "b": 83.33
         },
-        "aiScore": 56
+        "aiScore": 55
     },
     {
         "date": "30.11.2026 17:30",
@@ -23097,7 +21927,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "30.11.2026 18:00",
@@ -23157,7 +21987,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "30.11.2026 18:00",
@@ -23187,7 +22017,7 @@
             "e": 85,
             "b": 96.3
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "30.11.2026 18:00",
@@ -23247,7 +22077,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "30.11.2026 18:00",
@@ -23337,7 +22167,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 56
     },
     {
         "date": "30.11.2026 18:00",
@@ -23367,7 +22197,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 55
+        "aiScore": 54
     },
     {
         "date": "30.11.2026 18:00",
@@ -23427,7 +22257,7 @@
             "e": 85,
             "b": 93.75
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "30.11.2026 18:00",
@@ -23607,7 +22437,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 56
+        "aiScore": 55
     },
     {
         "date": "30.11.2026 19:00",
@@ -23727,7 +22557,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "30.11.2026 19:45",
@@ -23787,7 +22617,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 55
+        "aiScore": 54
     },
     {
         "date": "30.11.2026 19:45",
@@ -23817,7 +22647,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "30.11.2026 19:30",
@@ -23937,7 +22767,7 @@
             "e": 85,
             "b": 88.24
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "30.11.2026 19:30",
@@ -24057,7 +22887,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 98
+        "aiScore": 97
     },
     {
         "date": "30.11.2026 20:00",
@@ -24087,7 +22917,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 56
     },
     {
         "date": "30.11.2026 20:00",
@@ -24117,7 +22947,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 54
+        "aiScore": 53
     },
     {
         "date": "30.11.2026 20:00",
@@ -24147,7 +22977,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "30.11.2026 20:00",
@@ -24267,7 +23097,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "30.11.2026 20:15",
@@ -24327,7 +23157,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "30.11.2026 20:15",
@@ -24387,7 +23217,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "01.12.2026 01:00",
@@ -24403,11 +23233,11 @@
         "matchCount": "74",
         "matchLink": "4562950",
         "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "11/74",
+        "predictedScore": "2-0",
+        "predictedScoreText": "13/99",
         "mbs": 3,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "30.11.2026 22:26",
+        "tahminUpdatedAt": "30.11.2026 23:02",
         "patternScore": 70.75,
         "patternText": "420.886/594.900",
         "patternInfo": {
