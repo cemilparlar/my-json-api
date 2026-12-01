@@ -687,7 +687,7 @@
             "e": 85,
             "b": 86.67
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "01.12.2026 19:45",
@@ -1933,11 +1933,11 @@
         "matchCount": "64",
         "matchLink": "4489992",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "1-0",
+        "predictedScoreText": "9/40",
         "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "01.12.2026 13:51",
         "patternScore": 69.74,
         "patternText": "248.084/355.712",
         "patternInfo": {
@@ -1963,11 +1963,11 @@
         "matchCount": "64",
         "matchLink": "4489992",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "1-0",
+        "predictedScoreText": "9/40",
         "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "01.12.2026 13:51",
         "patternScore": 69.05,
         "patternText": "247.265/358.120",
         "patternInfo": {
@@ -2383,8 +2383,8 @@
         "matchCount": "25",
         "matchLink": "4489438",
         "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "4/25",
+        "predictedScore": "1-4",
+        "predictedScoreText": "4/22",
         "mbs": 2,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -2413,8 +2413,8 @@
         "matchCount": "25",
         "matchLink": "4489438",
         "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "4/25",
+        "predictedScore": "1-4",
+        "predictedScoreText": "4/22",
         "mbs": 2,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -2443,8 +2443,8 @@
         "matchCount": "25",
         "matchLink": "4489438",
         "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "4/25",
+        "predictedScore": "1-4",
+        "predictedScoreText": "4/22",
         "mbs": 2,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -2473,8 +2473,8 @@
         "matchCount": "25",
         "matchLink": "4489438",
         "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "4/25",
+        "predictedScore": "1-4",
+        "predictedScoreText": "4/22",
         "mbs": 2,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -5157,7 +5157,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "02.12.2026 19:45",
@@ -6387,7 +6387,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "02.12.2026 20:15",
@@ -7407,7 +7407,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "03.12.2026 00:30",
@@ -8937,7 +8937,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "03.12.2026 00:30",
@@ -14637,7 +14637,7 @@
             "e": 85,
             "b": 96.3
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "30.11.2026 18:00",
@@ -16617,7 +16617,7 @@
             "e": 85,
             "b": 94.74
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "02.12.2026 12:30",
@@ -16947,7 +16947,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "01.12.2026 10:00",
@@ -17397,7 +17397,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 90
+        "aiScore": 91
     },
     {
         "date": "01.12.2026 10:30",
@@ -20503,11 +20503,11 @@
         "matchCount": "45",
         "matchLink": "4579597",
         "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "8/45",
+        "predictedScore": null,
+        "predictedScoreText": null,
         "mbs": 3,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "01.12.2026 13:18",
+        "tahminUpdatedAt": "01.12.2026 13:50",
         "patternScore": 68.4,
         "patternText": "215.568/315.180",
         "patternInfo": {
@@ -20728,5 +20728,65 @@
             "b": 100.0
         },
         "aiScore": 64
+    },
+    {
+        "date": "01.12.2026 19:25",
+        "league": "KDK",
+        "matchCode": "4583117",
+        "home": "Scotland Women",
+        "away": "Sweden Women",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "74.19",
+        "odds": "1.08",
+        "matchCount": "31",
+        "matchLink": "4583117",
+        "status": "Pending",
+        "predictedScore": "0-3",
+        "predictedScoreText": "5/31",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "01.12.2026 13:37",
+        "patternScore": 70.65,
+        "patternText": "311.943/441.553",
+        "patternInfo": {
+            "m": 65,
+            "s": 6,
+            "f": 0,
+            "e": 85,
+            "b": 88.89
+        },
+        "aiScore": 90
+    },
+    {
+        "date": "01.12.2026 19:30",
+        "league": "BOSN",
+        "matchCode": "4550905",
+        "home": "FK Zeljeznicar",
+        "away": "FK Sloga Doboj",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 1X",
+        "ihtimal": "71.32",
+        "odds": "1.14",
+        "matchCount": "380",
+        "matchLink": "4550905",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "63/380",
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 69.17,
+        "patternText": "239.638/346.462",
+        "patternInfo": {
+            "m": 40,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 87.5
+        },
+        "aiScore": 67
     }
 ]
