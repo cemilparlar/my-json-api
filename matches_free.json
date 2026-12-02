@@ -27,7 +27,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 90
     },
     {
         "date": "08.12.2026 19:45",
@@ -957,7 +957,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 68
     },
     {
         "date": "02.12.2026 19:30",
@@ -2277,7 +2277,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "02.12.2026 20:15",
@@ -3147,7 +3147,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 82
+        "aiScore": 83
     },
     {
         "date": "03.12.2026 00:00",
@@ -3417,7 +3417,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 60
+        "aiScore": 61
     },
     {
         "date": "03.12.2026 00:30",
@@ -4200,36 +4200,6 @@
         "aiScore": 78
     },
     {
-        "date": "02.12.2026 12:00",
-        "league": "BOSN",
-        "matchCode": "4550902",
-        "home": "Bsk Banja Luka",
-        "away": "FK Siroki Brijeg",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "70.62",
-        "odds": "1.15",
-        "matchCount": "177",
-        "matchLink": "4550902",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "27/177",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.67,
-        "patternText": "275.967/390.520",
-        "patternInfo": {
-            "m": 56,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 91.67
-        },
-        "aiScore": 68
-    },
-    {
         "date": "02.12.2026 17:00",
         "league": "YUK",
         "matchCode": "4579189",
@@ -4647,7 +4617,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 79
+        "aiScore": 80
     },
     {
         "date": "03.12.2026 00:30",
@@ -7227,7 +7197,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 84
+        "aiScore": 85
     },
     {
         "date": "03.12.2026 11:00",
@@ -7377,7 +7347,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 78
     },
     {
         "date": "02.12.2026 20:30",
@@ -10767,7 +10737,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 63
+        "aiScore": 64
     },
     {
         "date": "02.12.2026 11:00",
@@ -11367,7 +11337,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "01.12.2026 19:45",
@@ -13197,7 +13167,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "01.12.2026 18:00",
@@ -13767,7 +13737,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "01.12.2026 19:00",
@@ -15807,7 +15777,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "01.12.2026 20:00",
@@ -16527,7 +16497,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 66
     },
     {
         "date": "02.12.2026 10:00",
@@ -16707,7 +16677,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 62
+        "aiScore": 63
     },
     {
         "date": "02.12.2026 10:00",
@@ -17038,5 +17008,65 @@
             "b": 100.0
         },
         "aiScore": 69
+    },
+    {
+        "date": "02.12.2026 12:00",
+        "league": "BOSN",
+        "matchCode": "4550902",
+        "home": "Bsk Banja Luka",
+        "away": "FK Siroki Brijeg",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 1X",
+        "ihtimal": "76.19",
+        "odds": "1.10",
+        "matchCount": "210",
+        "matchLink": "4550902",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "28/210",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.12.2026 06:02",
+        "patternScore": 70.14,
+        "patternText": "224.115/319.528",
+        "patternInfo": {
+            "m": 49,
+            "s": 1,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 76
+    },
+    {
+        "date": "02.12.2026 12:00",
+        "league": "BOSN",
+        "matchCode": "4550902",
+        "home": "Bsk Banja Luka",
+        "away": "FK Siroki Brijeg",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "70.0",
+        "odds": "1.25",
+        "matchCount": "210",
+        "matchLink": "4550902",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "28/210",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.12.2026 06:02",
+        "patternScore": 68.7,
+        "patternText": "200.297/291.570",
+        "patternInfo": {
+            "m": 42,
+            "s": 2,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 59
     }
 ]
