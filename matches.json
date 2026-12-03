@@ -417,7 +417,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "02.12.2026 23:00",
@@ -717,7 +717,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "03.12.2026 14:40",
@@ -897,7 +897,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "03.12.2026 16:30",
@@ -987,7 +987,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 65
     },
     {
         "date": "03.12.2026 00:00",
@@ -1017,7 +1017,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "03.12.2026 00:00",
@@ -1317,7 +1317,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "03.12.2026 16:45",
@@ -1407,7 +1407,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "03.12.2026 17:00",
@@ -1707,7 +1707,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "03.12.2026 18:00",
@@ -2037,7 +2037,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "03.12.2026 23:00",
@@ -2098,126 +2098,6 @@
             "b": 100.0
         },
         "aiScore": 64
-    },
-    {
-        "date": "03.12.2026 11:00",
-        "league": "POLK",
-        "matchCode": "4579214",
-        "home": "Gornik Leczna",
-        "away": "Wisla Plock",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "71.31",
-        "odds": "1.14",
-        "matchCount": "122",
-        "matchLink": "4579214",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 05:09",
-        "patternScore": 70.32,
-        "patternText": "262.343/373.045",
-        "patternInfo": {
-            "m": 59,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 92.31
-        },
-        "aiScore": 77
-    },
-    {
-        "date": "03.12.2026 11:00",
-        "league": "POLK",
-        "matchCode": "4579214",
-        "home": "Gornik Leczna",
-        "away": "Wisla Plock",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "73.77",
-        "odds": "1.19",
-        "matchCount": "122",
-        "matchLink": "4579214",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 05:09",
-        "patternScore": 68.82,
-        "patternText": "203.764/296.090",
-        "patternInfo": {
-            "m": 51,
-            "s": 2,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 66
-    },
-    {
-        "date": "03.12.2026 11:00",
-        "league": "POLK",
-        "matchCode": "4579214",
-        "home": "Gornik Leczna",
-        "away": "Wisla Plock",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "75.41",
-        "odds": "1.08",
-        "matchCount": "122",
-        "matchLink": "4579214",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 05:09",
-        "patternScore": 69.75,
-        "patternText": "210.715/302.114",
-        "patternInfo": {
-            "m": 53,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 80
-    },
-    {
-        "date": "03.12.2026 11:00",
-        "league": "POLK",
-        "matchCode": "4579214",
-        "home": "Gornik Leczna",
-        "away": "Wisla Plock",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "72.13",
-        "odds": "1.27",
-        "matchCount": "122",
-        "matchLink": "4579214",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 05:09",
-        "patternScore": 68.02,
-        "patternText": "198.329/291.564",
-        "patternInfo": {
-            "m": 48,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 58
     },
     {
         "date": "03.12.2026 19:00",
@@ -2488,66 +2368,6 @@
             "b": 87.5
         },
         "aiScore": 69
-    },
-    {
-        "date": "01.12.2026 23:20",
-        "league": "KOL",
-        "matchCode": "4582087",
-        "home": "Atletico Bucaramanga",
-        "away": "Deportivo Cali",
-        "firstHalf": "2 - 0",
-        "finalScore": "4 - 1",
-        "prediction": "Double Chance 1X",
-        "ihtimal": "74.84",
-        "odds": "1.16",
-        "matchCount": "322",
-        "matchLink": "4582087",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "40/322",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "01.12.2026 22:37",
-        "patternScore": 69.43,
-        "patternText": "198.332/285.665",
-        "patternInfo": {
-            "m": 50,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 88.89
-        },
-        "aiScore": 70
-    },
-    {
-        "date": "01.12.2026 23:20",
-        "league": "KOL",
-        "matchCode": "4582087",
-        "home": "Atletico Bucaramanga",
-        "away": "Deportivo Cali",
-        "firstHalf": "2 - 0",
-        "finalScore": "4 - 1",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "73.29",
-        "odds": "1.08",
-        "matchCount": "322",
-        "matchLink": "4582087",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "40/322",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "01.12.2026 22:37",
-        "patternScore": 70.36,
-        "patternText": "205.272/291.727",
-        "patternInfo": {
-            "m": 49,
-            "s": 7,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 87
     },
     {
         "date": "01.12.2026 23:30",
@@ -3147,7 +2967,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "02.12.2026 20:00",
@@ -3207,7 +3027,7 @@
             "e": 85,
             "b": 94.44
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "02.12.2026 08:30",
@@ -3387,7 +3207,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "03.12.2026 12:15",
@@ -3897,7 +3717,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "02.12.2026 10:00",
@@ -4407,7 +4227,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 65
+        "aiScore": 66
     },
     {
         "date": "03.12.2026 12:15",
@@ -4617,7 +4437,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "03.12.2026 16:00",
@@ -4647,7 +4467,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "03.12.2026 18:30",
@@ -4707,7 +4527,7 @@
             "e": 85,
             "b": 86.36
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "02.12.2026 10:30",
@@ -5217,7 +5037,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "02.12.2026 11:00",
@@ -5307,7 +5127,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 63
+        "aiScore": 64
     },
     {
         "date": "02.12.2026 11:00",
@@ -5337,7 +5157,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "02.12.2026 11:00",
@@ -5607,7 +5427,7 @@
             "e": 85,
             "b": 82.35
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "02.12.2026 13:00",
@@ -5667,7 +5487,7 @@
             "e": 85,
             "b": 94.74
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "03.12.2026 17:45",
@@ -5757,7 +5577,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "02.12.2026 13:00",
@@ -5997,7 +5817,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "02.12.2026 14:30",
@@ -6507,7 +6327,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "02.12.2026 15:00",
@@ -6567,7 +6387,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "02.12.2026 14:30",
@@ -6627,7 +6447,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "02.12.2026 15:00",
@@ -6687,7 +6507,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "02.12.2026 19:45",
@@ -6837,7 +6657,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "02.12.2026 15:00",
@@ -7077,7 +6897,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "02.12.2026 17:00",
@@ -7257,7 +7077,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "02.12.2026 17:00",
@@ -7407,7 +7227,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "02.12.2026 17:00",
@@ -9027,7 +8847,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "02.12.2026 19:00",
@@ -9117,7 +8937,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "02.12.2026 19:30",
@@ -9207,7 +9027,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "02.12.2026 19:30",
@@ -9327,7 +9147,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "03.12.2026 00:00",
@@ -9537,7 +9357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "02.12.2026 19:30",
@@ -10077,7 +9897,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "02.12.2026 19:45",
@@ -10167,7 +9987,7 @@
             "e": 85,
             "b": 88.46
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "02.12.2026 20:15",
@@ -10407,7 +10227,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "02.12.2026 20:00",
@@ -10497,7 +10317,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "02.12.2026 20:00",
@@ -10677,7 +10497,7 @@
             "e": 85,
             "b": 94.12
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "02.12.2026 20:15",
@@ -10887,7 +10707,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "02.12.2026 20:15",
@@ -11007,7 +10827,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "02.12.2026 20:15",
@@ -12567,7 +12387,7 @@
             "e": 85,
             "b": 86.67
         },
-        "aiScore": 57
+        "aiScore": 58
     },
     {
         "date": "03.12.2026 00:30",
@@ -12717,7 +12537,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "03.12.2026 00:30",
@@ -12822,7 +12642,7 @@
         "odds": "1.16",
         "matchCount": "39",
         "matchLink": "4579804",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-0",
         "predictedScoreText": "6/39",
         "mbs": 1,
@@ -12852,7 +12672,7 @@
         "odds": "1.08",
         "matchCount": "39",
         "matchLink": "4579804",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-0",
         "predictedScoreText": "6/39",
         "mbs": 1,
@@ -12882,7 +12702,7 @@
         "odds": "1.10",
         "matchCount": "39",
         "matchLink": "4579804",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-0",
         "predictedScoreText": "6/39",
         "mbs": 1,
@@ -12912,7 +12732,7 @@
         "odds": "1.14",
         "matchCount": "39",
         "matchLink": "4579804",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-0",
         "predictedScoreText": "6/39",
         "mbs": 1,
@@ -12942,7 +12762,7 @@
         "odds": "1.16",
         "matchCount": "39",
         "matchLink": "4579804",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-0",
         "predictedScoreText": "6/39",
         "mbs": 1,
@@ -12972,7 +12792,7 @@
         "odds": "1.07",
         "matchCount": "39",
         "matchLink": "4579804",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-0",
         "predictedScoreText": "6/39",
         "mbs": 1,
@@ -13287,7 +13107,7 @@
             "e": 85,
             "b": 84.0
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "03.12.2026 02:00",
@@ -13417,10 +13237,10 @@
         "away": "Shan United FC",
         "firstHalf": "-",
         "finalScore": "-",
-        "prediction": "Match Result 2",
+        "prediction": "Both Teams to Score - Yes",
         "ihtimal": "100.0",
-        "odds": "1.09",
-        "matchCount": "2",
+        "odds": "1.28",
+        "matchCount": "1",
         "matchLink": "4571884",
         "status": "Pending",
         "predictedScore": "4-3",
@@ -13428,15 +13248,195 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "03.12.2026 05:08",
-        "patternScore": 57.47,
-        "patternText": "208.042/362.006",
+        "patternScore": 55.73,
+        "patternText": "193.484/347.156",
         "patternInfo": {
-            "m": 49,
-            "s": 4,
+            "m": 42,
+            "s": 1,
             "f": 0,
             "e": 85,
-            "b": 86.54
+            "b": 85.0
+        },
+        "aiScore": 56
+    },
+    {
+        "date": "03.12.2026 11:00",
+        "league": "POLK",
+        "matchCode": "4579214",
+        "home": "Gornik Leczna",
+        "away": "Wisla Plock",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "81.08",
+        "odds": "1.12",
+        "matchCount": "37",
+        "matchLink": "4579214",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 05:09",
+        "patternScore": 71.77,
+        "patternText": "172.548/240.422",
+        "patternInfo": {
+            "m": 54,
+            "s": 5,
+            "f": 3,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 95
+    },
+    {
+        "date": "03.12.2026 11:00",
+        "league": "POLK",
+        "matchCode": "4579214",
+        "home": "Gornik Leczna",
+        "away": "Wisla Plock",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "78.38",
+        "odds": "1.08",
+        "matchCount": "37",
+        "matchLink": "4579214",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 05:09",
+        "patternScore": 69.92,
+        "patternText": "226.031/323.280",
+        "patternInfo": {
+            "m": 59,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
         },
         "aiScore": 84
+    },
+    {
+        "date": "03.12.2026 11:00",
+        "league": "POLK",
+        "matchCode": "4579214",
+        "home": "Gornik Leczna",
+        "away": "Wisla Plock",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "78.38",
+        "odds": "1.17",
+        "matchCount": "37",
+        "matchLink": "4579214",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 05:09",
+        "patternScore": 68.96,
+        "patternText": "214.180/310.602",
+        "patternInfo": {
+            "m": 58,
+            "s": 5,
+            "f": 3,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 83
+    },
+    {
+        "date": "03.12.2026 11:00",
+        "league": "POLK",
+        "matchCode": "4579214",
+        "home": "Gornik Leczna",
+        "away": "Wisla Plock",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance X2",
+        "ihtimal": "78.38",
+        "odds": "1.10",
+        "matchCount": "37",
+        "matchLink": "4579214",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 05:09",
+        "patternScore": 69.73,
+        "patternText": "217.271/311.592",
+        "patternInfo": {
+            "m": 56,
+            "s": 6,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 86
+    },
+    {
+        "date": "03.12.2026 11:00",
+        "league": "POLK",
+        "matchCode": "4579214",
+        "home": "Gornik Leczna",
+        "away": "Wisla Plock",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Under 1.5",
+        "ihtimal": "75.68",
+        "odds": "1.24",
+        "matchCount": "37",
+        "matchLink": "4579214",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 05:09",
+        "patternScore": 68.22,
+        "patternText": "206.379/302.520",
+        "patternInfo": {
+            "m": 56,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 63
+    },
+    {
+        "date": "03.12.2026 11:00",
+        "league": "İSTL",
+        "matchCode": "4532579",
+        "home": "Aoiz",
+        "away": "Beti Onak",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "80.33",
+        "odds": "1.11",
+        "matchCount": "122",
+        "matchLink": "4532579",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "22/122",
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 71.65,
+        "patternText": "164.944/230.224",
+        "patternInfo": {
+            "m": 57,
+            "s": 7,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 93
     }
 ]
