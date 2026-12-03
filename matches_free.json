@@ -616,18 +616,18 @@
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.0,
-        "patternText": "211.779/306.939",
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:53",
+        "patternScore": 68.81,
+        "patternText": "241.385/350.804",
         "patternInfo": {
-            "m": 57,
-            "s": 2,
-            "f": 1,
+            "m": 66,
+            "s": 0,
+            "f": 0,
             "e": 85,
-            "b": 100.0
+            "b": 83.33
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "03.12.2026 00:00",
@@ -646,18 +646,18 @@
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.73,
-        "patternText": "218.258/313.001",
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:53",
+        "patternScore": 69.43,
+        "patternText": "252.042/363.027",
         "patternInfo": {
-            "m": 65,
-            "s": 3,
-            "f": 2,
+            "m": 74,
+            "s": 6,
+            "f": 3,
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 90
     },
     {
         "date": "03.12.2026 00:00",
@@ -676,18 +676,18 @@
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.52,
-        "patternText": "203.996/297.705",
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:53",
+        "patternScore": 68.55,
+        "patternText": "240.982/351.538",
         "patternInfo": {
-            "m": 56,
-            "s": 3,
-            "f": 0,
+            "m": 73,
+            "s": 6,
+            "f": 1,
             "e": 85,
-            "b": 90.0
+            "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "03.12.2026 00:00",
@@ -706,18 +706,18 @@
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.76,
-        "patternText": "197.240/286.852",
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:53",
+        "patternScore": 68.8,
+        "patternText": "233.118/338.831",
         "patternInfo": {
-            "m": 53,
+            "m": 68,
             "s": 3,
-            "f": 1,
+            "f": 0,
             "e": 85,
-            "b": 100.0
+            "b": 90.91
         },
-        "aiScore": 63
+        "aiScore": 64
     },
     {
         "date": "03.12.2026 01:30",
@@ -778,66 +778,6 @@
             "b": 100.0
         },
         "aiScore": 91
-    },
-    {
-        "date": "03.12.2026 18:00",
-        "league": "ROMK",
-        "matchCode": "4549826",
-        "home": "Fc Bacau",
-        "away": "Voluntari",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "73.26",
-        "odds": "1.15",
-        "matchCount": "258",
-        "matchLink": "4549826",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "3/13",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:52",
-        "patternScore": 70.06,
-        "patternText": "285.201/407.055",
-        "patternInfo": {
-            "m": 49,
-            "s": 4,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 70
-    },
-    {
-        "date": "03.12.2026 18:00",
-        "league": "ROMK",
-        "matchCode": "4549826",
-        "home": "Fc Bacau",
-        "away": "Voluntari",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "74.03",
-        "odds": "1.10",
-        "matchCount": "258",
-        "matchLink": "4549826",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "3/13",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:52",
-        "patternScore": 69.66,
-        "patternText": "234.599/336.777",
-        "patternInfo": {
-            "m": 45,
-            "s": 3,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 74
     },
     {
         "date": "03.12.2026 19:45",
@@ -1887,7 +1827,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 73
     },
     {
         "date": "03.12.2026 10:00",
@@ -2277,7 +2217,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "02.12.2026 10:00",
@@ -2578,66 +2518,6 @@
             "b": 100.0
         },
         "aiScore": 68
-    },
-    {
-        "date": "03.12.2026 18:30",
-        "league": "İSTL",
-        "matchCode": "4532586",
-        "home": "Cirbonero",
-        "away": "San Juan",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "83.72",
-        "odds": "1.12",
-        "matchCount": "129",
-        "matchLink": "4532586",
-        "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "17/129",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 71.18,
-        "patternText": "182.102/255.830",
-        "patternInfo": {
-            "m": 54,
-            "s": 5,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 89
-    },
-    {
-        "date": "03.12.2026 18:30",
-        "league": "İSTL",
-        "matchCode": "4532582",
-        "home": "Gazte Berriak",
-        "away": "Cortes",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "73.89",
-        "odds": "1.12",
-        "matchCount": "180",
-        "matchLink": "4532582",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "21/180",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.18,
-        "patternText": "286.884/408.784",
-        "patternInfo": {
-            "m": 61,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 86.36
-        },
-        "aiScore": 71
     },
     {
         "date": "02.12.2026 10:30",
@@ -3177,7 +3057,7 @@
             "e": 85,
             "b": 86.49
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "02.12.2026 11:00",
@@ -3267,7 +3147,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "02.12.2026 11:00",
@@ -3897,7 +3777,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 74
     },
     {
         "date": "02.12.2026 14:30",
@@ -4110,36 +3990,6 @@
         "aiScore": 61
     },
     {
-        "date": "03.12.2026 18:45",
-        "league": "İSTL",
-        "matchCode": "4531356",
-        "home": "Santanyi",
-        "away": "UD Andratx",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "73.95",
-        "odds": "1.30",
-        "matchCount": "238",
-        "matchLink": "4531356",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "30/238",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.7,
-        "patternText": "263.044/377.390",
-        "patternInfo": {
-            "m": 36,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 60
-    },
-    {
         "date": "02.12.2026 13:00",
         "league": "UGA",
         "matchCode": "4547696",
@@ -4347,7 +4197,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "02.12.2026 14:30",
@@ -4767,7 +4617,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "02.12.2026 17:00",
@@ -4917,7 +4767,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 99
+        "aiScore": 98
     },
     {
         "date": "02.12.2026 17:00",
@@ -4947,7 +4797,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "02.12.2026 17:00",
@@ -5697,7 +5547,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 59
+        "aiScore": 60
     },
     {
         "date": "02.12.2026 19:45",
@@ -6927,7 +6777,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 53
+        "aiScore": 54
     },
     {
         "date": "02.12.2026 19:30",
@@ -7377,7 +7227,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "02.12.2026 19:45",
@@ -8097,7 +7947,7 @@
             "e": 85,
             "b": 94.12
         },
-        "aiScore": 51
+        "aiScore": 52
     },
     {
         "date": "02.12.2026 20:00",
@@ -8997,7 +8847,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "03.12.2026 00:30",
@@ -9267,7 +9117,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 53
+        "aiScore": 54
     },
     {
         "date": "02.12.2026 23:00",
@@ -9417,7 +9267,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "03.12.2026 00:30",
@@ -9507,7 +9357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 96
+        "aiScore": 95
     },
     {
         "date": "03.12.2026 00:30",
@@ -9687,7 +9537,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 98
+        "aiScore": 97
     },
     {
         "date": "03.12.2026 00:30",
@@ -11307,7 +11157,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "04.12.2026 17:30",
@@ -12087,7 +11937,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "04.12.2026 19:00",
@@ -12387,7 +12237,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "04.12.2026 19:00",
@@ -12777,7 +12627,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "04.12.2026 19:30",
@@ -13077,7 +12927,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "04.12.2026 19:45",
@@ -13617,7 +13467,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "04.12.2026 20:00",
@@ -13827,7 +13677,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 65
     },
     {
         "date": "05.12.2026 10:30",
@@ -15027,7 +14877,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "05.12.2026 12:30",
@@ -15117,7 +14967,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "05.12.2026 12:30",
@@ -15417,7 +15267,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 58
     },
     {
         "date": "05.12.2026 13:00",
@@ -16917,7 +16767,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 98
+        "aiScore": 97
     },
     {
         "date": "05.12.2026 13:30",
@@ -17037,7 +16887,7 @@
             "e": 85,
             "b": 85.0
         },
-        "aiScore": 62
+        "aiScore": 63
     },
     {
         "date": "05.12.2026 13:30",
@@ -19077,7 +18927,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "04.12.2026 12:00",
@@ -20427,7 +20277,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "04.12.2026 15:15",
@@ -20577,7 +20427,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 100
+        "aiScore": 99
     },
     {
         "date": "04.12.2026 15:25",
@@ -20607,7 +20457,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "04.12.2026 15:25",
@@ -20817,7 +20667,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "04.12.2026 16:30",
@@ -20997,7 +20847,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "04.12.2026 17:30",
@@ -21027,7 +20877,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "04.12.2026 17:30",
@@ -21807,7 +21657,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 97
+        "aiScore": 96
     },
     {
         "date": "04.12.2026 18:00",
@@ -21957,7 +21807,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "04.12.2026 18:00",
@@ -23427,7 +23277,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "04.12.2026 11:50",
@@ -23757,7 +23607,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 97
+        "aiScore": 96
     },
     {
         "date": "04.12.2026 13:00",
@@ -23817,7 +23667,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "04.12.2026 13:00",
@@ -23907,7 +23757,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "03.12.2026 12:30",
@@ -24207,7 +24057,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "04.12.2026 15:00",
@@ -24777,7 +24627,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "04.12.2026 19:30",
@@ -25317,7 +25167,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 50
+        "aiScore": 51
     },
     {
         "date": "05.12.2026 04:00",
@@ -26217,7 +26067,7 @@
             "e": 85,
             "b": 92.59
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "05.12.2026 05:00",
@@ -26307,7 +26157,7 @@
             "e": 85,
             "b": 86.67
         },
-        "aiScore": 74
+        "aiScore": 75
     },
     {
         "date": "05.12.2026 05:00",
@@ -27177,7 +27027,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "03.12.2026 12:00",
@@ -27507,7 +27357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 52
+        "aiScore": 53
     },
     {
         "date": "04.12.2026 14:20",
@@ -27987,7 +27837,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "05.12.2026 11:00",
@@ -28707,7 +28557,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "05.12.2026 12:00",
@@ -29217,7 +29067,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "05.12.2026 12:15",
@@ -29967,7 +29817,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "05.12.2026 13:00",
@@ -30087,7 +29937,7 @@
             "e": 85,
             "b": 90.48
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "05.12.2026 13:30",
@@ -30597,7 +30447,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "03.12.2026 15:00",
@@ -30840,126 +30690,6 @@
         "aiScore": 85
     },
     {
-        "date": "03.12.2026 16:30",
-        "league": "SLVN",
-        "matchCode": "4483752",
-        "home": "NK Celje",
-        "away": "NK Radomlje",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Match Result 1",
-        "ihtimal": "100.0",
-        "odds": "1.11",
-        "matchCount": "5",
-        "matchLink": "4483752",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:51",
-        "patternScore": 61.56,
-        "patternText": "155.399/252.422",
-        "patternInfo": {
-            "m": 63,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 80
-    },
-    {
-        "date": "03.12.2026 16:30",
-        "league": "SLVN",
-        "matchCode": "4483752",
-        "home": "NK Celje",
-        "away": "NK Radomlje",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Result 1",
-        "ihtimal": "80.0",
-        "odds": "1.45",
-        "matchCount": "5",
-        "matchLink": "4483752",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:51",
-        "patternScore": 66.28,
-        "patternText": "139.361/210.258",
-        "patternInfo": {
-            "m": 56,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 52
-    },
-    {
-        "date": "03.12.2026 16:30",
-        "league": "SLVN",
-        "matchCode": "4483752",
-        "home": "NK Celje",
-        "away": "NK Radomlje",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "80.0",
-        "odds": "1.16",
-        "matchCount": "5",
-        "matchLink": "4483752",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:51",
-        "patternScore": 66.98,
-        "patternText": "151.967/226.884",
-        "patternInfo": {
-            "m": 62,
-            "s": 2,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 67
-    },
-    {
-        "date": "03.12.2026 16:30",
-        "league": "SLVN",
-        "matchCode": "4483752",
-        "home": "NK Celje",
-        "away": "NK Radomlje",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 1.5",
-        "ihtimal": "80.0",
-        "odds": "1.67",
-        "matchCount": "5",
-        "matchLink": "4483752",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:51",
-        "patternScore": 66.21,
-        "patternText": "138.035/208.482",
-        "patternInfo": {
-            "m": 50,
-            "s": 2,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 51
-    },
-    {
         "date": "03.12.2026 16:45",
         "league": "MAC",
         "matchCode": "4484629",
@@ -30987,127 +30717,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 77
-    },
-    {
-        "date": "03.12.2026 17:00",
-        "league": "HIR",
-        "matchCode": "4474268",
-        "home": "HNK Rijeka",
-        "away": "Dinamo Zagreb",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "76.27",
-        "odds": "1.11",
-        "matchCount": "59",
-        "matchLink": "4474268",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "4/25",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:51",
-        "patternScore": 70.36,
-        "patternText": "290.664/413.133",
-        "patternInfo": {
-            "m": 77,
-            "s": 5,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 79
-    },
-    {
-        "date": "03.12.2026 17:00",
-        "league": "HIR",
-        "matchCode": "4474268",
-        "home": "HNK Rijeka",
-        "away": "Dinamo Zagreb",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "71.19",
-        "odds": "1.07",
-        "matchCount": "59",
-        "matchLink": "4474268",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "4/25",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:51",
-        "patternScore": 69.62,
-        "patternText": "235.092/337.660",
-        "patternInfo": {
-            "m": 75,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 88.89
-        },
-        "aiScore": 75
-    },
-    {
-        "date": "03.12.2026 17:00",
-        "league": "HIR",
-        "matchCode": "4474268",
-        "home": "HNK Rijeka",
-        "away": "Dinamo Zagreb",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "84.75",
-        "odds": "1.06",
-        "matchCount": "59",
-        "matchLink": "4474268",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "4/25",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:51",
-        "patternScore": 70.68,
-        "patternText": "143.488/203.014",
-        "patternInfo": {
-            "m": 64,
-            "s": 10,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 97
-    },
-    {
-        "date": "03.12.2026 17:00",
-        "league": "HIR",
-        "matchCode": "4474268",
-        "home": "HNK Rijeka",
-        "away": "Dinamo Zagreb",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "71.19",
-        "odds": "1.25",
-        "matchCount": "59",
-        "matchLink": "4474268",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "4/25",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:51",
-        "patternScore": 68.0,
-        "patternText": "217.630/320.058",
-        "patternInfo": {
-            "m": 63,
-            "s": 2,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 62
+        "aiScore": 76
     },
     {
         "date": "04.12.2026 11:00",
@@ -31917,7 +31527,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "05.12.2026 13:45",
@@ -32337,7 +31947,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "05.12.2026 13:45",
@@ -32457,7 +32067,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "05.12.2026 13:45",
@@ -32487,7 +32097,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "05.12.2026 13:45",
@@ -32577,7 +32187,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 57
+        "aiScore": 58
     },
     {
         "date": "05.12.2026 14:00",
@@ -32758,156 +32368,6 @@
             "b": 85.0
         },
         "aiScore": 61
-    },
-    {
-        "date": "03.12.2026 16:00",
-        "league": "POLK",
-        "matchCode": "4579215",
-        "home": "Bruk-Bet Termalica Nieciecza",
-        "away": "Jagiellonia Bialystok",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "84.21",
-        "odds": "1.05",
-        "matchCount": "19",
-        "matchLink": "4579215",
-        "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "3/16",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:50",
-        "patternScore": 71.35,
-        "patternText": "191.888/268.940",
-        "patternInfo": {
-            "m": 62,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 96
-    },
-    {
-        "date": "03.12.2026 16:00",
-        "league": "POLK",
-        "matchCode": "4579215",
-        "home": "Bruk-Bet Termalica Nieciecza",
-        "away": "Jagiellonia Bialystok",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 2.5 Goals",
-        "ihtimal": "89.47",
-        "odds": "1.41",
-        "matchCount": "19",
-        "matchLink": "4579215",
-        "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "3/16",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:50",
-        "patternScore": 67.99,
-        "patternText": "125.678/184.857",
-        "patternInfo": {
-            "m": 47,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 58
-    },
-    {
-        "date": "03.12.2026 16:00",
-        "league": "POLK",
-        "matchCode": "4579215",
-        "home": "Bruk-Bet Termalica Nieciecza",
-        "away": "Jagiellonia Bialystok",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Both Teams to Score - Yes",
-        "ihtimal": "78.95",
-        "odds": "1.45",
-        "matchCount": "19",
-        "matchLink": "4579215",
-        "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "3/16",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:50",
-        "patternScore": 67.54,
-        "patternText": "209.494/310.166",
-        "patternInfo": {
-            "m": 48,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 54
-    },
-    {
-        "date": "03.12.2026 16:00",
-        "league": "POLK",
-        "matchCode": "4579215",
-        "home": "Bruk-Bet Termalica Nieciecza",
-        "away": "Jagiellonia Bialystok",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "73.68",
-        "odds": "1.27",
-        "matchCount": "19",
-        "matchLink": "4579215",
-        "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "3/16",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:50",
-        "patternScore": 67.92,
-        "patternText": "210.808/310.370",
-        "patternInfo": {
-            "m": 56,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 58
-    },
-    {
-        "date": "03.12.2026 16:00",
-        "league": "POLK",
-        "matchCode": "4579215",
-        "home": "Bruk-Bet Termalica Nieciecza",
-        "away": "Jagiellonia Bialystok",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "89.47",
-        "odds": "1.11",
-        "matchCount": "19",
-        "matchLink": "4579215",
-        "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "3/16",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:50",
-        "patternScore": 69.61,
-        "patternText": "152.292/218.775",
-        "patternInfo": {
-            "m": 57,
-            "s": 6,
-            "f": 0,
-            "e": 85,
-            "b": 90.32
-        },
-        "aiScore": 96
     },
     {
         "date": "03.12.2026 17:30",
@@ -33567,7 +33027,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 71
     },
     {
         "date": "05.12.2026 14:00",
@@ -33807,7 +33267,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 97
+        "aiScore": 96
     },
     {
         "date": "05.12.2026 14:30",
@@ -33987,7 +33447,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "05.12.2026 14:30",
@@ -35847,7 +35307,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "05.12.2026 15:00",
@@ -36777,7 +36237,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 50
+        "aiScore": 51
     },
     {
         "date": "03.12.2026 18:00",
@@ -36927,37 +36387,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 82
-    },
-    {
-        "date": "03.12.2026 18:00",
-        "league": "İSPK",
-        "matchCode": "4582295",
-        "home": "Atletico Paso",
-        "away": "Sevilla FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Match Result 2",
-        "ihtimal": "100.0",
-        "odds": "1.07",
-        "matchCount": "2",
-        "matchLink": "4582295",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 12:53",
-        "patternScore": 57.44,
-        "patternText": "241.156/419.863",
-        "patternInfo": {
-            "m": 58,
-            "s": 6,
-            "f": 0,
-            "e": 85,
-            "b": 88.89
-        },
-        "aiScore": 85
+        "aiScore": 81
     },
     {
         "date": "03.12.2026 18:00",
@@ -37078,5 +36508,794 @@
             "b": 93.33
         },
         "aiScore": 54
+    },
+    {
+        "date": "03.12.2026 16:00",
+        "league": "POLK",
+        "matchCode": "4579215",
+        "home": "Bruk-Bet Termalica Nieciecza",
+        "away": "Jagiellonia Bialystok",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "81.25",
+        "odds": "1.05",
+        "matchCount": "16",
+        "matchLink": "4579215",
+        "status": "Pending",
+        "predictedScore": "1-2",
+        "predictedScoreText": "3/16",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:50",
+        "patternScore": 71.35,
+        "patternText": "191.888/268.940",
+        "patternInfo": {
+            "m": 62,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 95
+    },
+    {
+        "date": "03.12.2026 16:00",
+        "league": "POLK",
+        "matchCode": "4579215",
+        "home": "Bruk-Bet Termalica Nieciecza",
+        "away": "Jagiellonia Bialystok",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "75.0",
+        "odds": "1.11",
+        "matchCount": "16",
+        "matchLink": "4579215",
+        "status": "Pending",
+        "predictedScore": "1-2",
+        "predictedScoreText": "3/16",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:50",
+        "patternScore": 68.88,
+        "patternText": "243.776/353.904",
+        "patternInfo": {
+            "m": 59,
+            "s": 5,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 89
+    },
+    {
+        "date": "03.12.2026 16:30",
+        "league": "SLVN",
+        "matchCode": "4483752",
+        "home": "NK Celje",
+        "away": "NK Radomlje",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 4.5 Goals",
+        "ihtimal": "83.87",
+        "odds": "1.15",
+        "matchCount": "31",
+        "matchLink": "4483752",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:51",
+        "patternScore": 69.79,
+        "patternText": "131.816/188.871",
+        "patternInfo": {
+            "m": 55,
+            "s": 2,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 80
+    },
+    {
+        "date": "03.12.2026 17:00",
+        "league": "HIR",
+        "matchCode": "4474268",
+        "home": "HNK Rijeka",
+        "away": "Dinamo Zagreb",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "80.0",
+        "odds": "1.11",
+        "matchCount": "25",
+        "matchLink": "4474268",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "4/25",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:51",
+        "patternScore": 71.27,
+        "patternText": "193.634/271.709",
+        "patternInfo": {
+            "m": 72,
+            "s": 4,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 85
+    },
+    {
+        "date": "03.12.2026 17:00",
+        "league": "HIR",
+        "matchCode": "4474268",
+        "home": "HNK Rijeka",
+        "away": "Dinamo Zagreb",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "72.0",
+        "odds": "1.07",
+        "matchCount": "25",
+        "matchLink": "4474268",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "4/25",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:51",
+        "patternScore": 69.58,
+        "patternText": "245.292/352.510",
+        "patternInfo": {
+            "m": 78,
+            "s": 3,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 83
+    },
+    {
+        "date": "03.12.2026 17:00",
+        "league": "HIR",
+        "matchCode": "4474268",
+        "home": "HNK Rijeka",
+        "away": "Dinamo Zagreb",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "72.0",
+        "odds": "1.18",
+        "matchCount": "25",
+        "matchLink": "4474268",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "4/25",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:51",
+        "patternScore": 68.56,
+        "patternText": "235.420/343.397",
+        "patternInfo": {
+            "m": 69,
+            "s": 4,
+            "f": 0,
+            "e": 85,
+            "b": 91.67
+        },
+        "aiScore": 67
+    },
+    {
+        "date": "03.12.2026 17:00",
+        "league": "HIR",
+        "matchCode": "4474268",
+        "home": "HNK Rijeka",
+        "away": "Dinamo Zagreb",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance X2",
+        "ihtimal": "76.0",
+        "odds": "1.05",
+        "matchCount": "25",
+        "matchLink": "4474268",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "4/25",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:51",
+        "patternScore": 69.22,
+        "patternText": "230.070/332.380",
+        "patternInfo": {
+            "m": 64,
+            "s": 5,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 92
+    },
+    {
+        "date": "03.12.2026 18:00",
+        "league": "ROMK",
+        "matchCode": "4549826",
+        "home": "Fc Bacau",
+        "away": "Voluntari",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "92.31",
+        "odds": "1.07",
+        "matchCount": "13",
+        "matchLink": "4549826",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/13",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:52",
+        "patternScore": 70.58,
+        "patternText": "142.593/202.039",
+        "patternInfo": {
+            "m": 58,
+            "s": 4,
+            "f": 0,
+            "e": 85,
+            "b": 86.05
+        },
+        "aiScore": 97
+    },
+    {
+        "date": "03.12.2026 18:00",
+        "league": "ROMK",
+        "matchCode": "4549826",
+        "home": "Fc Bacau",
+        "away": "Voluntari",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 2.5 Goals",
+        "ihtimal": "92.31",
+        "odds": "1.43",
+        "matchCount": "13",
+        "matchLink": "4549826",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/13",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:52",
+        "patternScore": 65.78,
+        "patternText": "81.915/124.533",
+        "patternInfo": {
+            "m": 42,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 88.89
+        },
+        "aiScore": 56
+    },
+    {
+        "date": "03.12.2026 18:00",
+        "league": "ROMK",
+        "matchCode": "4549826",
+        "home": "Fc Bacau",
+        "away": "Voluntari",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 12",
+        "ihtimal": "84.62",
+        "odds": "1.32",
+        "matchCount": "13",
+        "matchLink": "4549826",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/13",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:52",
+        "patternScore": 67.76,
+        "patternText": "135.251/199.593",
+        "patternInfo": {
+            "m": 49,
+            "s": 1,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 62
+    },
+    {
+        "date": "03.12.2026 18:00",
+        "league": "İSPK",
+        "matchCode": "4582282",
+        "home": "Real Avila",
+        "away": "Getafe CF",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Match Result X",
+        "ihtimal": "100.0",
+        "odds": "3.53",
+        "matchCount": "3",
+        "matchLink": "4582282",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "2/3",
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 55.8,
+        "patternText": "217.132/389.141",
+        "patternInfo": {
+            "m": 45,
+            "s": 5,
+            "f": 0,
+            "e": 85,
+            "b": 90.91
+        },
+        "aiScore": 50
+    },
+    {
+        "date": "03.12.2026 18:00",
+        "league": "İSPK",
+        "matchCode": "4582282",
+        "home": "Real Avila",
+        "away": "Getafe CF",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 2.5 Goals",
+        "ihtimal": "100.0",
+        "odds": "1.64",
+        "matchCount": "3",
+        "matchLink": "4582282",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "2/3",
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 56.01,
+        "patternText": "224.238/400.327",
+        "patternInfo": {
+            "m": 57,
+            "s": 5,
+            "f": 0,
+            "e": 85,
+            "b": 90.91
+        },
+        "aiScore": 51
+    },
+    {
+        "date": "03.12.2026 18:00",
+        "league": "İSPK",
+        "matchCode": "4582282",
+        "home": "Real Avila",
+        "away": "Getafe CF",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Result X",
+        "ihtimal": "100.0",
+        "odds": "2.04",
+        "matchCount": "3",
+        "matchLink": "4582282",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "2/3",
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 55.8,
+        "patternText": "221.546/397.045",
+        "patternInfo": {
+            "m": 55,
+            "s": 5,
+            "f": 0,
+            "e": 85,
+            "b": 90.91
+        },
+        "aiScore": 50
+    },
+    {
+        "date": "03.12.2026 18:00",
+        "league": "İSPK",
+        "matchCode": "4582295",
+        "home": "Atletico Paso",
+        "away": "Sevilla FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Match Result 2",
+        "ihtimal": "100.0",
+        "odds": "1.08",
+        "matchCount": "3",
+        "matchLink": "4582295",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:53",
+        "patternScore": 57.54,
+        "patternText": "243.758/423.611",
+        "patternInfo": {
+            "m": 59,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 88.89
+        },
+        "aiScore": 69
+    },
+    {
+        "date": "03.12.2026 18:00",
+        "league": "İSPK",
+        "matchCode": "4582295",
+        "home": "Atletico Paso",
+        "away": "Sevilla FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Result 2",
+        "ihtimal": "100.0",
+        "odds": "1.41",
+        "matchCount": "3",
+        "matchLink": "4582295",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:53",
+        "patternScore": 56.01,
+        "patternText": "221.824/396.067",
+        "patternInfo": {
+            "m": 55,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 88.89
+        },
+        "aiScore": 53
+    },
+    {
+        "date": "03.12.2026 18:00",
+        "league": "İSÇ",
+        "matchCode": "4583499",
+        "home": "Varbergs BoIS",
+        "away": "Orgryte IS",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (0:1) 2",
+        "ihtimal": "71.42857142857143",
+        "odds": "1.29",
+        "matchCount": "28",
+        "matchLink": "4583499",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:53",
+        "patternScore": 68.02,
+        "patternText": "213.558/313.959",
+        "patternInfo": {
+            "m": 68,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 88.89
+        },
+        "aiScore": 57
+    },
+    {
+        "date": "03.12.2026 18:00",
+        "league": "İSÇ",
+        "matchCode": "4583499",
+        "home": "Varbergs BoIS",
+        "away": "Orgryte IS",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "78.57",
+        "odds": "1.11",
+        "matchCount": "28",
+        "matchLink": "4583499",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:53",
+        "patternScore": 69.43,
+        "patternText": "252.042/363.027",
+        "patternInfo": {
+            "m": 74,
+            "s": 6,
+            "f": 3,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 83
+    },
+    {
+        "date": "03.12.2026 18:00",
+        "league": "İSÇ",
+        "matchCode": "4583499",
+        "home": "Varbergs BoIS",
+        "away": "Orgryte IS",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "71.43",
+        "odds": "1.18",
+        "matchCount": "28",
+        "matchLink": "4583499",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:53",
+        "patternScore": 68.55,
+        "patternText": "240.982/351.538",
+        "patternInfo": {
+            "m": 73,
+            "s": 6,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 67
+    },
+    {
+        "date": "03.12.2026 18:00",
+        "league": "İSÇ",
+        "matchCode": "4583499",
+        "home": "Varbergs BoIS",
+        "away": "Orgryte IS",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance X2",
+        "ihtimal": "78.57",
+        "odds": "1.17",
+        "matchCount": "28",
+        "matchLink": "4583499",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:53",
+        "patternScore": 68.8,
+        "patternText": "233.118/338.831",
+        "patternInfo": {
+            "m": 68,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 90.91
+        },
+        "aiScore": 73
+    },
+    {
+        "date": "03.12.2026 18:00",
+        "league": "İSÇ",
+        "matchCode": "4583499",
+        "home": "Varbergs BoIS",
+        "away": "Orgryte IS",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "71.43",
+        "odds": "1.22",
+        "matchCount": "28",
+        "matchLink": "4583499",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:53",
+        "patternScore": 68.46,
+        "patternText": "234.168/342.073",
+        "patternInfo": {
+            "m": 73,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 61
+    },
+    {
+        "date": "03.12.2026 18:30",
+        "league": "İSTL",
+        "matchCode": "4532586",
+        "home": "Cirbonero",
+        "away": "San Juan",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "70.91",
+        "odds": "1.15",
+        "matchCount": "55",
+        "matchLink": "4532586",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/55",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:53",
+        "patternScore": 70.25,
+        "patternText": "299.314/426.060",
+        "patternInfo": {
+            "m": 69,
+            "s": 3,
+            "f": 3,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 69
+    },
+    {
+        "date": "03.12.2026 18:30",
+        "league": "İSTL",
+        "matchCode": "4532586",
+        "home": "Cirbonero",
+        "away": "San Juan",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (1:0) 1",
+        "ihtimal": "76.36363636363637",
+        "odds": "1.29",
+        "matchCount": "55",
+        "matchLink": "4532586",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/55",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:53",
+        "patternScore": 68.22,
+        "patternText": "207.204/303.738",
+        "patternInfo": {
+            "m": 50,
+            "s": 3,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 59
+    },
+    {
+        "date": "03.12.2026 18:30",
+        "league": "İSTL",
+        "matchCode": "4532582",
+        "home": "Gazte Berriak",
+        "away": "Cortes",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "78.95",
+        "odds": "1.11",
+        "matchCount": "114",
+        "matchLink": "4532582",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "18/114",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:54",
+        "patternScore": 70.29,
+        "patternText": "291.838/415.218",
+        "patternInfo": {
+            "m": 67,
+            "s": 6,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 87
+    },
+    {
+        "date": "03.12.2026 18:45",
+        "league": "İSTL",
+        "matchCode": "4531356",
+        "home": "Santanyi",
+        "away": "UD Andratx",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 1X",
+        "ihtimal": "72.41",
+        "odds": "1.15",
+        "matchCount": "116",
+        "matchLink": "4531356",
+        "status": "Pending",
+        "predictedScore": "2-2",
+        "predictedScoreText": "16/116",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 12:54",
+        "patternScore": 69.32,
+        "patternText": "246.962/356.240",
+        "patternInfo": {
+            "m": 62,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 85.11
+        },
+        "aiScore": 69
+    },
+    {
+        "date": "04.12.2026 00:00",
+        "league": "HAZK",
+        "matchCode": "4583654",
+        "home": "Tanzania Women",
+        "away": "Kenya Women",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "80.95",
+        "odds": "1.11",
+        "matchCount": "21",
+        "matchLink": "4583654",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 100
+    },
+    {
+        "date": "04.12.2026 11:00",
+        "league": "TANZ",
+        "matchCode": "4509971",
+        "home": "Tabora United",
+        "away": "Polisi Morogoro",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "73.68",
+        "odds": "1.12",
+        "matchCount": "19",
+        "matchLink": "4509971",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "4/19",
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 98
+    },
+    {
+        "date": "04.12.2026 11:00",
+        "league": "İSTL",
+        "matchCode": "4530743",
+        "home": "Marbelli",
+        "away": "Motril",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance X2",
+        "ihtimal": "78.79",
+        "odds": "1.13",
+        "matchCount": "33",
+        "matchLink": "4530743",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 98
     }
 ]
