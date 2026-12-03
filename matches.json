@@ -1092,7 +1092,7 @@
         "odds": "1.06",
         "matchCount": "49",
         "matchLink": "4582084",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "2-1",
         "predictedScoreText": "5/24",
         "mbs": 3,
@@ -8220,36 +8220,6 @@
         "aiScore": 95
     },
     {
-        "date": "03.12.2026 09:00",
-        "league": "MYN",
-        "matchCode": "4571884",
-        "home": "I.S.P.E",
-        "away": "Shan United FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Match Result 2",
-        "ihtimal": "100.0",
-        "odds": "1.06",
-        "matchCount": "2",
-        "matchLink": "4571884",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "03.12.2026 03:29",
-        "patternScore": 57.14,
-        "patternText": "202.532/354.450",
-        "patternInfo": {
-            "m": 45,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 86.21
-        },
-        "aiScore": 84
-    },
-    {
         "date": "03.12.2026 11:15",
         "league": "ÖZB",
         "matchCode": "4447676",
@@ -13408,5 +13378,35 @@
             "b": 100.0
         },
         "aiScore": 72
+    },
+    {
+        "date": "03.12.2026 09:00",
+        "league": "MYN",
+        "matchCode": "4571884",
+        "home": "I.S.P.E",
+        "away": "Shan United FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Match Result 2",
+        "ihtimal": "100.0",
+        "odds": "1.09",
+        "matchCount": "2",
+        "matchLink": "4571884",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "03.12.2026 03:29",
+        "patternScore": 57.47,
+        "patternText": "208.020/361.982",
+        "patternInfo": {
+            "m": 49,
+            "s": 4,
+            "f": 0,
+            "e": 85,
+            "b": 86.54
+        },
+        "aiScore": 84
     }
 ]
