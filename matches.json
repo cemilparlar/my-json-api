@@ -2487,7 +2487,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 59
+        "aiScore": 60
     },
     {
         "date": "05.12.2026 13:00",
@@ -2907,7 +2907,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 63
+        "aiScore": 64
     },
     {
         "date": "05.12.2026 13:00",
@@ -4257,7 +4257,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "05.12.2026 14:00",
@@ -4797,7 +4797,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "05.12.2026 14:30",
@@ -4917,7 +4917,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 66
     },
     {
         "date": "05.12.2026 14:30",
@@ -4977,7 +4977,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "05.12.2026 15:00",
@@ -5277,7 +5277,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "04.12.2026 12:45",
@@ -6373,8 +6373,8 @@
         "matchCount": "56",
         "matchLink": "4488087",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "1-1",
+        "predictedScoreText": "7/26",
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -6403,8 +6403,8 @@
         "matchCount": "56",
         "matchLink": "4488087",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "1-1",
+        "predictedScoreText": "7/26",
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -6433,8 +6433,8 @@
         "matchCount": "56",
         "matchLink": "4488087",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "1-1",
+        "predictedScoreText": "7/26",
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -6448,216 +6448,6 @@
             "b": 100.0
         },
         "aiScore": 53
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP",
-        "matchCode": "4487298",
-        "home": "Tokyo Verdy",
-        "away": "Kyoto Sanga FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "70.37",
-        "odds": "1.18",
-        "matchCount": "27",
-        "matchLink": "4487298",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "5/27",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.09,
-        "patternText": "377.873/539.139",
-        "patternInfo": {
-            "m": 94,
-            "s": 4,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 65
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP",
-        "matchCode": "4487298",
-        "home": "Tokyo Verdy",
-        "away": "Kyoto Sanga FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (1:0) 1",
-        "ihtimal": "70.37037037037037",
-        "odds": "1.28",
-        "matchCount": "27",
-        "matchLink": "4487298",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "5/27",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.55,
-        "patternText": "289.514/422.349",
-        "patternInfo": {
-            "m": 87,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 57
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP",
-        "matchCode": "4487298",
-        "home": "Tokyo Verdy",
-        "away": "Kyoto Sanga FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "74.07",
-        "odds": "1.24",
-        "matchCount": "27",
-        "matchLink": "4487298",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "5/27",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.14,
-        "patternText": "312.212/451.589",
-        "patternInfo": {
-            "m": 91,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 62
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP",
-        "matchCode": "4487298",
-        "home": "Tokyo Verdy",
-        "away": "Kyoto Sanga FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "81.48",
-        "odds": "1.06",
-        "matchCount": "27",
-        "matchLink": "4487298",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "5/27",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.3,
-        "patternText": "220.304/313.394",
-        "patternInfo": {
-            "m": 82,
-            "s": 6,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 93
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP",
-        "matchCode": "4487298",
-        "home": "Tokyo Verdy",
-        "away": "Kyoto Sanga FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "70.37",
-        "odds": "1.15",
-        "matchCount": "27",
-        "matchLink": "4487298",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "5/27",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.7,
-        "patternText": "339.362/486.895",
-        "patternInfo": {
-            "m": 99,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 66
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP",
-        "matchCode": "4487298",
-        "home": "Tokyo Verdy",
-        "away": "Kyoto Sanga FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "74.07",
-        "odds": "1.32",
-        "matchCount": "27",
-        "matchLink": "4487298",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "5/27",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.59,
-        "patternText": "302.650/441.275",
-        "patternInfo": {
-            "m": 83,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 57
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP",
-        "matchCode": "4487298",
-        "home": "Tokyo Verdy",
-        "away": "Kyoto Sanga FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "74.07",
-        "odds": "1.16",
-        "matchCount": "27",
-        "matchLink": "4487298",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "5/27",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.52,
-        "patternText": "315.584/460.577",
-        "patternInfo": {
-            "m": 93,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 64
     },
     {
         "date": "05.12.2026 05:00",
@@ -6718,306 +6508,6 @@
             "b": 100.0
         },
         "aiScore": 73
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP3",
-        "matchCode": "4488088",
-        "home": "Matsumoto Yama",
-        "away": "Kochi United",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "88.0",
-        "odds": "1.09",
-        "matchCount": "25",
-        "matchLink": "4488088",
-        "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "5/25",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 71.8,
-        "patternText": "283.185/394.433",
-        "patternInfo": {
-            "m": 79,
-            "s": 7,
-            "f": 5,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 98
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP3",
-        "matchCode": "4488090",
-        "home": "FC Gifu",
-        "away": "Mio Biwako Shig",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "77.14",
-        "odds": "1.05",
-        "matchCount": "105",
-        "matchLink": "4488090",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "15/105",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.5,
-        "patternText": "363.852/516.101",
-        "patternInfo": {
-            "m": 91,
-            "s": 7,
-            "f": 0,
-            "e": 85,
-            "b": 93.33
-        },
-        "aiScore": 86
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "GKOR",
-        "matchCode": "4580575",
-        "home": "Jeju United",
-        "away": "Bucheon FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "74.07",
-        "odds": "1.14",
-        "matchCount": "27",
-        "matchLink": "4580575",
-        "status": "Pending",
-        "predictedScore": "3-0",
-        "predictedScoreText": "5/27",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.25,
-        "patternText": "391.513/557.277",
-        "patternInfo": {
-            "m": 92,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 92.31
-        },
-        "aiScore": 70
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "GKOR",
-        "matchCode": "4580575",
-        "home": "Jeju United",
-        "away": "Bucheon FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (1:0) 1",
-        "ihtimal": "77.77777777777779",
-        "odds": "1.06",
-        "matchCount": "27",
-        "matchLink": "4580575",
-        "status": "Pending",
-        "predictedScore": "3-0",
-        "predictedScoreText": "5/27",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.41,
-        "patternText": "308.611/444.608",
-        "patternInfo": {
-            "m": 81,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 92.31
-        },
-        "aiScore": 76
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "GKOR",
-        "matchCode": "4580575",
-        "home": "Jeju United",
-        "away": "Bucheon FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "77.78",
-        "odds": "1.13",
-        "matchCount": "27",
-        "matchLink": "4580575",
-        "status": "Pending",
-        "predictedScore": "3-0",
-        "predictedScoreText": "5/27",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.54,
-        "patternText": "329.550/473.899",
-        "patternInfo": {
-            "m": 91,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 92.31
-        },
-        "aiScore": 73
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "GKOR",
-        "matchCode": "4580575",
-        "home": "Jeju United",
-        "away": "Bucheon FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "77.78",
-        "odds": "1.16",
-        "matchCount": "27",
-        "matchLink": "4580575",
-        "status": "Pending",
-        "predictedScore": "3-0",
-        "predictedScoreText": "5/27",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.98,
-        "patternText": "323.931/469.587",
-        "patternInfo": {
-            "m": 96,
-            "s": 15,
-            "f": 7,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 87
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "GKOR",
-        "matchCode": "4580575",
-        "home": "Jeju United",
-        "away": "Bucheon FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "77.78",
-        "odds": "1.23",
-        "matchCount": "27",
-        "matchLink": "4580575",
-        "status": "Pending",
-        "predictedScore": "3-0",
-        "predictedScoreText": "5/27",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.76,
-        "patternText": "308.857/449.186",
-        "patternInfo": {
-            "m": 85,
-            "s": 4,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 65
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "GKOR",
-        "matchCode": "4580577",
-        "home": "Gimcheon Sangmu",
-        "away": "Pohang Steelers",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "73.68",
-        "odds": "1.17",
-        "matchCount": "38",
-        "matchLink": "4580577",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.2,
-        "patternText": "371.651/529.423",
-        "patternInfo": {
-            "m": 84,
-            "s": 2,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 66
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "GKOR",
-        "matchCode": "4580577",
-        "home": "Gimcheon Sangmu",
-        "away": "Pohang Steelers",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "71.05",
-        "odds": "1.12",
-        "matchCount": "38",
-        "matchLink": "4580577",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.26,
-        "patternText": "323.906/467.680",
-        "patternInfo": {
-            "m": 82,
-            "s": 5,
-            "f": 5,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 71
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "GKOR",
-        "matchCode": "4580577",
-        "home": "Gimcheon Sangmu",
-        "away": "Pohang Steelers",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "81.58",
-        "odds": "1.18",
-        "matchCount": "38",
-        "matchLink": "4580577",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.55,
-        "patternText": "190.430/273.811",
-        "patternInfo": {
-            "m": 66,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 88.89
-        },
-        "aiScore": 70
     },
     {
         "date": "05.12.2026 05:00",
@@ -7138,126 +6628,6 @@
             "b": 92.59
         },
         "aiScore": 80
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP2",
-        "matchCode": "4487711",
-        "home": "Yokohama FC",
-        "away": "Vanraure Hachinohe",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "84.62",
-        "odds": "1.09",
-        "matchCount": "52",
-        "matchLink": "4487711",
-        "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "8/52",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 71.66,
-        "patternText": "271.734/379.200",
-        "patternInfo": {
-            "m": 89,
-            "s": 13,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 95
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP2",
-        "matchCode": "4487711",
-        "home": "Yokohama FC",
-        "away": "Vanraure Hachinohe",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "82.69",
-        "odds": "1.14",
-        "matchCount": "52",
-        "matchLink": "4487711",
-        "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "8/52",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.79,
-        "patternText": "198.027/283.732",
-        "patternInfo": {
-            "m": 78,
-            "s": 6,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 79
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP2",
-        "matchCode": "4487711",
-        "home": "Yokohama FC",
-        "away": "Vanraure Hachinohe",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "75.0",
-        "odds": "1.10",
-        "matchCount": "52",
-        "matchLink": "4487711",
-        "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "8/52",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.3,
-        "patternText": "320.650/462.682",
-        "patternInfo": {
-            "m": 95,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 86.67
-        },
-        "aiScore": 72
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP2",
-        "matchCode": "4487711",
-        "home": "Yokohama FC",
-        "away": "Vanraure Hachinohe",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "76.92",
-        "odds": "1.22",
-        "matchCount": "52",
-        "matchLink": "4487711",
-        "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "8/52",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.68,
-        "patternText": "296.252/431.347",
-        "patternInfo": {
-            "m": 76,
-            "s": 2,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 63
     },
     {
         "date": "05.12.2026 05:00",
@@ -7468,66 +6838,6 @@
             "b": 89.66
         },
         "aiScore": 74
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP3",
-        "matchCode": "4488096",
-        "home": "Giravanz Kitakyushu",
-        "away": "Tochigi SC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "74.32",
-        "odds": "1.12",
-        "matchCount": "74",
-        "matchLink": "4488096",
-        "status": "Pending",
-        "predictedScore": "0-0",
-        "predictedScoreText": "9/74",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.42,
-        "patternText": "597.640/848.655",
-        "patternInfo": {
-            "m": 118,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 71
-    },
-    {
-        "date": "05.12.2026 05:00",
-        "league": "JAP3",
-        "matchCode": "4488096",
-        "home": "Giravanz Kitakyushu",
-        "away": "Tochigi SC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "81.08",
-        "odds": "1.10",
-        "matchCount": "74",
-        "matchLink": "4488096",
-        "status": "Pending",
-        "predictedScore": "0-0",
-        "predictedScoreText": "9/74",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.94,
-        "patternText": "380.477/544.023",
-        "patternInfo": {
-            "m": 96,
-            "s": 4,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 79
     },
     {
         "date": "05.12.2026 06:00",
@@ -8037,7 +7347,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "05.12.2026 10:00",
@@ -9057,7 +8367,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 63
     },
     {
         "date": "05.12.2026 12:00",
@@ -9747,7 +9057,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "05.12.2026 12:30",
@@ -11817,7 +11127,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "05.12.2026 13:45",
@@ -11847,7 +11157,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 68
     },
     {
         "date": "05.12.2026 14:00",
@@ -14247,7 +13557,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "05.12.2026 15:00",
@@ -17247,7 +16557,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "05.12.2026 15:00",
@@ -18027,7 +17337,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "05.12.2026 15:00",
@@ -19257,7 +18567,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 63
+        "aiScore": 64
     },
     {
         "date": "05.12.2026 15:00",
@@ -22047,7 +21357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 91
     },
     {
         "date": "05.12.2026 15:00",
@@ -22467,7 +21777,7 @@
             "e": 85,
             "b": 93.75
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "05.12.2026 15:00",
@@ -23937,7 +23247,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "03.12.2026 17:30",
@@ -27027,7 +26337,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 92
+        "aiScore": 93
     },
     {
         "date": "03.12.2026 19:00",
@@ -27597,7 +26907,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 69
     },
     {
         "date": "05.12.2026 17:30",
@@ -28017,7 +27327,7 @@
             "e": 85,
             "b": 95.45
         },
-        "aiScore": 68
+        "aiScore": 69
     },
     {
         "date": "05.12.2026 17:45",
@@ -28677,7 +27987,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "05.12.2026 18:00",
@@ -30447,7 +29757,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 100
+        "aiScore": 99
     },
     {
         "date": "05.12.2026 20:00",
@@ -32307,7 +31617,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "06.12.2026 05:00",
@@ -33807,7 +33117,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 58
+        "aiScore": 59
     },
     {
         "date": "06.12.2026 10:45",
@@ -33867,7 +33177,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "06.12.2026 11:00",
@@ -35847,7 +35157,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "06.12.2026 11:30",
@@ -35877,7 +35187,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "06.12.2026 11:30",
@@ -37707,7 +37017,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "06.12.2026 13:00",
@@ -39087,7 +38397,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "04.12.2026 01:00",
@@ -39747,7 +39057,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 64
+        "aiScore": 65
     },
     {
         "date": "06.12.2026 13:30",
@@ -39867,7 +39177,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "06.12.2026 13:30",
@@ -41937,7 +41247,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 62
+        "aiScore": 63
     },
     {
         "date": "06.12.2026 14:00",
@@ -42027,7 +41337,7 @@
             "e": 85,
             "b": 89.47
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "06.12.2026 14:00",
@@ -46437,7 +45747,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "04.12.2026 11:35",
@@ -47337,7 +46647,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 60
+        "aiScore": 61
     },
     {
         "date": "04.12.2026 12:30",
@@ -47517,7 +46827,7 @@
             "e": 85,
             "b": 80.0
         },
-        "aiScore": 52
+        "aiScore": 53
     },
     {
         "date": "04.12.2026 12:30",
@@ -48807,7 +48117,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "04.12.2026 14:00",
@@ -49317,7 +48627,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "05.12.2026 11:00",
@@ -50907,7 +50217,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "04.12.2026 19:30",
@@ -51087,7 +50397,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 57
+        "aiScore": 58
     },
     {
         "date": "04.12.2026 19:30",
@@ -52452,7 +51762,7 @@
         "odds": "1.08",
         "matchCount": "22",
         "matchLink": "4584218",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-1",
         "predictedScoreText": "7/22",
         "mbs": 3,
@@ -52482,7 +51792,7 @@
         "odds": "1.18",
         "matchCount": "22",
         "matchLink": "4584218",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-1",
         "predictedScoreText": "7/22",
         "mbs": 3,
@@ -53067,7 +52377,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "04.12.2026 16:35",
@@ -56427,7 +55737,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 95
     },
     {
         "date": "05.12.2026 14:00",
@@ -58197,7 +57507,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "06.12.2026 13:00",
@@ -61677,7 +60987,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "06.12.2026 17:00",
@@ -63297,7 +62607,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 97
+        "aiScore": 96
     },
     {
         "date": "06.12.2026 18:00",
@@ -63657,7 +62967,7 @@
             "e": 85,
             "b": 93.75
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "06.12.2026 18:15",
@@ -63987,7 +63297,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 60
+        "aiScore": 61
     },
     {
         "date": "06.12.2026 18:30",
@@ -64797,7 +64107,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "06.12.2026 20:00",
@@ -65727,7 +65037,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "06.12.2026 22:00",
@@ -65877,7 +65187,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 99
+        "aiScore": 98
     },
     {
         "date": "06.12.2026 23:30",
@@ -66807,7 +66117,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "07.12.2026 14:00",
@@ -66852,7 +66162,7 @@
         "odds": "1.11",
         "matchCount": "34",
         "matchLink": "4533190",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 3,
@@ -69327,7 +68637,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 63
     },
     {
         "date": "07.12.2026 19:45",
@@ -69357,7 +68667,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "07.12.2026 20:00",
@@ -69657,7 +68967,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "07.12.2026 20:15",
@@ -70048,5 +69358,593 @@
             "b": 100.0
         },
         "aiScore": 63
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP3",
+        "matchCode": "4488090",
+        "home": "FC Gifu",
+        "away": "Mio Biwako Shig",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Match Result 1",
+        "ihtimal": "71.43",
+        "odds": "1.26",
+        "matchCount": "21",
+        "matchLink": "4488090",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:15",
+        "patternScore": 68.37,
+        "patternText": "291.298/426.047",
+        "patternInfo": {
+            "m": 66,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 88.1
+        },
+        "aiScore": 57
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "GKOR",
+        "matchCode": "4580575",
+        "home": "Jeju United",
+        "away": "Bucheon FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "73.53",
+        "odds": "1.23",
+        "matchCount": "34",
+        "matchLink": "4580575",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "4/34",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:15",
+        "patternScore": 68.8,
+        "patternText": "305.263/443.724",
+        "patternInfo": {
+            "m": 87,
+            "s": 2,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 62
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP2",
+        "matchCode": "4487711",
+        "home": "Yokohama FC",
+        "away": "Vanraure Hachinohe",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "73.17",
+        "odds": "1.09",
+        "matchCount": "41",
+        "matchLink": "4487711",
+        "status": "Pending",
+        "predictedScore": "2-0",
+        "predictedScoreText": "9/41",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:15",
+        "patternScore": 71.0,
+        "patternText": "408.047/574.693",
+        "patternInfo": {
+            "m": 102,
+            "s": 17,
+            "f": 4,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 85
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP2",
+        "matchCode": "4487711",
+        "home": "Yokohama FC",
+        "away": "Vanraure Hachinohe",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "78.05",
+        "odds": "1.16",
+        "matchCount": "41",
+        "matchLink": "4487711",
+        "status": "Pending",
+        "predictedScore": "2-0",
+        "predictedScoreText": "9/41",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:15",
+        "patternScore": 69.37,
+        "patternText": "313.498/451.935",
+        "patternInfo": {
+            "m": 87,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 68
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP2",
+        "matchCode": "4487711",
+        "home": "Yokohama FC",
+        "away": "Vanraure Hachinohe",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "80.49",
+        "odds": "1.08",
+        "matchCount": "41",
+        "matchLink": "4487711",
+        "status": "Pending",
+        "predictedScore": "2-0",
+        "predictedScoreText": "9/41",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:15",
+        "patternScore": 70.09,
+        "patternText": "211.308/301.502",
+        "patternInfo": {
+            "m": 89,
+            "s": 12,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 90
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP3",
+        "matchCode": "4488088",
+        "home": "Matsumoto Yama",
+        "away": "Kochi United",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "73.68",
+        "odds": "1.10",
+        "matchCount": "57",
+        "matchLink": "4488088",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "10/57",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:16",
+        "patternScore": 70.75,
+        "patternText": "386.382/546.117",
+        "patternInfo": {
+            "m": 88,
+            "s": 1,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 73
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP3",
+        "matchCode": "4488088",
+        "home": "Matsumoto Yama",
+        "away": "Kochi United",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "73.68",
+        "odds": "1.22",
+        "matchCount": "57",
+        "matchLink": "4488088",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "10/57",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:16",
+        "patternScore": 68.84,
+        "patternText": "295.896/429.853",
+        "patternInfo": {
+            "m": 64,
+            "s": 3,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 61
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP3",
+        "matchCode": "4488088",
+        "home": "Matsumoto Yama",
+        "away": "Kochi United",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Under 1.5",
+        "ihtimal": "70.18",
+        "odds": "1.20",
+        "matchCount": "57",
+        "matchLink": "4488088",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "10/57",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:16",
+        "patternScore": 68.51,
+        "patternText": "297.106/433.641",
+        "patternInfo": {
+            "m": 69,
+            "s": 1,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 58
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP",
+        "matchCode": "4487298",
+        "home": "Tokyo Verdy",
+        "away": "Kyoto Sanga FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance X2",
+        "ihtimal": "77.78",
+        "odds": "1.22",
+        "matchCount": "27",
+        "matchLink": "4487298",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "5/27",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:16",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 85
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP",
+        "matchCode": "4487298",
+        "home": "Tokyo Verdy",
+        "away": "Kyoto Sanga FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (0:1) 2",
+        "ihtimal": "77.77777777777779",
+        "odds": "1.20",
+        "matchCount": "27",
+        "matchLink": "4487298",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "5/27",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:16",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 90
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP",
+        "matchCode": "4487298",
+        "home": "Tokyo Verdy",
+        "away": "Kyoto Sanga FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "77.78",
+        "odds": "1.24",
+        "matchCount": "27",
+        "matchLink": "4487298",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "5/27",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:16",
+        "patternScore": 69.14,
+        "patternText": "312.212/451.589",
+        "patternInfo": {
+            "m": 91,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 64
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP",
+        "matchCode": "4487298",
+        "home": "Tokyo Verdy",
+        "away": "Kyoto Sanga FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance X2",
+        "ihtimal": "85.19",
+        "odds": "1.11",
+        "matchCount": "27",
+        "matchLink": "4487298",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "5/27",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:16",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 100
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP",
+        "matchCode": "4487298",
+        "home": "Tokyo Verdy",
+        "away": "Kyoto Sanga FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "70.37",
+        "odds": "1.32",
+        "matchCount": "27",
+        "matchLink": "4487298",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "5/27",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:16",
+        "patternScore": 68.59,
+        "patternText": "302.650/441.275",
+        "patternInfo": {
+            "m": 83,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 56
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "GKOR",
+        "matchCode": "4580577",
+        "home": "Gimcheon Sangmu",
+        "away": "Pohang Steelers",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "78.26",
+        "odds": "1.17",
+        "matchCount": "46",
+        "matchLink": "4580577",
+        "status": "Pending",
+        "predictedScore": "1-2",
+        "predictedScoreText": "7/46",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:17",
+        "patternScore": 70.2,
+        "patternText": "371.651/529.423",
+        "patternInfo": {
+            "m": 84,
+            "s": 2,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 70
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "GKOR",
+        "matchCode": "4580577",
+        "home": "Gimcheon Sangmu",
+        "away": "Pohang Steelers",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "78.26",
+        "odds": "1.17",
+        "matchCount": "46",
+        "matchLink": "4580577",
+        "status": "Pending",
+        "predictedScore": "1-2",
+        "predictedScoreText": "7/46",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:17",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 94
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "GKOR",
+        "matchCode": "4580577",
+        "home": "Gimcheon Sangmu",
+        "away": "Pohang Steelers",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "76.09",
+        "odds": "1.12",
+        "matchCount": "46",
+        "matchLink": "4580577",
+        "status": "Pending",
+        "predictedScore": "1-2",
+        "predictedScoreText": "7/46",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:17",
+        "patternScore": 69.26,
+        "patternText": "323.906/467.680",
+        "patternInfo": {
+            "m": 82,
+            "s": 5,
+            "f": 5,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 76
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "GKOR",
+        "matchCode": "4580577",
+        "home": "Gimcheon Sangmu",
+        "away": "Pohang Steelers",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance X2",
+        "ihtimal": "76.09",
+        "odds": "1.19",
+        "matchCount": "46",
+        "matchLink": "4580577",
+        "status": "Pending",
+        "predictedScore": "1-2",
+        "predictedScoreText": "7/46",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:17",
+        "patternScore": 69.55,
+        "patternText": "190.430/273.811",
+        "patternInfo": {
+            "m": 66,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 88.89
+        },
+        "aiScore": 65
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "GKOR",
+        "matchCode": "4580577",
+        "home": "Gimcheon Sangmu",
+        "away": "Pohang Steelers",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "71.74",
+        "odds": "1.26",
+        "matchCount": "46",
+        "matchLink": "4580577",
+        "status": "Pending",
+        "predictedScore": "1-2",
+        "predictedScoreText": "7/46",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:17",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 66
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP3",
+        "matchCode": "4488096",
+        "home": "Giravanz Kitakyushu",
+        "away": "Tochigi SC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "70.21",
+        "odds": "1.12",
+        "matchCount": "94",
+        "matchLink": "4488096",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "12/94",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:18",
+        "patternScore": 70.42,
+        "patternText": "597.640/848.655",
+        "patternInfo": {
+            "m": 118,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 67
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP3",
+        "matchCode": "4488096",
+        "home": "Giravanz Kitakyushu",
+        "away": "Tochigi SC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance X2",
+        "ihtimal": "72.34",
+        "odds": "1.17",
+        "matchCount": "94",
+        "matchLink": "4488096",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "12/94",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:18",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 80
+    },
+    {
+        "date": "05.12.2026 05:00",
+        "league": "JAP3",
+        "matchCode": "4488096",
+        "home": "Giravanz Kitakyushu",
+        "away": "Tochigi SC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance X2",
+        "ihtimal": "80.85",
+        "odds": "1.10",
+        "matchCount": "94",
+        "matchLink": "4488096",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "12/94",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "04.12.2026 23:18",
+        "patternScore": 69.94,
+        "patternText": "380.477/544.023",
+        "patternInfo": {
+            "m": 96,
+            "s": 4,
+            "f": 3,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 78
     }
 ]
