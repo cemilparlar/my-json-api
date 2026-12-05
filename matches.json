@@ -2510,7 +2510,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 63
+        "aiScore": 64
     },
     {
         "date": "05.12.2026 13:45",
@@ -5885,7 +5885,7 @@
         "odds": "1.13",
         "matchCount": "37",
         "matchLink": "4528296",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "2-0",
         "predictedScoreText": "8/37",
         "mbs": 3,
@@ -5915,7 +5915,7 @@
         "odds": "1.44",
         "matchCount": "37",
         "matchLink": "4528296",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "2-0",
         "predictedScoreText": "8/37",
         "mbs": 3,
@@ -7520,7 +7520,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 59
+        "aiScore": 60
     },
     {
         "date": "05.12.2026 18:00",
@@ -7550,7 +7550,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 65
     },
     {
         "date": "05.12.2026 18:00",
@@ -10190,7 +10190,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "06.12.2026 07:00",
@@ -10820,7 +10820,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "06.12.2026 10:30",
@@ -19280,7 +19280,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "06.12.2026 14:00",
@@ -22103,36 +22103,6 @@
         "aiScore": 66
     },
     {
-        "date": "04.12.2026 12:15",
-        "league": "SUUD2",
-        "matchCode": "4581267",
-        "home": "Al-Qwarah",
-        "away": "Arar",
-        "firstHalf": "0 - 2",
-        "finalScore": "3 - 2",
-        "prediction": "Double Chance 12",
-        "ihtimal": "74.0",
-        "odds": "1.11",
-        "matchCount": "100",
-        "matchLink": "4581267",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "12/100",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 10:34",
-        "patternScore": 67.8,
-        "patternText": "378.840/558.726",
-        "patternInfo": {
-            "m": 73,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 67
-    },
-    {
         "date": "04.12.2026 16:00",
         "league": "İSTL",
         "matchCode": "4529830",
@@ -22223,36 +22193,6 @@
         "aiScore": 96
     },
     {
-        "date": "04.12.2026 12:15",
-        "league": "LUBN",
-        "matchCode": "4571250",
-        "home": "Mabarra",
-        "away": "Tadamon Sour",
-        "firstHalf": "0 - 0",
-        "finalScore": "0 - 1",
-        "prediction": "Double Chance 12",
-        "ihtimal": "74.12",
-        "odds": "1.15",
-        "matchCount": "85",
-        "matchLink": "4571250",
-        "status": "Won",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 11:24",
-        "patternScore": 70.55,
-        "patternText": "318.588/451.547",
-        "patternInfo": {
-            "m": 67,
-            "s": 3,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 75
-    },
-    {
         "date": "04.12.2026 12:45",
         "league": "IRAN",
         "matchCode": "4580254",
@@ -22340,7 +22280,7 @@
             "e": 85,
             "b": 90.62
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "04.12.2026 12:45",
@@ -22431,36 +22371,6 @@
             "b": 100.0
         },
         "aiScore": 97
-    },
-    {
-        "date": "04.12.2026 12:20",
-        "league": "SUUD2",
-        "matchCode": "4572702",
-        "home": "Al-Rayyan",
-        "away": "Hottain",
-        "firstHalf": "0 - 1",
-        "finalScore": "1 - 1",
-        "prediction": "Double Chance 1X",
-        "ihtimal": "72.73",
-        "odds": "1.07",
-        "matchCount": "44",
-        "matchLink": "4572702",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "9/44",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 11:49",
-        "patternScore": 69.86,
-        "patternText": "269.834/386.262",
-        "patternInfo": {
-            "m": 59,
-            "s": 1,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 81
     },
     {
         "date": "04.12.2026 12:30",
@@ -25610,7 +25520,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "04.12.2026 19:30",
@@ -26750,7 +26660,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "04.12.2026 21:00",
@@ -30110,7 +30020,7 @@
             "e": 85,
             "b": 89.47
         },
-        "aiScore": 58
+        "aiScore": 59
     },
     {
         "date": "04.12.2026 19:00",
@@ -33410,7 +33320,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 72
+        "aiScore": 73
     },
     {
         "date": "06.12.2026 16:30",
@@ -37490,7 +37400,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 66
     },
     {
         "date": "06.12.2026 19:30",
@@ -37730,7 +37640,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 96
+        "aiScore": 95
     },
     {
         "date": "06.12.2026 20:00",
@@ -49190,7 +49100,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "05.12.2026 10:30",
@@ -50810,7 +50720,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 60
+        "aiScore": 61
     },
     {
         "date": "05.12.2026 11:30",
@@ -60890,7 +60800,7 @@
             "e": 85,
             "b": 93.75
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "05.12.2026 15:00",
@@ -61430,7 +61340,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "05.12.2026 15:00",
@@ -66080,7 +65990,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "05.12.2026 16:15",
@@ -66110,7 +66020,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "05.12.2026 16:15",
@@ -67700,7 +67610,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 66
+        "aiScore": 67
     },
     {
         "date": "05.12.2026 17:00",
@@ -69920,7 +69830,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "05.12.2026 18:30",
