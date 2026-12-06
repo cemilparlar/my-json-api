@@ -477,7 +477,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "05.12.2026 13:00",
@@ -597,7 +597,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "05.12.2026 13:00",
@@ -897,7 +897,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "05.12.2026 13:30",
@@ -1106,149 +1106,6 @@
             "f": 0,
             "e": 85,
             "b": 83.33
-        },
-        "aiScore": 53
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "AU2",
-        "matchCode": "4496739",
-        "home": "Kapfenberg SV",
-        "away": "First Vienna FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "73.33",
-        "odds": "1.21",
-        "matchCount": "15",
-        "matchLink": "4496739",
-        "status": "HATA",
-        "predictedScore": "1-1",
-        "predictedScoreText": "3/10",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "05.12.2026 12:50",
-        "patternScore": null,
-        "patternText": null,
-        "aiScore": 82
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "AU2",
-        "matchCode": "4496739",
-        "home": "Kapfenberg SV",
-        "away": "First Vienna FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "80.0",
-        "odds": "1.09",
-        "matchCount": "15",
-        "matchLink": "4496739",
-        "status": "HATA",
-        "predictedScore": "1-1",
-        "predictedScoreText": "3/10",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "05.12.2026 12:50",
-        "patternScore": 69.01,
-        "patternText": "391.357/567.134",
-        "patternInfo": {
-            "m": 76,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 85.19
-        },
-        "aiScore": 83
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "POL1",
-        "matchCode": "4486274",
-        "home": "Stal Mielec",
-        "away": "Arka Gdynia",
-        "firstHalf": "1 - 1",
-        "finalScore": "2 - 2",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "77.65",
-        "odds": "1.06",
-        "matchCount": "85",
-        "matchLink": "4486274",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "9/77",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.99,
-        "patternText": "278.658/398.166",
-        "patternInfo": {
-            "m": 73,
-            "s": 7,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 88
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "POL1",
-        "matchCode": "4486274",
-        "home": "Stal Mielec",
-        "away": "Arka Gdynia",
-        "firstHalf": "1 - 1",
-        "finalScore": "2 - 2",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "70.59",
-        "odds": "1.17",
-        "matchCount": "85",
-        "matchLink": "4486274",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "9/77",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.4,
-        "patternText": "269.107/387.770",
-        "patternInfo": {
-            "m": 70,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 63
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "GALFAW",
-        "matchCode": "4508961",
-        "home": "Pontypridd Tow",
-        "away": "Baglan Dragons",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 2.5 Goals",
-        "ihtimal": "72.09",
-        "odds": "1.35",
-        "matchCount": "43",
-        "matchLink": "4508961",
-        "status": "HATA",
-        "predictedScore": "3-2",
-        "predictedScoreText": "5/43",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 67.93,
-        "patternText": "242.162/356.491",
-        "patternInfo": {
-            "m": 67,
-            "s": 5,
-            "f": 5,
-            "e": 85,
-            "b": 100.0
         },
         "aiScore": 53
     },
@@ -2840,37 +2697,7 @@
             "e": 85,
             "b": 82.35
         },
-        "aiScore": 57
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İSTL",
-        "matchCode": "4531052",
-        "home": "Xerez Deportiv",
-        "away": "Cadiz Ii",
-        "firstHalf": "1 - 0",
-        "finalScore": "2 - 1",
-        "prediction": "Double Chance 12",
-        "ihtimal": "71.43",
-        "odds": "1.09",
-        "matchCount": "42",
-        "matchLink": "4531052",
-        "status": "Won",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.75,
-        "patternText": "360.047/508.917",
-        "patternInfo": {
-            "m": 83,
-            "s": 4,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 75
+        "aiScore": 58
     },
     {
         "date": "05.12.2026 12:00",
@@ -3860,7 +3687,7 @@
             "e": 85,
             "b": 85.42
         },
-        "aiScore": 52
+        "aiScore": 53
     },
     {
         "date": "05.12.2026 14:00",
@@ -4070,7 +3897,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 97
+        "aiScore": 96
     },
     {
         "date": "05.12.2026 15:00",
@@ -5780,7 +5607,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "05.12.2026 17:00",
@@ -6530,7 +6357,7 @@
             "e": 85,
             "b": 92.0
         },
-        "aiScore": 96
+        "aiScore": 95
     },
     {
         "date": "05.12.2026 17:45",
@@ -7250,7 +7077,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 57
+        "aiScore": 58
     },
     {
         "date": "06.12.2026 04:00",
@@ -7850,7 +7677,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "06.12.2026 10:30",
@@ -8330,7 +8157,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "06.12.2026 11:00",
@@ -8510,7 +8337,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 96
+        "aiScore": 95
     },
     {
         "date": "06.12.2026 11:00",
@@ -8900,7 +8727,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "06.12.2026 11:00",
@@ -9050,7 +8877,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "06.12.2026 11:00",
@@ -9410,7 +9237,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 52
+        "aiScore": 53
     },
     {
         "date": "06.12.2026 11:15",
@@ -10310,7 +10137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 97
+        "aiScore": 96
     },
     {
         "date": "06.12.2026 11:30",
@@ -10670,7 +10497,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 55
+        "aiScore": 56
     },
     {
         "date": "06.12.2026 12:00",
@@ -11570,7 +11397,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 58
+        "aiScore": 59
     },
     {
         "date": "06.12.2026 13:00",
@@ -13460,7 +13287,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "06.12.2026 13:00",
@@ -14120,7 +13947,7 @@
             "e": 85,
             "b": 86.67
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "06.12.2026 13:30",
@@ -14990,7 +14817,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "06.12.2026 13:45",
@@ -15140,7 +14967,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "06.12.2026 14:00",
@@ -16340,7 +16167,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "06.12.2026 14:00",
@@ -17240,7 +17067,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "06.12.2026 15:00",
@@ -19400,607 +19227,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İSTL",
-        "matchCode": "4532280",
-        "home": "Oyonesa",
-        "away": "Agoncillo",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "76.92",
-        "odds": "1.11",
-        "matchCount": "39",
-        "matchLink": "4532280",
-        "status": "HATA",
-        "predictedScore": "2-0",
-        "predictedScoreText": "6/39",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 14:06",
-        "patternScore": 70.24,
-        "patternText": "347.580/494.878",
-        "patternInfo": {
-            "m": 76,
-            "s": 3,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 79
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İTC",
-        "matchCode": "4535600",
-        "home": "AS Livorno",
-        "away": "Vis Pesaro",
-        "firstHalf": "0 - 0",
-        "finalScore": "0 - 1",
-        "prediction": "Double Chance 12",
-        "ihtimal": "76.79",
-        "odds": "1.07",
-        "matchCount": "56",
-        "matchLink": "4535600",
-        "status": "Won",
-        "predictedScore": "2-1",
-        "predictedScoreText": "9/56",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.49,
-        "patternText": "335.967/476.624",
-        "patternInfo": {
-            "m": 82,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 82
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İTC",
-        "matchCode": "4535600",
-        "home": "AS Livorno",
-        "away": "Vis Pesaro",
-        "firstHalf": "0 - 0",
-        "finalScore": "0 - 1",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "78.57",
-        "odds": "1.20",
-        "matchCount": "56",
-        "matchLink": "4535600",
-        "status": "Won",
-        "predictedScore": "2-1",
-        "predictedScoreText": "9/56",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.75,
-        "patternText": "269.925/392.607",
-        "patternInfo": {
-            "m": 83,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 67
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İTC",
-        "matchCode": "4535600",
-        "home": "AS Livorno",
-        "away": "Vis Pesaro",
-        "firstHalf": "0 - 0",
-        "finalScore": "0 - 1",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "71.43",
-        "odds": "1.28",
-        "matchCount": "56",
-        "matchLink": "4535600",
-        "status": "Won",
-        "predictedScore": "2-1",
-        "predictedScoreText": "9/56",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.26,
-        "patternText": "259.461/380.104",
-        "patternInfo": {
-            "m": 73,
-            "s": 3,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 58
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İKCL",
-        "matchCode": "4480375",
-        "home": "Livingston",
-        "away": "Raith Rovers",
-        "firstHalf": "0 - 1",
-        "finalScore": "3 - 1",
-        "prediction": "Double Chance 1X",
-        "ihtimal": "80.72",
-        "odds": "1.06",
-        "matchCount": "83",
-        "matchLink": "4480375",
-        "status": "Won",
-        "predictedScore": "2-1",
-        "predictedScoreText": "12/83",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 71.05,
-        "patternText": "259.597/365.358",
-        "patternInfo": {
-            "m": 69,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 92.86
-        },
-        "aiScore": 92
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İKCL",
-        "matchCode": "4480375",
-        "home": "Livingston",
-        "away": "Raith Rovers",
-        "firstHalf": "0 - 1",
-        "finalScore": "3 - 1",
-        "prediction": "Handicap (0:2) 2",
-        "ihtimal": "75.90361445783132",
-        "odds": "1.07",
-        "matchCount": "83",
-        "matchLink": "4480375",
-        "status": "Lost",
-        "predictedScore": "2-1",
-        "predictedScoreText": "12/83",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.64,
-        "patternText": "318.433/457.273",
-        "patternInfo": {
-            "m": 70,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 77
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İKCL",
-        "matchCode": "4480375",
-        "home": "Livingston",
-        "away": "Raith Rovers",
-        "firstHalf": "0 - 1",
-        "finalScore": "3 - 1",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "74.7",
-        "odds": "1.16",
-        "matchCount": "83",
-        "matchLink": "4480375",
-        "status": "Won",
-        "predictedScore": "2-1",
-        "predictedScoreText": "12/83",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.58,
-        "patternText": "337.059/484.413",
-        "patternInfo": {
-            "m": 75,
-            "s": 5,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 69
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İKCL",
-        "matchCode": "4480375",
-        "home": "Livingston",
-        "away": "Raith Rovers",
-        "firstHalf": "0 - 1",
-        "finalScore": "3 - 1",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "77.11",
-        "odds": "1.08",
-        "matchCount": "83",
-        "matchLink": "4480375",
-        "status": "Lost",
-        "predictedScore": "2-1",
-        "predictedScoreText": "12/83",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.72,
-        "patternText": "351.716/504.486",
-        "patternInfo": {
-            "m": 78,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 86.96
-        },
-        "aiScore": 78
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İKCL",
-        "matchCode": "4480375",
-        "home": "Livingston",
-        "away": "Raith Rovers",
-        "firstHalf": "0 - 1",
-        "finalScore": "3 - 1",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "73.49",
-        "odds": "1.17",
-        "matchCount": "83",
-        "matchLink": "4480375",
-        "status": "Won",
-        "predictedScore": "2-1",
-        "predictedScoreText": "12/83",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.71,
-        "patternText": "324.502/472.270",
-        "patternInfo": {
-            "m": 76,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 63
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İTB",
-        "matchCode": "4534825",
-        "home": "AC Pisa",
-        "away": "UC Sampdoria",
-        "firstHalf": "0 - 0",
-        "finalScore": "2 - 0",
-        "prediction": "Double Chance 12",
-        "ihtimal": "72.73",
-        "odds": "1.15",
-        "matchCount": "44",
-        "matchLink": "4534825",
-        "status": "Won",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 14:20",
-        "patternScore": 70.13,
-        "patternText": "343.678/490.048",
-        "patternInfo": {
-            "m": 78,
-            "s": 2,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 67
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İTB",
-        "matchCode": "4534825",
-        "home": "AC Pisa",
-        "away": "UC Sampdoria",
-        "firstHalf": "0 - 0",
-        "finalScore": "2 - 0",
-        "prediction": "Handicap (0:2) 2",
-        "ihtimal": "70.45454545454545",
-        "odds": "1.10",
-        "matchCount": "44",
-        "matchLink": "4534825",
-        "status": "Lost",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 14:20",
-        "patternScore": 69.17,
-        "patternText": "258.259/373.388",
-        "patternInfo": {
-            "m": 74,
-            "s": 6,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 77
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İTB",
-        "matchCode": "4534825",
-        "home": "AC Pisa",
-        "away": "UC Sampdoria",
-        "firstHalf": "0 - 0",
-        "finalScore": "2 - 0",
-        "prediction": "Handicap (1:0) 1",
-        "ihtimal": "77.27272727272727",
-        "odds": "1.08",
-        "matchCount": "44",
-        "matchLink": "4534825",
-        "status": "Won",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 14:20",
-        "patternScore": 69.16,
-        "patternText": "265.337/383.646",
-        "patternInfo": {
-            "m": 70,
-            "s": 5,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 82
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İTB",
-        "matchCode": "4534825",
-        "home": "AC Pisa",
-        "away": "UC Sampdoria",
-        "firstHalf": "0 - 0",
-        "finalScore": "2 - 0",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "70.45",
-        "odds": "1.13",
-        "matchCount": "44",
-        "matchLink": "4534825",
-        "status": "Won",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 14:20",
-        "patternScore": 69.38,
-        "patternText": "281.636/405.914",
-        "patternInfo": {
-            "m": 78,
-            "s": 5,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 68
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İTB",
-        "matchCode": "4534825",
-        "home": "AC Pisa",
-        "away": "UC Sampdoria",
-        "firstHalf": "0 - 0",
-        "finalScore": "2 - 0",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "75.0",
-        "odds": "1.16",
-        "matchCount": "44",
-        "matchLink": "4534825",
-        "status": "Won",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 14:20",
-        "patternScore": 68.77,
-        "patternText": "276.612/402.215",
-        "patternInfo": {
-            "m": 78,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 65
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İTB",
-        "matchCode": "4534825",
-        "home": "AC Pisa",
-        "away": "UC Sampdoria",
-        "firstHalf": "0 - 0",
-        "finalScore": "2 - 0",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "75.0",
-        "odds": "1.06",
-        "matchCount": "44",
-        "matchLink": "4534825",
-        "status": "Won",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 14:20",
-        "patternScore": 70.15,
-        "patternText": "291.357/415.352",
-        "patternInfo": {
-            "m": 79,
-            "s": 6,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 87
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İTB",
-        "matchCode": "4534825",
-        "home": "AC Pisa",
-        "away": "UC Sampdoria",
-        "firstHalf": "0 - 0",
-        "finalScore": "2 - 0",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "75.0",
-        "odds": "1.25",
-        "matchCount": "44",
-        "matchLink": "4534825",
-        "status": "Won",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 14:20",
-        "patternScore": 68.12,
-        "patternText": "261.528/383.914",
-        "patternInfo": {
-            "m": 76,
-            "s": 2,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 60
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İTC",
-        "matchCode": "4535223",
-        "home": "Pro Vercelli",
-        "away": "AC Lumezzane",
-        "firstHalf": "1 - 2",
-        "finalScore": "2 - 2",
-        "prediction": "Handicap (0:1) 2",
-        "ihtimal": "73.91304347826086",
-        "odds": "1.26",
-        "matchCount": "23",
-        "matchLink": "4535223",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "7/23",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 14:20",
-        "patternScore": 68.06,
-        "patternText": "254.279/373.603",
-        "patternInfo": {
-            "m": 67,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 90.91
-        },
-        "aiScore": 57
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İTC",
-        "matchCode": "4535223",
-        "home": "Pro Vercelli",
-        "away": "AC Lumezzane",
-        "firstHalf": "1 - 2",
-        "finalScore": "2 - 2",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "82.61",
-        "odds": "1.11",
-        "matchCount": "23",
-        "matchLink": "4535223",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "7/23",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 14:20",
-        "patternScore": 69.98,
-        "patternText": "190.473/272.173",
-        "patternInfo": {
-            "m": 78,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 86
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İTC",
-        "matchCode": "4535223",
-        "home": "Pro Vercelli",
-        "away": "AC Lumezzane",
-        "firstHalf": "1 - 2",
-        "finalScore": "2 - 2",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "86.96",
-        "odds": "1.13",
-        "matchCount": "23",
-        "matchLink": "4535223",
-        "status": "Lost",
-        "predictedScore": "1-1",
-        "predictedScoreText": "7/23",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 14:20",
-        "patternScore": 69.35,
-        "patternText": "189.703/273.532",
-        "patternInfo": {
-            "m": 76,
-            "s": 5,
-            "f": 0,
-            "e": 85,
-            "b": 90.91
-        },
-        "aiScore": 82
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "İTC",
-        "matchCode": "4535223",
-        "home": "Pro Vercelli",
-        "away": "AC Lumezzane",
-        "firstHalf": "1 - 2",
-        "finalScore": "2 - 2",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "73.91",
-        "odds": "1.20",
-        "matchCount": "23",
-        "matchLink": "4535223",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "7/23",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 14:20",
-        "patternScore": 68.53,
-        "patternText": "277.705/405.239",
-        "patternInfo": {
-            "m": 73,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 90.91
-        },
-        "aiScore": 62
+        "aiScore": 90
     },
     {
         "date": "04.12.2026 19:45",
@@ -20510,7 +19737,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "05.12.2026 12:00",
@@ -20601,96 +19828,6 @@
             "b": 100.0
         },
         "aiScore": 84
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "FAK",
-        "matchCode": "4579179",
-        "home": "Wimborne Town",
-        "away": "Bradford City",
-        "firstHalf": "0 - 1",
-        "finalScore": "0 - 2",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "100.0",
-        "odds": "1.33",
-        "matchCount": "1",
-        "matchLink": "4579179",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "1/1",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 15:12",
-        "patternScore": 58.19,
-        "patternText": "277.076/476.124",
-        "patternInfo": {
-            "m": 63,
-            "s": 6,
-            "f": 5,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 54
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "FAK",
-        "matchCode": "4579179",
-        "home": "Wimborne Town",
-        "away": "Bradford City",
-        "firstHalf": "0 - 1",
-        "finalScore": "0 - 2",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "100.0",
-        "odds": "1.19",
-        "matchCount": "1",
-        "matchLink": "4579179",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "1/1",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 15:12",
-        "patternScore": 57.6,
-        "patternText": "257.782/447.548",
-        "patternInfo": {
-            "m": 65,
-            "s": 4,
-            "f": 4,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 60
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "FAK",
-        "matchCode": "4579179",
-        "home": "Wimborne Town",
-        "away": "Bradford City",
-        "firstHalf": "0 - 1",
-        "finalScore": "0 - 2",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "100.0",
-        "odds": "1.35",
-        "matchCount": "1",
-        "matchLink": "4579179",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "1/1",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 15:12",
-        "patternScore": 57.79,
-        "patternText": "272.300/471.188",
-        "patternInfo": {
-            "m": 65,
-            "s": 3,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 53
     },
     {
         "date": "04.12.2026 21:00",
@@ -21143,126 +20280,6 @@
         "aiScore": 63
     },
     {
-        "date": "04.12.2026 19:30",
-        "league": "POL",
-        "matchCode": "4484438",
-        "home": "Zaglebie Lubin",
-        "away": "Wisla Krakow",
-        "firstHalf": "1 - 0",
-        "finalScore": "1 - 0",
-        "prediction": "Double Chance 12",
-        "ihtimal": "70.49",
-        "odds": "1.13",
-        "matchCount": "61",
-        "matchLink": "4484438",
-        "status": "Won",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 18:11",
-        "patternScore": 70.19,
-        "patternText": "338.767/482.630",
-        "patternInfo": {
-            "m": 82,
-            "s": 5,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 69
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "POL",
-        "matchCode": "4484438",
-        "home": "Zaglebie Lubin",
-        "away": "Wisla Krakow",
-        "firstHalf": "1 - 0",
-        "finalScore": "1 - 0",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "83.61",
-        "odds": "1.08",
-        "matchCount": "61",
-        "matchLink": "4484438",
-        "status": "Won",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 18:11",
-        "patternScore": 69.88,
-        "patternText": "181.220/259.335",
-        "patternInfo": {
-            "m": 65,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 87
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "POL",
-        "matchCode": "4484438",
-        "home": "Zaglebie Lubin",
-        "away": "Wisla Krakow",
-        "firstHalf": "1 - 0",
-        "finalScore": "1 - 0",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "80.33",
-        "odds": "1.06",
-        "matchCount": "61",
-        "matchLink": "4484438",
-        "status": "Lost",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 18:11",
-        "patternScore": 70.46,
-        "patternText": "177.246/251.552",
-        "patternInfo": {
-            "m": 65,
-            "s": 6,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 92
-    },
-    {
-        "date": "04.12.2026 19:30",
-        "league": "POL",
-        "matchCode": "4484438",
-        "home": "Zaglebie Lubin",
-        "away": "Wisla Krakow",
-        "firstHalf": "1 - 0",
-        "finalScore": "1 - 0",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "75.41",
-        "odds": "1.17",
-        "matchCount": "61",
-        "matchLink": "4484438",
-        "status": "Won",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "04.12.2026 18:11",
-        "patternScore": 68.27,
-        "patternText": "262.225/384.079",
-        "patternInfo": {
-            "m": 67,
-            "s": 4,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 65
-    },
-    {
         "date": "04.12.2026 19:45",
         "league": "İTA",
         "matchCode": "4475172",
@@ -21680,7 +20697,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "05.12.2026 15:30",
@@ -21800,7 +20817,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "06.12.2026 12:00",
@@ -22280,7 +21297,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "06.12.2026 14:30",
@@ -22610,7 +21627,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "06.12.2026 16:00",
@@ -22850,7 +21867,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "06.12.2026 16:00",
@@ -24470,7 +23487,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "06.12.2026 16:30",
@@ -25070,7 +24087,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "06.12.2026 16:30",
@@ -25220,7 +24237,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "06.12.2026 16:30",
@@ -25430,7 +24447,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "06.12.2026 17:00",
@@ -25640,7 +24657,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "06.12.2026 17:00",
@@ -26450,7 +25467,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "06.12.2026 17:30",
@@ -27860,7 +26877,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "06.12.2026 19:00",
@@ -29600,7 +28617,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 53
+        "aiScore": 54
     },
     {
         "date": "06.12.2026 22:00",
@@ -30320,7 +29337,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "07.12.2026 12:00",
@@ -31640,7 +30657,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "07.12.2026 17:30",
@@ -32150,7 +31167,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 51
+        "aiScore": 52
     },
     {
         "date": "07.12.2026 18:00",
@@ -32180,7 +31197,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "07.12.2026 18:00",
@@ -33470,7 +32487,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "07.12.2026 20:15",
@@ -33500,7 +32517,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "07.12.2026 20:15",
@@ -33620,7 +32637,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "07.12.2026 23:00",
@@ -34130,7 +33147,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "05.12.2026 15:30",
@@ -35120,7 +34137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "05.12.2026 04:00",
@@ -36410,7 +35427,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "05.12.2026 11:00",
@@ -36680,7 +35697,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "05.12.2026 11:00",
@@ -36950,7 +35967,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "06.12.2026 19:45",
@@ -38480,7 +37497,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "05.12.2026 13:00",
@@ -39020,7 +38037,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "05.12.2026 13:00",
@@ -39680,7 +38697,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "05.12.2026 10:30",
@@ -39920,7 +38937,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 96
+        "aiScore": 95
     },
     {
         "date": "05.12.2026 10:30",
@@ -40610,7 +39627,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "05.12.2026 12:00",
@@ -40820,7 +39837,7 @@
             "e": 85,
             "b": 94.12
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "05.12.2026 12:30",
@@ -41270,7 +40287,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "05.12.2026 11:30",
@@ -41780,7 +40797,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "05.12.2026 13:00",
@@ -41810,7 +40827,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "05.12.2026 13:00",
@@ -42200,7 +41217,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "05.12.2026 13:30",
@@ -42590,7 +41607,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "05.12.2026 13:45",
@@ -43160,7 +42177,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "05.12.2026 14:00",
@@ -44210,7 +43227,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 59
+        "aiScore": 60
     },
     {
         "date": "05.12.2026 12:15",
@@ -44240,7 +43257,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "05.12.2026 12:15",
@@ -45830,7 +44847,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "05.12.2026 14:30",
@@ -48890,7 +47907,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "05.12.2026 14:30",
@@ -50990,7 +50007,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "05.12.2026 14:30",
@@ -51260,7 +50277,7 @@
             "e": 85,
             "b": 93.75
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "05.12.2026 15:00",
@@ -52070,7 +51087,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "05.12.2026 15:00",
@@ -52280,7 +51297,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "05.12.2026 15:00",
@@ -53960,7 +52977,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "05.12.2026 15:00",
@@ -54230,7 +53247,7 @@
             "e": 85,
             "b": 89.47
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "05.12.2026 15:00",
@@ -55910,7 +54927,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "05.12.2026 16:00",
@@ -57230,7 +56247,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "05.12.2026 16:30",
@@ -58400,7 +57417,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 98
+        "aiScore": 97
     },
     {
         "date": "05.12.2026 17:30",
@@ -58640,7 +57657,7 @@
             "e": 85,
             "b": 89.66
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "05.12.2026 17:30",
@@ -59060,7 +58077,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "05.12.2026 17:30",
@@ -59750,7 +58767,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "05.12.2026 19:00",
@@ -60110,7 +59127,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "05.12.2026 18:30",
@@ -60920,7 +59937,7 @@
             "e": 85,
             "b": 90.48
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "05.12.2026 20:00",
@@ -61490,7 +60507,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 96
+        "aiScore": 95
     },
     {
         "date": "05.12.2026 21:00",
@@ -61520,7 +60537,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "05.12.2026 21:30",
@@ -61580,7 +60597,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "05.12.2026 18:15",
@@ -62420,7 +61437,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "05.12.2026 19:45",
@@ -62540,7 +61557,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "05.12.2026 21:00",
@@ -63740,7 +62757,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "06.12.2026 16:00",
@@ -64130,7 +63147,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "06.12.2026 16:00",
@@ -64580,7 +63597,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "06.12.2026 02:00",
@@ -64970,7 +63987,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "06.12.2026 05:00",
@@ -65300,7 +64317,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "06.12.2026 05:00",
@@ -65690,7 +64707,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "06.12.2026 06:00",
@@ -65840,7 +64857,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "06.12.2026 01:00",
@@ -66620,7 +65637,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "06.12.2026 07:00",
