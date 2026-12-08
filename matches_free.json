@@ -19,7 +19,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 57.77,
-        "patternText": "240.744/416.737",
+        "patternText": "240.746/416.743",
         "patternInfo": {
             "m": 72,
             "s": 10,
@@ -49,7 +49,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 56.11,
-        "patternText": "223.412/398.187",
+        "patternText": "223.412/398.189",
         "patternInfo": {
             "m": 64,
             "s": 1,
@@ -79,7 +79,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.11,
-        "patternText": "422.791/603.036",
+        "patternText": "422.805/603.054",
         "patternInfo": {
             "m": 90,
             "s": 8,
@@ -87,7 +87,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 86
     },
     {
         "date": "12.12.2026 13:00",
@@ -109,7 +109,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.24,
-        "patternText": "348.381/503.174",
+        "patternText": "348.389/503.188",
         "patternInfo": {
             "m": 85,
             "s": 2,
@@ -118,186 +118,6 @@
             "b": 100.0
         },
         "aiScore": 69
-    },
-    {
-        "date": "07.12.2026 17:30",
-        "league": "İTA",
-        "matchCode": "4475181",
-        "home": "Unione V.",
-        "away": "US Sassuolo",
-        "firstHalf": "0 - 1",
-        "finalScore": "2 - 1",
-        "prediction": "Double Chance 12",
-        "ihtimal": "79.01",
-        "odds": "1.16",
-        "matchCount": "81",
-        "matchLink": "4475181",
-        "status": "Won",
-        "predictedScore": "2-1",
-        "predictedScoreText": "6/44",
-        "mbs": 1,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.23,
-        "patternText": "363.246/517.235",
-        "patternInfo": {
-            "m": 79,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 90.91
-        },
-        "aiScore": 74
-    },
-    {
-        "date": "07.12.2026 17:30",
-        "league": "İTA",
-        "matchCode": "4475181",
-        "home": "Unione V.",
-        "away": "US Sassuolo",
-        "firstHalf": "0 - 1",
-        "finalScore": "2 - 1",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "79.01",
-        "odds": "1.07",
-        "matchCount": "81",
-        "matchLink": "4475181",
-        "status": "Won",
-        "predictedScore": "2-1",
-        "predictedScoreText": "6/44",
-        "mbs": 1,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.98,
-        "patternText": "310.906/444.273",
-        "patternInfo": {
-            "m": 80,
-            "s": 7,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 87
-    },
-    {
-        "date": "07.12.2026 17:30",
-        "league": "İS2",
-        "matchCode": "4492860",
-        "home": "Cordoba CF",
-        "away": "UD Las Palmas",
-        "firstHalf": "0 - 0",
-        "finalScore": "4 - 1",
-        "prediction": "Double Chance 12",
-        "ihtimal": "73.33",
-        "odds": "1.10",
-        "matchCount": "15",
-        "matchLink": "4492860",
-        "status": "Won",
-        "predictedScore": "2-1",
-        "predictedScoreText": "4/16",
-        "mbs": 1,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.23,
-        "patternText": "322.184/458.749",
-        "patternInfo": {
-            "m": 89,
-            "s": 7,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 81
-    },
-    {
-        "date": "07.12.2026 17:30",
-        "league": "İS2",
-        "matchCode": "4492860",
-        "home": "Cordoba CF",
-        "away": "UD Las Palmas",
-        "firstHalf": "0 - 0",
-        "finalScore": "4 - 1",
-        "prediction": "Handicap (0:2) 2",
-        "ihtimal": "73.33333333333333",
-        "odds": "1.20",
-        "matchCount": "15",
-        "matchLink": "4492860",
-        "status": "Lost",
-        "predictedScore": "2-1",
-        "predictedScoreText": "4/16",
-        "mbs": 1,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.29,
-        "patternText": "229.973/336.760",
-        "patternInfo": {
-            "m": 75,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 94.12
-        },
-        "aiScore": 65
-    },
-    {
-        "date": "07.12.2026 17:30",
-        "league": "İS2",
-        "matchCode": "4492860",
-        "home": "Cordoba CF",
-        "away": "UD Las Palmas",
-        "firstHalf": "0 - 0",
-        "finalScore": "4 - 1",
-        "prediction": "Under 4.5 Goals",
-        "ihtimal": "80.0",
-        "odds": "1.10",
-        "matchCount": "15",
-        "matchLink": "4492860",
-        "status": "Lost",
-        "predictedScore": "2-1",
-        "predictedScoreText": "4/16",
-        "mbs": 1,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.91,
-        "patternText": "156.015/223.161",
-        "patternInfo": {
-            "m": 71,
-            "s": 8,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 93
-    },
-    {
-        "date": "07.12.2026 17:30",
-        "league": "İS2",
-        "matchCode": "4492860",
-        "home": "Cordoba CF",
-        "away": "UD Las Palmas",
-        "firstHalf": "0 - 0",
-        "finalScore": "4 - 1",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "73.33",
-        "odds": "1.06",
-        "matchCount": "15",
-        "matchLink": "4492860",
-        "status": "Won",
-        "predictedScore": "2-1",
-        "predictedScoreText": "4/16",
-        "mbs": 1,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.88,
-        "patternText": "274.073/392.194",
-        "patternInfo": {
-            "m": 87,
-            "s": 8,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 88
     },
     {
         "date": "07.12.2026 18:00",
@@ -387,7 +207,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 82
+        "aiScore": 83
     },
     {
         "date": "07.12.2026 18:00",
@@ -477,7 +297,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 59
+        "aiScore": 60
     },
     {
         "date": "07.12.2026 18:00",
@@ -687,7 +507,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 77
     },
     {
         "date": "07.12.2026 18:15",
@@ -987,7 +807,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 78
     },
     {
         "date": "07.12.2026 19:00",
@@ -1227,7 +1047,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 85
     },
     {
         "date": "07.12.2026 19:45",
@@ -1797,7 +1617,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 77
+        "aiScore": 78
     },
     {
         "date": "07.12.2026 23:00",
@@ -1857,7 +1677,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 84
     },
     {
         "date": "07.12.2026 19:00",
@@ -2187,7 +2007,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 88
     },
     {
         "date": "08.12.2026 13:00",
@@ -2247,7 +2067,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 74
+        "aiScore": 75
     },
     {
         "date": "08.12.2026 08:30",
@@ -2569,7 +2389,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.44,
-        "patternText": "299.021/424.513",
+        "patternText": "299.039/424.535",
         "patternInfo": {
             "m": 80,
             "s": 8,
@@ -2599,7 +2419,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.61,
-        "patternText": "227.069/330.959",
+        "patternText": "227.077/330.971",
         "patternInfo": {
             "m": 67,
             "s": 2,
@@ -2629,7 +2449,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.24,
-        "patternText": "145.718/207.447",
+        "patternText": "145.722/207.455",
         "patternInfo": {
             "m": 62,
             "s": 5,
@@ -2659,7 +2479,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.98,
-        "patternText": "219.549/322.963",
+        "patternText": "219.557/322.987",
         "patternInfo": {
             "m": 65,
             "s": 3,
@@ -2689,7 +2509,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.59,
-        "patternText": "299.173/423.805",
+        "patternText": "299.189/423.829",
         "patternInfo": {
             "m": 88,
             "s": 8,
@@ -2719,7 +2539,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.01,
-        "patternText": "133.232/193.061",
+        "patternText": "133.236/193.067",
         "patternInfo": {
             "m": 62,
             "s": 1,
@@ -2907,7 +2727,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 71
     },
     {
         "date": "08.12.2026 13:30",
@@ -3147,7 +2967,7 @@
             "e": 85,
             "b": 94.74
         },
-        "aiScore": 66
+        "aiScore": 67
     },
     {
         "date": "08.12.2026 11:30",
@@ -3349,7 +3169,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.3,
-        "patternText": "176.192/247.104",
+        "patternText": "176.202/247.116",
         "patternInfo": {
             "m": 56,
             "s": 7,
@@ -3357,7 +3177,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 84
     },
     {
         "date": "09.12.2026 13:00",
@@ -3379,7 +3199,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.14,
-        "patternText": "312.484/451.942",
+        "patternText": "312.506/451.976",
         "patternInfo": {
             "m": 71,
             "s": 3,
@@ -3409,7 +3229,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.2,
-        "patternText": "232.088/345.358",
+        "patternText": "232.102/345.384",
         "patternInfo": {
             "m": 61,
             "s": 2,
@@ -3439,7 +3259,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.65,
-        "patternText": "200.438/287.774",
+        "patternText": "200.448/287.798",
         "patternInfo": {
             "m": 66,
             "s": 5,
@@ -3469,7 +3289,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.07,
-        "patternText": "230.292/333.405",
+        "patternText": "230.300/333.417",
         "patternInfo": {
             "m": 65,
             "s": 8,
@@ -3499,7 +3319,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.78,
-        "patternText": "192.852/284.517",
+        "patternText": "192.860/284.529",
         "patternInfo": {
             "m": 60,
             "s": 7,
@@ -3529,7 +3349,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.03,
-        "patternText": "151.377/213.119",
+        "patternText": "151.381/213.127",
         "patternInfo": {
             "m": 63,
             "s": 7,
@@ -3567,7 +3387,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 73
     },
     {
         "date": "08.12.2026 14:00",
@@ -3657,7 +3477,7 @@
             "e": 85,
             "b": 86.21
         },
-        "aiScore": 79
+        "aiScore": 80
     },
     {
         "date": "08.12.2026 14:00",
@@ -3777,7 +3597,7 @@
             "e": 85,
             "b": 92.59
         },
-        "aiScore": 86
+        "aiScore": 87
     },
     {
         "date": "08.12.2026 13:00",
@@ -4197,7 +4017,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "08.12.2026 14:00",
@@ -4227,7 +4047,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "08.12.2026 14:00",
@@ -4257,7 +4077,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 82
     },
     {
         "date": "08.12.2026 14:00",
@@ -4347,7 +4167,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 81
     },
     {
         "date": "08.12.2026 12:00",
@@ -4579,7 +4399,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 13:30",
         "patternScore": 68.3,
-        "patternText": "232.456/340.342",
+        "patternText": "232.484/340.394",
         "patternInfo": {
             "m": 49,
             "s": 2,
@@ -4647,7 +4467,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 82
+        "aiScore": 83
     },
     {
         "date": "08.12.2026 18:00",
@@ -5187,7 +5007,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 67
+        "aiScore": 68
     },
     {
         "date": "08.12.2026 15:00",
@@ -5337,7 +5157,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 82
     },
     {
         "date": "08.12.2026 15:00",
@@ -5517,7 +5337,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 74
     },
     {
         "date": "08.12.2026 16:15",
@@ -5547,7 +5367,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 81
     },
     {
         "date": "08.12.2026 16:15",
@@ -5869,7 +5689,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 57.35,
-        "patternText": "255.436/445.366",
+        "patternText": "255.480/445.442",
         "patternInfo": {
             "m": 72,
             "s": 4,
@@ -5967,7 +5787,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 58
+        "aiScore": 59
     },
     {
         "date": "08.12.2026 16:00",
@@ -6027,7 +5847,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 85
     },
     {
         "date": "08.12.2026 16:30",
@@ -6079,7 +5899,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.24,
-        "patternText": "502.948/715.992",
+        "patternText": "503.080/716.180",
         "patternInfo": {
             "m": 117,
             "s": 7,
@@ -6109,7 +5929,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.94,
-        "patternText": "424.817/607.393",
+        "patternText": "424.949/607.581",
         "patternInfo": {
             "m": 116,
             "s": 14,
@@ -6117,7 +5937,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 85
     },
     {
         "date": "08.12.2026 19:45",
@@ -6139,7 +5959,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.89,
-        "patternText": "406.378/589.864",
+        "patternText": "406.502/590.044",
         "patternInfo": {
             "m": 98,
             "s": 5,
@@ -6169,7 +5989,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.77,
-        "patternText": "430.907/617.623",
+        "patternText": "431.015/617.795",
         "patternInfo": {
             "m": 117,
             "s": 2,
@@ -6207,7 +6027,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 87
     },
     {
         "date": "08.12.2026 19:45",
@@ -6867,7 +6687,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "08.12.2026 19:45",
@@ -7069,7 +6889,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.03,
-        "patternText": "163.709/230.480",
+        "patternText": "163.785/230.588",
         "patternInfo": {
             "m": 84,
             "s": 10,
@@ -7099,7 +6919,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.26,
-        "patternText": "229.132/335.655",
+        "patternText": "229.200/335.763",
         "patternInfo": {
             "m": 72,
             "s": 1,
@@ -7197,7 +7017,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "08.12.2026 20:00",
@@ -7320,6 +7140,36 @@
         "aiScore": 78
     },
     {
+        "date": "08.12.2026 16:00",
+        "league": "AFCŞL2",
+        "matchCode": "4550013",
+        "home": "Al Shorta",
+        "away": "East Bengal FC",
+        "firstHalf": "0 - 0",
+        "finalScore": "3 - 0",
+        "prediction": "1st Half Double Chance 12",
+        "ihtimal": "80.0",
+        "odds": "1.20",
+        "matchCount": "30",
+        "matchLink": "4550013",
+        "status": "Lost",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "08.12.2026 15:29",
+        "patternScore": 68.89,
+        "patternText": "124.740/181.077",
+        "patternInfo": {
+            "m": 50,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 91.67
+        },
+        "aiScore": 65
+    },
+    {
         "date": "08.12.2026 17:00",
         "league": "UEGL",
         "matchCode": "4581729",
@@ -7339,7 +7189,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 15:31",
         "patternScore": 67.25,
-        "patternText": "235.152/349.650",
+        "patternText": "235.180/349.702",
         "patternInfo": {
             "m": 64,
             "s": 1,
@@ -7369,7 +7219,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 15:31",
         "patternScore": 68.25,
-        "patternText": "243.472/356.738",
+        "patternText": "243.508/356.790",
         "patternInfo": {
             "m": 51,
             "s": 1,
@@ -7407,7 +7257,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 62
+        "aiScore": 63
     },
     {
         "date": "08.12.2026 19:00",
@@ -7467,7 +7317,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 87
     },
     {
         "date": "08.12.2026 19:00",
@@ -7497,7 +7347,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 75
     },
     {
         "date": "08.12.2026 19:00",
@@ -7587,7 +7437,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 65
+        "aiScore": 66
     },
     {
         "date": "09.12.2026 11:50",
@@ -7609,7 +7459,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 72.65,
-        "patternText": "124.409/171.255",
+        "patternText": "124.413/171.259",
         "patternInfo": {
             "m": 51,
             "s": 3,
@@ -7639,7 +7489,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.71,
-        "patternText": "280.790/397.110",
+        "patternText": "280.808/397.132",
         "patternInfo": {
             "m": 59,
             "s": 1,
@@ -7669,7 +7519,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.87,
-        "patternText": "185.617/258.272",
+        "patternText": "185.627/258.284",
         "patternInfo": {
             "m": 63,
             "s": 7,
@@ -7699,7 +7549,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.72,
-        "patternText": "304.072/429.948",
+        "patternText": "304.086/429.966",
         "patternInfo": {
             "m": 59,
             "s": 4,
@@ -7707,7 +7557,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 80
     },
     {
         "date": "09.12.2026 13:00",
@@ -7729,7 +7579,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.16,
-        "patternText": "242.818/351.078",
+        "patternText": "242.826/351.090",
         "patternInfo": {
             "m": 66,
             "s": 1,
@@ -7759,7 +7609,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.28,
-        "patternText": "308.561/439.023",
+        "patternText": "308.593/439.063",
         "patternInfo": {
             "m": 70,
             "s": 3,
@@ -7789,7 +7639,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.75,
-        "patternText": "257.244/368.787",
+        "patternText": "257.268/368.821",
         "patternInfo": {
             "m": 64,
             "s": 3,
@@ -7797,7 +7647,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 72
+        "aiScore": 73
     },
     {
         "date": "10.12.2026 12:30",
@@ -7819,7 +7669,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 66.3,
-        "patternText": "328.213/495.029",
+        "patternText": "328.227/495.047",
         "patternInfo": {
             "m": 82,
             "s": 2,
@@ -7849,7 +7699,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 63.88,
-        "patternText": "253.585/396.995",
+        "patternText": "253.593/397.007",
         "patternInfo": {
             "m": 72,
             "s": 1,
@@ -7857,7 +7707,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 58
     },
     {
         "date": "10.12.2026 12:30",
@@ -7879,7 +7729,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 64.75,
-        "patternText": "270.919/418.405",
+        "patternText": "270.929/418.419",
         "patternInfo": {
             "m": 71,
             "s": 1,
@@ -7909,7 +7759,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 56.37,
-        "patternText": "234.125/415.324",
+        "patternText": "234.125/415.326",
         "patternInfo": {
             "m": 111,
             "s": 1,
@@ -7939,7 +7789,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 63.35,
-        "patternText": "270.948/427.679",
+        "patternText": "270.956/427.691",
         "patternInfo": {
             "m": 88,
             "s": 1,
@@ -7969,7 +7819,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 64.84,
-        "patternText": "299.846/462.419",
+        "patternText": "299.858/462.435",
         "patternInfo": {
             "m": 99,
             "s": 7,
@@ -8119,7 +7969,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.72,
-        "patternText": "286.140/404.606",
+        "patternText": "286.154/404.624",
         "patternInfo": {
             "m": 58,
             "s": 2,
@@ -8148,8 +7998,8 @@
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 70.15,
-        "patternText": "293.278/418.048",
+        "patternScore": 70.16,
+        "patternText": "293.310/418.088",
         "patternInfo": {
             "m": 65,
             "s": 2,
@@ -8179,7 +8029,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.22,
-        "patternText": "147.350/209.852",
+        "patternText": "147.354/209.858",
         "patternInfo": {
             "m": 60,
             "s": 8,
@@ -8209,7 +8059,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.08,
-        "patternText": "226.124/327.330",
+        "patternText": "226.134/327.344",
         "patternInfo": {
             "m": 59,
             "s": 3,
@@ -8239,7 +8089,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.72,
-        "patternText": "160.114/223.252",
+        "patternText": "160.120/223.262",
         "patternInfo": {
             "m": 64,
             "s": 6,
@@ -8269,7 +8119,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.07,
-        "patternText": "246.362/367.316",
+        "patternText": "246.380/367.338",
         "patternInfo": {
             "m": 75,
             "s": 18,
@@ -8299,7 +8149,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 66.51,
-        "patternText": "298.962/449.490",
+        "patternText": "298.976/449.516",
         "patternInfo": {
             "m": 79,
             "s": 5,
@@ -8329,7 +8179,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 65.26,
-        "patternText": "196.222/300.658",
+        "patternText": "196.228/300.668",
         "patternInfo": {
             "m": 67,
             "s": 7,
@@ -8337,7 +8187,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 79
     },
     {
         "date": "08.12.2026 19:45",
@@ -8479,7 +8329,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.69,
-        "patternText": "213.086/301.447",
+        "patternText": "213.094/301.459",
         "patternInfo": {
             "m": 73,
             "s": 7,
@@ -8509,7 +8359,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.38,
-        "patternText": "208.458/296.171",
+        "patternText": "208.466/296.183",
         "patternInfo": {
             "m": 73,
             "s": 5,
@@ -8539,7 +8389,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.69,
-        "patternText": "225.674/314.775",
+        "patternText": "225.684/314.791",
         "patternInfo": {
             "m": 74,
             "s": 8,
@@ -8569,7 +8419,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.7,
-        "patternText": "290.207/422.436",
+        "patternText": "290.219/422.458",
         "patternInfo": {
             "m": 83,
             "s": 2,
@@ -8599,7 +8449,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.4,
-        "patternText": "298.815/424.439",
+        "patternText": "298.829/424.457",
         "patternInfo": {
             "m": 84,
             "s": 10,
@@ -8629,7 +8479,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.63,
-        "patternText": "144.191/207.068",
+        "patternText": "144.195/207.074",
         "patternInfo": {
             "m": 72,
             "s": 6,
@@ -8659,7 +8509,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.72,
-        "patternText": "151.579/214.324",
+        "patternText": "151.583/214.332",
         "patternInfo": {
             "m": 72,
             "s": 7,
@@ -8689,7 +8539,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.33,
-        "patternText": "134.617/197.016",
+        "patternText": "134.621/197.024",
         "patternInfo": {
             "m": 69,
             "s": 4,
@@ -8719,7 +8569,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.23,
-        "patternText": "241.610/348.990",
+        "patternText": "241.618/349.002",
         "patternInfo": {
             "m": 57,
             "s": 3,
@@ -8749,7 +8599,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.56,
-        "patternText": "265.602/376.434",
+        "patternText": "265.634/376.474",
         "patternInfo": {
             "m": 52,
             "s": 6,
@@ -8779,7 +8629,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.59,
-        "patternText": "244.589/356.570",
+        "patternText": "244.597/356.582",
         "patternInfo": {
             "m": 67,
             "s": 3,
@@ -8809,7 +8659,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.96,
-        "patternText": "220.531/324.500",
+        "patternText": "220.539/324.514",
         "patternInfo": {
             "m": 69,
             "s": 1,
@@ -8839,7 +8689,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.49,
-        "patternText": "463.230/657.124",
+        "patternText": "463.258/657.160",
         "patternInfo": {
             "m": 86,
             "s": 6,
@@ -8847,7 +8697,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 76
+        "aiScore": 77
     },
     {
         "date": "10.12.2026 12:30",
@@ -8869,7 +8719,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.11,
-        "patternText": "401.118/572.107",
+        "patternText": "401.136/572.133",
         "patternInfo": {
             "m": 80,
             "s": 4,
@@ -8877,7 +8727,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 78
+        "aiScore": 79
     },
     {
         "date": "10.12.2026 12:30",
@@ -8899,7 +8749,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.44,
-        "patternText": "298.528/423.781",
+        "patternText": "298.540/423.801",
         "patternInfo": {
             "m": 70,
             "s": 7,
@@ -8907,7 +8757,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 86
     },
     {
         "date": "10.12.2026 12:30",
@@ -8929,7 +8779,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.53,
-        "patternText": "363.002/529.689",
+        "patternText": "363.018/529.719",
         "patternInfo": {
             "m": 69,
             "s": 3,
@@ -8959,7 +8809,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.74,
-        "patternText": "292.466/419.354",
+        "patternText": "292.480/419.372",
         "patternInfo": {
             "m": 72,
             "s": 3,
@@ -8989,7 +8839,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.33,
-        "patternText": "161.020/239.133",
+        "patternText": "161.032/239.155",
         "patternInfo": {
             "m": 58,
             "s": 3,
@@ -9057,7 +8907,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 75
+        "aiScore": 76
     },
     {
         "date": "08.12.2026 17:45",
@@ -9537,7 +9387,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "08.12.2026 19:45",
@@ -9708,8 +9558,8 @@
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 57.14,
-        "patternText": "242.488/424.410",
+        "patternScore": 57.13,
+        "patternText": "242.500/424.434",
         "patternInfo": {
             "m": 65,
             "s": 2,
@@ -9717,7 +9567,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 68
+        "aiScore": 69
     },
     {
         "date": "09.12.2026 19:00",
@@ -9739,7 +9589,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 56.65,
-        "patternText": "232.894/411.090",
+        "patternText": "232.906/411.114",
         "patternInfo": {
             "m": 64,
             "s": 1,
@@ -9798,8 +9648,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 17:38",
-        "patternScore": 69.69,
-        "patternText": "259.696/372.667",
+        "patternScore": 69.68,
+        "patternText": "259.772/372.783",
         "patternInfo": {
             "m": 92,
             "s": 4,
@@ -9807,7 +9657,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 72
     },
     {
         "date": "08.12.2026 19:45",
@@ -9829,7 +9679,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 17:38",
         "patternScore": 68.92,
-        "patternText": "256.023/371.491",
+        "patternText": "256.091/371.599",
         "patternInfo": {
             "m": 91,
             "s": 4,
@@ -9858,8 +9708,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 17:38",
-        "patternScore": 69.54,
-        "patternText": "81.491/117.193",
+        "patternScore": 69.53,
+        "patternText": "81.535/117.261",
         "patternInfo": {
             "m": 54,
             "s": 3,
@@ -9889,7 +9739,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 17:38",
         "patternScore": 70.3,
-        "patternText": "162.471/231.098",
+        "patternText": "162.523/231.190",
         "patternInfo": {
             "m": 80,
             "s": 6,
@@ -9897,7 +9747,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 80
     },
     {
         "date": "08.12.2026 18:30",
@@ -10039,7 +9889,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 64.21,
-        "patternText": "293.317/456.812",
+        "patternText": "293.465/457.048",
         "patternInfo": {
             "m": 92,
             "s": 4,
@@ -10069,7 +9919,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 63.59,
-        "patternText": "281.535/442.742",
+        "patternText": "281.683/442.978",
         "patternInfo": {
             "m": 85,
             "s": 2,
@@ -10099,15 +9949,15 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 64.04,
-        "patternText": "279.831/436.976",
+        "patternText": "280.035/437.268",
         "patternInfo": {
-            "m": 82,
-            "s": 2,
-            "f": 0,
+            "m": 86,
+            "s": 6,
+            "f": 4,
             "e": 85,
-            "b": 87.5
+            "b": 100.0
         },
-        "aiScore": 63
+        "aiScore": 65
     },
     {
         "date": "09.12.2026 13:00",
@@ -10129,7 +9979,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.24,
-        "patternText": "287.543/409.391",
+        "patternText": "287.557/409.409",
         "patternInfo": {
             "m": 84,
             "s": 17,
@@ -10159,7 +10009,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.0,
-        "patternText": "242.966/352.109",
+        "patternText": "242.988/352.139",
         "patternInfo": {
             "m": 66,
             "s": 7,
@@ -10189,7 +10039,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.35,
-        "patternText": "218.052/319.043",
+        "patternText": "218.074/319.075",
         "patternInfo": {
             "m": 63,
             "s": 4,
@@ -10219,7 +10069,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.93,
-        "patternText": "209.874/308.957",
+        "patternText": "209.896/308.987",
         "patternInfo": {
             "m": 57,
             "s": 2,
@@ -10249,7 +10099,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.76,
-        "patternText": "257.388/368.979",
+        "patternText": "257.412/369.013",
         "patternInfo": {
             "m": 67,
             "s": 6,
@@ -10279,7 +10129,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 18:19",
         "patternScore": 69.2,
-        "patternText": "150.183/217.016",
+        "patternText": "150.315/217.220",
         "patternInfo": {
             "m": 71,
             "s": 3,
@@ -10287,7 +10137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 72
     },
     {
         "date": "08.12.2026 19:00",
@@ -10308,8 +10158,8 @@
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 18:19",
-        "patternScore": 68.57,
-        "patternText": "147.733/215.454",
+        "patternScore": 68.56,
+        "patternText": "147.849/215.642",
         "patternInfo": {
             "m": 77,
             "s": 4,
@@ -10339,7 +10189,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 18:19",
         "patternScore": 68.81,
-        "patternText": "244.940/355.963",
+        "patternText": "245.088/356.199",
         "patternInfo": {
             "m": 66,
             "s": 4,
@@ -10368,8 +10218,8 @@
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 18:19",
-        "patternScore": 69.31,
-        "patternText": "160.956/232.221",
+        "patternScore": 69.3,
+        "patternText": "161.072/232.425",
         "patternInfo": {
             "m": 76,
             "s": 9,
@@ -10407,7 +10257,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 75
+        "aiScore": 76
     },
     {
         "date": "08.12.2026 19:00",
@@ -10632,14 +10482,14 @@
         "odds": "1.11",
         "matchCount": "24",
         "matchLink": "4584366",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 18:20",
-        "patternScore": 71.02,
-        "patternText": "216.521/304.853",
+        "patternScore": 71.03,
+        "patternText": "216.717/305.121",
         "patternInfo": {
             "m": 82,
             "s": 8,
@@ -10647,7 +10497,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 95
     },
     {
         "date": "08.12.2026 19:00",
@@ -10662,14 +10512,14 @@
         "odds": "1.15",
         "matchCount": "24",
         "matchLink": "4584366",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 18:20",
         "patternScore": 68.86,
-        "patternText": "250.655/363.985",
+        "patternText": "250.819/364.237",
         "patternInfo": {
             "m": 70,
             "s": 5,
@@ -10692,22 +10542,22 @@
         "odds": "1.08",
         "matchCount": "24",
         "matchLink": "4584366",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 18:20",
-        "patternScore": 69.02,
-        "patternText": "255.513/370.228",
+        "patternScore": 69.0,
+        "patternText": "255.677/370.528",
         "patternInfo": {
             "m": 74,
-            "s": 7,
-            "f": 4,
+            "s": 1,
+            "f": 0,
             "e": 85,
-            "b": 100.0
+            "b": 85.71
         },
-        "aiScore": 87
+        "aiScore": 84
     },
     {
         "date": "08.12.2026 19:00",
@@ -10722,16 +10572,16 @@
         "odds": "1.06",
         "matchCount": "24",
         "matchLink": "4584366",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 18:20",
         "patternScore": 70.88,
-        "patternText": "179.507/253.244",
+        "patternText": "179.663/253.476",
         "patternInfo": {
-            "m": 74,
+            "m": 76,
             "s": 6,
             "f": 1,
             "e": 85,
@@ -10752,14 +10602,14 @@
         "odds": "1.46",
         "matchCount": "24",
         "matchLink": "4584366",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 18:20",
         "patternScore": 67.68,
-        "patternText": "231.022/341.326",
+        "patternText": "231.170/341.562",
         "patternInfo": {
             "m": 63,
             "s": 2,
@@ -10782,20 +10632,20 @@
         "odds": "1.06",
         "matchCount": "24",
         "matchLink": "4584366",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 18:20",
-        "patternScore": 71.1,
-        "patternText": "184.942/260.125",
+        "patternScore": 71.09,
+        "patternText": "185.082/260.357",
         "patternInfo": {
-            "m": 78,
-            "s": 9,
-            "f": 4,
+            "m": 80,
+            "s": 8,
+            "f": 0,
             "e": 85,
-            "b": 100.0
+            "b": 90.0
         },
         "aiScore": 97
     },
@@ -10812,14 +10662,14 @@
         "odds": "1.16",
         "matchCount": "24",
         "matchLink": "4584366",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 18:20",
-        "patternScore": 69.14,
-        "patternText": "162.181/234.581",
+        "patternScore": 69.13,
+        "patternText": "162.305/234.777",
         "patternInfo": {
             "m": 71,
             "s": 2,
@@ -10827,7 +10677,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 73
+        "aiScore": 74
     },
     {
         "date": "08.12.2026 19:00",
@@ -10835,14 +10685,14 @@
         "matchCode": "4584363",
         "home": "Accrington Stanley",
         "away": "Tranmere Rovers",
-        "firstHalf": "-",
-        "finalScore": "-",
+        "firstHalf": "0 - 2",
+        "finalScore": "0 - 3",
         "prediction": "Double Chance 12",
         "ihtimal": "76.47",
         "odds": "1.15",
         "matchCount": "34",
         "matchLink": "4584363",
-        "status": "Pending",
+        "status": "Won",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
@@ -10865,14 +10715,14 @@
         "matchCode": "4584363",
         "home": "Accrington Stanley",
         "away": "Tranmere Rovers",
-        "firstHalf": "-",
-        "finalScore": "-",
+        "firstHalf": "0 - 2",
+        "finalScore": "0 - 3",
         "prediction": "Over 1.5 Goals",
         "ihtimal": "82.35",
         "odds": "1.08",
         "matchCount": "34",
         "matchLink": "4584363",
-        "status": "Pending",
+        "status": "Won",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
@@ -10895,14 +10745,14 @@
         "matchCode": "4584363",
         "home": "Accrington Stanley",
         "away": "Tranmere Rovers",
-        "firstHalf": "-",
-        "finalScore": "-",
+        "firstHalf": "0 - 2",
+        "finalScore": "0 - 3",
         "prediction": "1st Half Double Chance X2",
         "ihtimal": "76.47",
         "odds": "1.20",
         "matchCount": "34",
         "matchLink": "4584363",
-        "status": "Pending",
+        "status": "Won",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
@@ -10917,7 +10767,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 71
     },
     {
         "date": "08.12.2026 19:00",
@@ -10925,14 +10775,14 @@
         "matchCode": "4584363",
         "home": "Accrington Stanley",
         "away": "Tranmere Rovers",
-        "firstHalf": "-",
-        "finalScore": "-",
+        "firstHalf": "0 - 2",
+        "finalScore": "0 - 3",
         "prediction": "1st Half Over 0.5",
         "ihtimal": "70.59",
         "odds": "1.18",
         "matchCount": "34",
         "matchLink": "4584363",
-        "status": "Pending",
+        "status": "Won",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
@@ -10955,14 +10805,14 @@
         "matchCode": "4584363",
         "home": "Accrington Stanley",
         "away": "Tranmere Rovers",
-        "firstHalf": "-",
-        "finalScore": "-",
+        "firstHalf": "0 - 2",
+        "finalScore": "0 - 3",
         "prediction": "1st Half Under 1.5",
         "ihtimal": "73.53",
         "odds": "1.31",
         "matchCount": "34",
         "matchLink": "4584363",
-        "status": "Pending",
+        "status": "Lost",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
@@ -10985,14 +10835,14 @@
         "matchCode": "4584370",
         "home": "Chesterfield",
         "away": "Oldham Athletic",
-        "firstHalf": "-",
-        "finalScore": "-",
+        "firstHalf": "0 - 1",
+        "finalScore": "0 - 1",
         "prediction": "Double Chance 12",
         "ihtimal": "87.5",
         "odds": "1.11",
         "matchCount": "8",
         "matchLink": "4584370",
-        "status": "Pending",
+        "status": "Won",
         "predictedScore": "2-0",
         "predictedScoreText": "2/8",
         "mbs": 2,
@@ -11015,14 +10865,14 @@
         "matchCode": "4584370",
         "home": "Chesterfield",
         "away": "Oldham Athletic",
-        "firstHalf": "-",
-        "finalScore": "-",
+        "firstHalf": "0 - 1",
+        "finalScore": "0 - 1",
         "prediction": "Handicap (1:0) 1",
         "ihtimal": "87.5",
         "odds": "1.08",
         "matchCount": "8",
         "matchLink": "4584370",
-        "status": "Pending",
+        "status": "Lost",
         "predictedScore": "2-0",
         "predictedScoreText": "2/8",
         "mbs": 2,
@@ -11045,14 +10895,14 @@
         "matchCode": "4584370",
         "home": "Chesterfield",
         "away": "Oldham Athletic",
-        "firstHalf": "-",
-        "finalScore": "-",
+        "firstHalf": "0 - 1",
+        "finalScore": "0 - 1",
         "prediction": "Under 4.5 Goals",
         "ihtimal": "75.0",
         "odds": "1.06",
         "matchCount": "8",
         "matchLink": "4584370",
-        "status": "Pending",
+        "status": "Won",
         "predictedScore": "2-0",
         "predictedScoreText": "2/8",
         "mbs": 2,
@@ -11075,14 +10925,14 @@
         "matchCode": "4584370",
         "home": "Chesterfield",
         "away": "Oldham Athletic",
-        "firstHalf": "-",
-        "finalScore": "-",
+        "firstHalf": "0 - 1",
+        "finalScore": "0 - 1",
         "prediction": "1st Half Double Chance 1X",
         "ihtimal": "100.0",
         "odds": "1.08",
         "matchCount": "8",
         "matchLink": "4584370",
-        "status": "Pending",
+        "status": "Lost",
         "predictedScore": "2-0",
         "predictedScoreText": "2/8",
         "mbs": 2,
@@ -11119,7 +10969,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 18:22",
         "patternScore": 70.5,
-        "patternText": "147.190/208.771",
+        "patternText": "147.306/208.943",
         "patternInfo": {
             "m": 74,
             "s": 6,
@@ -11149,9 +10999,9 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 18:22",
         "patternScore": 69.33,
-        "patternText": "264.600/381.677",
+        "patternText": "264.828/381.997",
         "patternInfo": {
-            "m": 91,
+            "m": 93,
             "s": 13,
             "f": 6,
             "e": 85,
@@ -11178,8 +11028,8 @@
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 18:22",
-        "patternScore": 68.43,
-        "patternText": "114.833/167.819",
+        "patternScore": 68.42,
+        "patternText": "114.933/167.975",
         "patternInfo": {
             "m": 65,
             "s": 2,
@@ -11209,7 +11059,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.79,
-        "patternText": "297.446/420.178",
+        "patternText": "297.460/420.196",
         "patternInfo": {
             "m": 83,
             "s": 23,
@@ -11277,7 +11127,7 @@
             "e": 85,
             "b": 83.33
         },
-        "aiScore": 60
+        "aiScore": 61
     },
     {
         "date": "08.12.2026 19:45",
@@ -11337,7 +11187,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 69
     },
     {
         "date": "08.12.2026 19:45",
@@ -12657,7 +12507,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 86
     },
     {
         "date": "08.12.2026 20:00",
@@ -13008,8 +12858,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 20:15",
-        "patternScore": 70.65,
-        "patternText": "270.742/383.193",
+        "patternScore": 70.66,
+        "patternText": "270.764/383.219",
         "patternInfo": {
             "m": 61,
             "s": 1,
@@ -13039,7 +12889,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 23:15",
         "patternScore": 70.92,
-        "patternText": "259.891/366.450",
+        "patternText": "259.905/366.468",
         "patternInfo": {
             "m": 60,
             "s": 2,
@@ -13069,7 +12919,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 23:15",
         "patternScore": 70.52,
-        "patternText": "211.085/299.318",
+        "patternText": "211.093/299.332",
         "patternInfo": {
             "m": 56,
             "s": 7,
@@ -13099,7 +12949,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 23:15",
         "patternScore": 70.87,
-        "patternText": "274.263/387.013",
+        "patternText": "274.277/387.031",
         "patternInfo": {
             "m": 59,
             "s": 5,
@@ -13129,7 +12979,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "08.12.2026 23:16",
         "patternScore": 70.91,
-        "patternText": "253.956/358.124",
+        "patternText": "253.974/358.146",
         "patternInfo": {
             "m": 49,
             "s": 6,
@@ -13159,7 +13009,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 57.59,
-        "patternText": "225.416/391.382",
+        "patternText": "225.418/391.386",
         "patternInfo": {
             "m": 116,
             "s": 9,
@@ -13189,7 +13039,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 55.88,
-        "patternText": "208.176/372.555",
+        "patternText": "208.176/372.557",
         "patternInfo": {
             "m": 117,
             "s": 1,
@@ -13219,7 +13069,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 56.87,
-        "patternText": "226.356/398.033",
+        "patternText": "226.356/398.035",
         "patternInfo": {
             "m": 116,
             "s": 1,
@@ -13249,7 +13099,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 58.15,
-        "patternText": "231.442/398.007",
+        "patternText": "231.448/398.015",
         "patternInfo": {
             "m": 120,
             "s": 15,
@@ -13279,7 +13129,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 58.0,
-        "patternText": "235.794/406.543",
+        "patternText": "235.796/406.551",
         "patternInfo": {
             "m": 117,
             "s": 7,
