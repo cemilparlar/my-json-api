@@ -2367,7 +2367,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "14.12.2026 20:00",
@@ -2517,7 +2517,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "14.12.2026 20:45",
@@ -3747,7 +3747,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "16.12.2026 14:00",
@@ -4227,7 +4227,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "16.12.2026 20:00",
@@ -4467,7 +4467,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "17.12.2026 17:00",
@@ -4647,7 +4647,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "17.12.2026 19:00",
@@ -5367,7 +5367,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "17.12.2026 20:00",
@@ -5727,7 +5727,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "17.12.2026 20:00",
@@ -6387,7 +6387,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "17.12.2026 20:00",
@@ -6867,7 +6867,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "17.12.2026 12:30",
@@ -7317,7 +7317,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "15.12.2026 15:00",
@@ -7530,36 +7530,6 @@
         "aiScore": 63
     },
     {
-        "date": "15.12.2026 14:00",
-        "league": "PORU23",
-        "matchCode": "4523209",
-        "home": "SL Benfica U23",
-        "away": "Portimonense U23",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Match Result 1",
-        "ihtimal": "75.0",
-        "odds": "1.15",
-        "matchCount": "12",
-        "matchLink": "4523209",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "15.12.2026 13:17",
-        "patternScore": 68.55,
-        "patternText": "265.808/387.774",
-        "patternInfo": {
-            "m": 63,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 90.91
-        },
-        "aiScore": 75
-    },
-    {
         "date": "15.12.2026 12:00",
         "league": "KEN",
         "matchCode": "4581450",
@@ -7617,7 +7587,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "15.12.2026 12:10",
@@ -8247,7 +8217,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "15.12.2026 12:25",
@@ -8367,7 +8337,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "15.12.2026 17:30",
@@ -9057,7 +9027,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "15.12.2026 18:00",
@@ -9898,5 +9868,35 @@
             "b": 90.0
         },
         "aiScore": 55
+    },
+    {
+        "date": "15.12.2026 14:00",
+        "league": "PORU23",
+        "matchCode": "4523209",
+        "home": "SL Benfica U23",
+        "away": "Portimonense U23",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Match Result 1",
+        "ihtimal": "100.0",
+        "odds": "1.09",
+        "matchCount": "2",
+        "matchLink": "4523209",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "15.12.2026 13:17",
+        "patternScore": 58.84,
+        "patternText": "259.000/440.159",
+        "patternInfo": {
+            "m": 60,
+            "s": 8,
+            "f": 3,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 91
     }
 ]
