@@ -466,8 +466,8 @@
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 1,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "17.12.2026 15:27",
         "patternScore": 57.52,
         "patternText": "238.953/415.398",
         "patternInfo": {
@@ -496,8 +496,8 @@
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 1,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "17.12.2026 15:27",
         "patternScore": 55.33,
         "patternText": "207.722/375.412",
         "patternInfo": {
@@ -526,8 +526,8 @@
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 1,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "17.12.2026 15:27",
         "patternScore": 58.13,
         "patternText": "247.719/426.113",
         "patternInfo": {
@@ -1707,7 +1707,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 58
+        "aiScore": 59
     },
     {
         "date": "16.12.2026 11:00",
@@ -1857,7 +1857,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 66
     },
     {
         "date": "16.12.2026 16:00",
@@ -1917,7 +1917,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 59
+        "aiScore": 60
     },
     {
         "date": "16.12.2026 11:00",
@@ -2067,7 +2067,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 88
     },
     {
         "date": "16.12.2026 13:00",
@@ -2487,7 +2487,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 92
     },
     {
         "date": "16.12.2026 12:00",
@@ -2997,7 +2997,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 98
+        "aiScore": 99
     },
     {
         "date": "16.12.2026 17:00",
@@ -3297,7 +3297,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 85
     },
     {
         "date": "16.12.2026 14:00",
@@ -3927,7 +3927,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 87
     },
     {
         "date": "16.12.2026 16:30",
@@ -4887,7 +4887,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 82
+        "aiScore": 83
     },
     {
         "date": "16.12.2026 20:00",
@@ -9627,7 +9627,7 @@
             "e": 85,
             "b": 91.3
         },
-        "aiScore": 89
+        "aiScore": 90
     },
     {
         "date": "18.12.2026 19:30",
@@ -10047,7 +10047,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 72
     },
     {
         "date": "18.12.2026 19:45",
@@ -10137,7 +10137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 91
     },
     {
         "date": "18.12.2026 19:45",
@@ -10707,7 +10707,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 54
+        "aiScore": 55
     },
     {
         "date": "18.12.2026 18:00",
@@ -11877,7 +11877,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 82
     },
     {
         "date": "19.12.2026 05:00",
@@ -12837,7 +12837,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 91
     },
     {
         "date": "19.12.2026 10:30",
@@ -14367,7 +14367,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "19.12.2026 12:00",
@@ -14817,7 +14817,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 75
     },
     {
         "date": "17.12.2026 11:00",
@@ -15717,7 +15717,7 @@
             "e": 85,
             "b": 94.44
         },
-        "aiScore": 82
+        "aiScore": 83
     },
     {
         "date": "19.12.2026 12:30",
@@ -20337,7 +20337,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 78
+        "aiScore": 79
     },
     {
         "date": "19.12.2026 15:00",
@@ -20487,7 +20487,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 73
+        "aiScore": 74
     },
     {
         "date": "19.12.2026 15:00",
@@ -20667,7 +20667,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 58
+        "aiScore": 59
     },
     {
         "date": "19.12.2026 15:00",
@@ -22467,7 +22467,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 90
     },
     {
         "date": "19.12.2026 15:00",
@@ -23727,7 +23727,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "19.12.2026 15:00",
@@ -23907,7 +23907,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 87
     },
     {
         "date": "19.12.2026 15:00",
@@ -24747,7 +24747,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 81
     },
     {
         "date": "19.12.2026 15:00",
@@ -26727,7 +26727,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 99
+        "aiScore": 100
     },
     {
         "date": "19.12.2026 15:00",
@@ -28587,7 +28587,7 @@
             "e": 85,
             "b": 91.3
         },
-        "aiScore": 88
+        "aiScore": 89
     },
     {
         "date": "18.12.2026 16:00",
@@ -31827,7 +31827,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 94
     },
     {
         "date": "19.12.2026 17:30",
@@ -34017,7 +34017,7 @@
             "e": 85,
             "b": 96.0
         },
-        "aiScore": 88
+        "aiScore": 89
     },
     {
         "date": "19.12.2026 18:30",
@@ -35217,7 +35217,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 73
+        "aiScore": 74
     },
     {
         "date": "19.12.2026 20:30",
@@ -36057,7 +36057,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 67
+        "aiScore": 68
     },
     {
         "date": "20.12.2026 10:30",
@@ -36447,7 +36447,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 86
     },
     {
         "date": "20.12.2026 11:00",
@@ -37857,7 +37857,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 80
+        "aiScore": 81
     },
     {
         "date": "20.12.2026 12:00",
@@ -38817,7 +38817,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 60
+        "aiScore": 61
     },
     {
         "date": "20.12.2026 12:30",
@@ -38937,7 +38937,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 85
     },
     {
         "date": "20.12.2026 13:00",
@@ -39107,7 +39107,7 @@
         "predictedScoreText": "2/7",
         "mbs": 2,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "17.12.2026 14:43",
+        "tahminUpdatedAt": "17.12.2026 15:27",
         "patternScore": 67.7,
         "patternText": "173.580/256.391",
         "patternInfo": {
@@ -39147,7 +39147,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 86
     },
     {
         "date": "17.12.2026 20:00",
@@ -39673,11 +39673,11 @@
         "matchCount": "27",
         "matchLink": "4549693",
         "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "5/27",
+        "predictedScore": "0-1",
+        "predictedScoreText": "4/24",
         "mbs": 1,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "17.12.2026 14:45",
+        "tahminUpdatedAt": "17.12.2026 15:28",
         "patternScore": 71.36,
         "patternText": "182.696/256.006",
         "patternInfo": {
@@ -39703,11 +39703,11 @@
         "matchCount": "27",
         "matchLink": "4549693",
         "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "5/27",
+        "predictedScore": "0-1",
+        "predictedScoreText": "4/24",
         "mbs": 1,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "17.12.2026 14:45",
+        "tahminUpdatedAt": "17.12.2026 15:28",
         "patternScore": 68.91,
         "patternText": "211.648/307.132",
         "patternInfo": {
@@ -39733,11 +39733,11 @@
         "matchCount": "27",
         "matchLink": "4549693",
         "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "5/27",
+        "predictedScore": "0-1",
+        "predictedScoreText": "4/24",
         "mbs": 1,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "17.12.2026 14:45",
+        "tahminUpdatedAt": "17.12.2026 15:28",
         "patternScore": 69.52,
         "patternText": "127.463/183.351",
         "patternInfo": {
@@ -39763,11 +39763,11 @@
         "matchCount": "27",
         "matchLink": "4549693",
         "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "5/27",
+        "predictedScore": "0-1",
+        "predictedScoreText": "4/24",
         "mbs": 1,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "17.12.2026 14:45",
+        "tahminUpdatedAt": "17.12.2026 15:28",
         "patternScore": 68.3,
         "patternText": "217.506/318.454",
         "patternInfo": {
@@ -39793,11 +39793,11 @@
         "matchCount": "27",
         "matchLink": "4549693",
         "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "5/27",
+        "predictedScore": "0-1",
+        "predictedScoreText": "4/24",
         "mbs": 1,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "17.12.2026 14:45",
+        "tahminUpdatedAt": "17.12.2026 15:28",
         "patternScore": 70.53,
         "patternText": "131.204/186.027",
         "patternInfo": {
@@ -39823,11 +39823,11 @@
         "matchCount": "27",
         "matchLink": "4549693",
         "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "5/27",
+        "predictedScore": "0-1",
+        "predictedScoreText": "4/24",
         "mbs": 1,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "17.12.2026 14:45",
+        "tahminUpdatedAt": "17.12.2026 15:28",
         "patternScore": 70.78,
         "patternText": "146.811/207.427",
         "patternInfo": {
@@ -39853,11 +39853,11 @@
         "matchCount": "27",
         "matchLink": "4549693",
         "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "5/27",
+        "predictedScore": "0-1",
+        "predictedScoreText": "4/24",
         "mbs": 1,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "17.12.2026 14:45",
+        "tahminUpdatedAt": "17.12.2026 15:28",
         "patternScore": 69.0,
         "patternText": "231.332/335.243",
         "patternInfo": {
@@ -42417,7 +42417,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 94
+        "aiScore": 95
     },
     {
         "date": "20.12.2026 13:30",
@@ -43437,7 +43437,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 77
     },
     {
         "date": "20.12.2026 14:00",
@@ -43617,7 +43617,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 84
     },
     {
         "date": "20.12.2026 14:00",
@@ -46278,9 +46278,16 @@
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": null,
-        "patternText": null,
-        "aiScore": 55
+        "patternScore": 68.28,
+        "patternText": "293.018/429.130",
+        "patternInfo": {
+            "m": 64,
+            "s": 3,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 54
     },
     {
         "date": "20.12.2026 15:30",
@@ -46301,32 +46308,16 @@
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": null,
-        "patternText": null,
-        "aiScore": 100
-    },
-    {
-        "date": "20.12.2026 15:45",
-        "league": "İSTL",
-        "matchCode": "4528314",
-        "home": "Boiro",
-        "away": "Sarriana",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 1X",
-        "ihtimal": "71.96",
-        "odds": "1.11",
-        "matchCount": "107",
-        "matchLink": "4528314",
-        "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "17/107",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": null,
-        "patternText": null,
-        "aiScore": 91
+        "patternScore": 71.6,
+        "patternText": "279.322/390.094",
+        "patternInfo": {
+            "m": 89,
+            "s": 20,
+            "f": 8,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 98
     },
     {
         "date": "20.12.2026 15:45",
@@ -46347,9 +46338,16 @@
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": null,
-        "patternText": null,
-        "aiScore": 95
+        "patternScore": 70.27,
+        "patternText": "404.498/575.662",
+        "patternInfo": {
+            "m": 92,
+            "s": 6,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 80
     },
     {
         "date": "20.12.2026 16:00",
@@ -46370,8 +46368,15 @@
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": null,
-        "patternText": null,
-        "aiScore": 62
+        "patternScore": 68.24,
+        "patternText": "283.094/414.878",
+        "patternInfo": {
+            "m": 64,
+            "s": 4,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 58
     }
 ]
