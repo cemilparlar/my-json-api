@@ -417,7 +417,7 @@
             "e": 85,
             "b": 93.75
         },
-        "aiScore": 55
+        "aiScore": 56
     },
     {
         "date": "16.12.2026 16:00",
@@ -597,7 +597,7 @@
             "e": 85,
             "b": 89.29
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "16.12.2026 16:00",
@@ -897,7 +897,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 53
+        "aiScore": 52
     },
     {
         "date": "16.12.2026 16:00",
@@ -3777,7 +3777,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 92
     },
     {
         "date": "17.12.2026 02:00",
@@ -5427,7 +5427,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 96
+        "aiScore": 97
     },
     {
         "date": "18.12.2026 13:00",
@@ -5757,7 +5757,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "18.12.2026 17:00",
@@ -6627,7 +6627,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 91
     },
     {
         "date": "18.12.2026 17:30",
@@ -7137,7 +7137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 91
     },
     {
         "date": "18.12.2026 19:30",
@@ -8187,7 +8187,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "18.12.2026 18:00",
@@ -8667,7 +8667,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "18.12.2026 19:30",
@@ -9327,7 +9327,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "19.12.2026 05:00",
@@ -12387,7 +12387,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "19.12.2026 12:30",
@@ -15387,7 +15387,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "19.12.2026 14:00",
@@ -19647,7 +19647,7 @@
             "e": 85,
             "b": 94.12
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "19.12.2026 15:00",
@@ -21327,7 +21327,7 @@
             "e": 85,
             "b": 86.67
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "19.12.2026 15:00",
@@ -33387,7 +33387,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "20.12.2026 11:00",
@@ -36027,7 +36027,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 54
+        "aiScore": 53
     },
     {
         "date": "20.12.2026 13:00",
@@ -37167,7 +37167,7 @@
             "e": 85,
             "b": 88.24
         },
-        "aiScore": 60
+        "aiScore": 61
     },
     {
         "date": "20.12.2026 13:30",
@@ -37737,7 +37737,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "20.12.2026 13:30",
@@ -40437,7 +40437,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "20.12.2026 15:15",
@@ -47247,7 +47247,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "20.12.2026 19:30",
@@ -49857,7 +49857,7 @@
             "e": 85,
             "b": 93.75
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "17.12.2026 19:00",
@@ -49887,7 +49887,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "17.12.2026 19:00",
@@ -51688,5 +51688,95 @@
             "b": 91.67
         },
         "aiScore": 71
+    },
+    {
+        "date": "19.12.2026 17:00",
+        "league": "FRK",
+        "matchCode": "4586366",
+        "home": "",
+        "away": "Stade Brest",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Match Result 2",
+        "ihtimal": "100.0",
+        "odds": "1.07",
+        "matchCount": "3",
+        "matchLink": "4586366",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 59.12,
+        "patternText": "335.200/567.019",
+        "patternInfo": {
+            "m": 74,
+            "s": 11,
+            "f": 0,
+            "e": 85,
+            "b": 93.33
+        },
+        "aiScore": 90
+    },
+    {
+        "date": "19.12.2026 17:00",
+        "league": "FRK",
+        "matchCode": "4586366",
+        "home": "",
+        "away": "Stade Brest",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "100.0",
+        "odds": "1.39",
+        "matchCount": "3",
+        "matchLink": "4586366",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 59.0,
+        "patternText": "341.871/579.480",
+        "patternInfo": {
+            "m": 74,
+            "s": 3,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 55
+    },
+    {
+        "date": "19.12.2026 17:00",
+        "league": "FRK",
+        "matchCode": "4586366",
+        "home": "",
+        "away": "Stade Brest",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 4.5 Goals",
+        "ihtimal": "100.0",
+        "odds": "1.07",
+        "matchCount": "3",
+        "matchLink": "4586366",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 59.85,
+        "patternText": "343.806/574.453",
+        "patternInfo": {
+            "m": 79,
+            "s": 5,
+            "f": 0,
+            "e": 85,
+            "b": 94.12
+        },
+        "aiScore": 88
     }
 ]
