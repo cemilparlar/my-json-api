@@ -30,36 +30,6 @@
         "aiScore": 72
     },
     {
-        "date": "19.12.2026 18:30",
-        "league": "İSTL",
-        "matchCode": "4530150",
-        "home": "Cala Pozuelo",
-        "away": "Pozuelo Alarcon",
-        "firstHalf": "0 - 1",
-        "finalScore": "2 - 2",
-        "prediction": "Double Chance X2",
-        "ihtimal": "74.07",
-        "odds": "1.24",
-        "matchCount": "27",
-        "matchLink": "4530150",
-        "status": "Won",
-        "predictedScore": "1-1",
-        "predictedScoreText": "10/61",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.4,
-        "patternText": "353.910/517.450",
-        "patternInfo": {
-            "m": 69,
-            "s": 1,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 61
-    },
-    {
         "date": "20.12.2026 11:00",
         "league": "İS4",
         "matchCode": "4494043",
@@ -897,7 +867,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "21.12.2026 14:00",
@@ -1287,7 +1257,7 @@
             "e": 85,
             "b": 89.47
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "21.12.2026 18:00",
@@ -2097,7 +2067,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 58
     },
     {
         "date": "20.12.2026 11:00",
@@ -2158,126 +2128,6 @@
             "b": 90.0
         },
         "aiScore": 92
-    },
-    {
-        "date": "19.12.2026 18:30",
-        "league": "İTB",
-        "matchCode": "4534847",
-        "home": "Ascoli Calcio",
-        "away": "Modena FC",
-        "firstHalf": "0 - 2",
-        "finalScore": "0 - 2",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "72.0",
-        "odds": "1.10",
-        "matchCount": "25",
-        "matchLink": "4534847",
-        "status": "Won",
-        "predictedScore": "1-0",
-        "predictedScoreText": "3/14",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "19.12.2026 13:48",
-        "patternScore": 69.42,
-        "patternText": "388.257/559.268",
-        "patternInfo": {
-            "m": 93,
-            "s": 7,
-            "f": 4,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 80
-    },
-    {
-        "date": "19.12.2026 18:30",
-        "league": "İTB",
-        "matchCode": "4534847",
-        "home": "Ascoli Calcio",
-        "away": "Modena FC",
-        "firstHalf": "0 - 2",
-        "finalScore": "0 - 2",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "84.0",
-        "odds": "1.21",
-        "matchCount": "25",
-        "matchLink": "4534847",
-        "status": "Won",
-        "predictedScore": "1-0",
-        "predictedScoreText": "3/14",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "19.12.2026 13:48",
-        "patternScore": 68.94,
-        "patternText": "250.073/362.747",
-        "patternInfo": {
-            "m": 88,
-            "s": 7,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 75
-    },
-    {
-        "date": "19.12.2026 18:30",
-        "league": "İTB",
-        "matchCode": "4534847",
-        "home": "Ascoli Calcio",
-        "away": "Modena FC",
-        "firstHalf": "0 - 2",
-        "finalScore": "0 - 2",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "72.0",
-        "odds": "1.26",
-        "matchCount": "25",
-        "matchLink": "4534847",
-        "status": "Lost",
-        "predictedScore": "1-0",
-        "predictedScoreText": "3/14",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "19.12.2026 13:48",
-        "patternScore": 69.08,
-        "patternText": "371.828/538.264",
-        "patternInfo": {
-            "m": 80,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 89.47
-        },
-        "aiScore": 60
-    },
-    {
-        "date": "19.12.2026 18:30",
-        "league": "İTB",
-        "matchCode": "4534847",
-        "home": "Ascoli Calcio",
-        "away": "Modena FC",
-        "firstHalf": "0 - 2",
-        "finalScore": "0 - 2",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "84.0",
-        "odds": "1.29",
-        "matchCount": "25",
-        "matchLink": "4534847",
-        "status": "Lost",
-        "predictedScore": "1-0",
-        "predictedScoreText": "3/14",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "19.12.2026 13:48",
-        "patternScore": 68.31,
-        "patternText": "233.923/342.458",
-        "patternInfo": {
-            "m": 78,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 96.0
-        },
-        "aiScore": 63
     },
     {
         "date": "20.12.2026 13:00",
@@ -2787,7 +2637,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 58
+        "aiScore": 59
     },
     {
         "date": "21.12.2026 12:15",
@@ -2937,7 +2787,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "21.12.2026 17:00",
@@ -3507,7 +3357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "19.12.2026 19:00",
@@ -4077,7 +3927,7 @@
             "e": 85,
             "b": 88.46
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "19.12.2026 20:30",
@@ -4617,7 +4467,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "20.12.2026 12:00",
@@ -5037,7 +4887,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "20.12.2026 07:30",
@@ -5367,7 +5217,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "20.12.2026 11:00",
@@ -6327,7 +6177,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "20.12.2026 12:00",
@@ -6537,7 +6387,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "20.12.2026 10:00",
@@ -6747,7 +6597,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "20.12.2026 11:00",
@@ -7107,7 +6957,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "20.12.2026 09:00",
@@ -7287,7 +7137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "20.12.2026 15:00",
@@ -7617,7 +7467,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "20.12.2026 08:30",
@@ -9237,7 +9087,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "20.12.2026 14:15",
@@ -9567,7 +9417,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "20.12.2026 11:30",
@@ -10257,7 +10107,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "20.12.2026 15:00",
@@ -11967,7 +11817,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "20.12.2026 15:30",
@@ -12147,7 +11997,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "20.12.2026 16:10",
@@ -12207,7 +12057,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 59
+        "aiScore": 60
     },
     {
         "date": "20.12.2026 11:15",
@@ -13617,7 +13467,7 @@
             "e": 85,
             "b": 88.24
         },
-        "aiScore": 55
+        "aiScore": 56
     },
     {
         "date": "20.12.2026 12:00",
@@ -13677,7 +13527,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "20.12.2026 12:30",
@@ -14097,7 +13947,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "20.12.2026 14:30",
@@ -14427,7 +14277,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "20.12.2026 16:30",
@@ -14517,7 +14367,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "20.12.2026 16:30",
@@ -15267,7 +15117,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "20.12.2026 13:00",
@@ -15987,7 +15837,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "20.12.2026 13:00",
@@ -16197,7 +16047,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "20.12.2026 13:00",
@@ -16227,7 +16077,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "20.12.2026 13:00",
@@ -17637,7 +17487,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "20.12.2026 15:00",
@@ -17937,7 +17787,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "20.12.2026 14:00",
@@ -17997,7 +17847,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "20.12.2026 14:00",
@@ -19077,7 +18927,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "20.12.2026 18:00",
@@ -19317,7 +19167,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "20.12.2026 16:00",
@@ -22137,7 +21987,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "20.12.2026 16:30",
@@ -22467,7 +22317,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "20.12.2026 16:30",
@@ -22947,7 +22797,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "20.12.2026 17:00",
@@ -24177,7 +24027,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "20.12.2026 18:00",
@@ -24267,7 +24117,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "20.12.2026 18:30",
@@ -24447,7 +24297,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "20.12.2026 19:00",
