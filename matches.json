@@ -1677,7 +1677,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "23.12.2026 19:45",
@@ -5637,7 +5637,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "22.12.2026 12:45",
@@ -9182,36 +9182,6 @@
     {
         "date": "22.12.2026 19:00",
         "league": "İNPLK",
-        "matchCode": "4540507",
-        "home": "Charlton Athletic",
-        "away": "Stoke City U21",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 2.5 Goals",
-        "ihtimal": "100.0",
-        "odds": "1.11",
-        "matchCount": "4",
-        "matchLink": "4540507",
-        "status": "Pending",
-        "predictedScore": "1-4",
-        "predictedScoreText": "2/6",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "22.12.2026 18:30",
-        "patternScore": 57.69,
-        "patternText": "262.893/455.728",
-        "patternInfo": {
-            "m": 77,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 70
-    },
-    {
-        "date": "22.12.2026 19:00",
-        "league": "İNPLK",
         "matchCode": "4540473",
         "home": "West Ham United U21",
         "away": "Millwall U21",
@@ -9358,5 +9328,35 @@
             "b": 100.0
         },
         "aiScore": 64
+    },
+    {
+        "date": "22.12.2026 19:00",
+        "league": "İNPLK",
+        "matchCode": "4540507",
+        "home": "Charlton Athletic",
+        "away": "Stoke City U21",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 12",
+        "ihtimal": "83.33",
+        "odds": "1.18",
+        "matchCount": "6",
+        "matchLink": "4540507",
+        "status": "Pending",
+        "predictedScore": "1-4",
+        "predictedScoreText": "2/6",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "22.12.2026 18:30",
+        "patternScore": 66.99,
+        "patternText": "175.255/261.606",
+        "patternInfo": {
+            "m": 72,
+            "s": 1,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 72
     }
 ]
