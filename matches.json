@@ -27,7 +27,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "23.12.2026 17:30",
@@ -987,7 +987,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 71
     },
     {
         "date": "23.12.2026 20:15",
@@ -1437,7 +1437,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 87
     },
     {
         "date": "23.12.2026 19:45",
@@ -1677,7 +1677,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 72
+        "aiScore": 73
     },
     {
         "date": "23.12.2026 18:00",
@@ -2353,8 +2353,8 @@
         "matchCount": "21",
         "matchLink": "4538776",
         "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "6/21",
+        "predictedScore": null,
+        "predictedScoreText": null,
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -2383,8 +2383,8 @@
         "matchCount": "21",
         "matchLink": "4538776",
         "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "6/21",
+        "predictedScore": null,
+        "predictedScoreText": null,
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -3597,7 +3597,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "22.12.2026 08:30",
@@ -3717,7 +3717,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 72
     },
     {
         "date": "22.12.2026 10:00",
@@ -3867,7 +3867,7 @@
             "e": 85,
             "b": 84.62
         },
-        "aiScore": 74
+        "aiScore": 75
     },
     {
         "date": "22.12.2026 13:10",
@@ -4137,7 +4137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "22.12.2026 15:00",
@@ -4587,7 +4587,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 66
     },
     {
         "date": "22.12.2026 12:15",
@@ -4617,7 +4617,7 @@
             "e": 85,
             "b": 83.33
         },
-        "aiScore": 66
+        "aiScore": 67
     },
     {
         "date": "22.12.2026 12:15",
@@ -4767,7 +4767,7 @@
             "e": 85,
             "b": 89.47
         },
-        "aiScore": 68
+        "aiScore": 69
     },
     {
         "date": "22.12.2026 13:00",
@@ -5610,96 +5610,6 @@
         "aiScore": 94
     },
     {
-        "date": "23.12.2026 12:15",
-        "league": "MALES",
-        "matchCode": "4537676",
-        "home": "Johor Darul Tazim",
-        "away": "Selangor FA",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Match Result 1",
-        "ihtimal": "92.31",
-        "odds": "1.05",
-        "matchCount": "13",
-        "matchLink": "4537676",
-        "status": "Pending",
-        "predictedScore": "3-1",
-        "predictedScoreText": "4/13",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.45,
-        "patternText": "89.579/130.862",
-        "patternInfo": {
-            "m": 49,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 93.1
-        },
-        "aiScore": 96
-    },
-    {
-        "date": "23.12.2026 12:15",
-        "league": "MALES",
-        "matchCode": "4537676",
-        "home": "Johor Darul Tazim",
-        "away": "Selangor FA",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Result 1",
-        "ihtimal": "76.92",
-        "odds": "1.32",
-        "matchCount": "13",
-        "matchLink": "4537676",
-        "status": "Pending",
-        "predictedScore": "3-1",
-        "predictedScoreText": "4/13",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 67.68,
-        "patternText": "221.597/327.431",
-        "patternInfo": {
-            "m": 52,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 58
-    },
-    {
-        "date": "23.12.2026 12:15",
-        "league": "MALES",
-        "matchCode": "4537676",
-        "home": "Johor Darul Tazim",
-        "away": "Selangor FA",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "76.92",
-        "odds": "1.11",
-        "matchCount": "13",
-        "matchLink": "4537676",
-        "status": "Pending",
-        "predictedScore": "3-1",
-        "predictedScoreText": "4/13",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.6,
-        "patternText": "244.567/356.525",
-        "patternInfo": {
-            "m": 56,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 75
-    },
-    {
         "date": "22.12.2026 15:00",
         "league": "TÜK",
         "matchCode": "4584349",
@@ -5907,7 +5817,7 @@
             "e": 85,
             "b": 86.36
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "22.12.2026 15:00",
@@ -6537,7 +6447,7 @@
             "e": 85,
             "b": 83.33
         },
-        "aiScore": 60
+        "aiScore": 59
     },
     {
         "date": "22.12.2026 18:00",
@@ -6627,7 +6537,7 @@
             "e": 85,
             "b": 88.24
         },
-        "aiScore": 67
+        "aiScore": 68
     },
     {
         "date": "22.12.2026 19:00",
@@ -6657,7 +6567,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "22.12.2026 19:00",
@@ -6777,7 +6687,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 74
     },
     {
         "date": "22.12.2026 18:45",
@@ -7467,7 +7377,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "23.12.2026 09:30",
@@ -7738,66 +7648,6 @@
             "b": 100.0
         },
         "aiScore": 70
-    },
-    {
-        "date": "23.12.2026 08:30",
-        "league": "ENDL1",
-        "matchCode": "4550460",
-        "home": "Madura United",
-        "away": "Persita Tangerang",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "81.13",
-        "odds": "1.12",
-        "matchCount": "53",
-        "matchLink": "4550460",
-        "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "8/61",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "23.12.2026 06:29",
-        "patternScore": 71.88,
-        "patternText": "166.614/231.795",
-        "patternInfo": {
-            "m": 60,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 92.86
-        },
-        "aiScore": 87
-    },
-    {
-        "date": "23.12.2026 08:30",
-        "league": "ENDL1",
-        "matchCode": "4550460",
-        "home": "Madura United",
-        "away": "Persita Tangerang",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "73.58",
-        "odds": "1.11",
-        "matchCount": "53",
-        "matchLink": "4550460",
-        "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "8/61",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "23.12.2026 06:29",
-        "patternScore": 69.61,
-        "patternText": "213.916/307.290",
-        "patternInfo": {
-            "m": 65,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 75
     },
     {
         "date": "23.12.2026 10:00",
@@ -8398,5 +8248,155 @@
             "b": 100.0
         },
         "aiScore": 58
+    },
+    {
+        "date": "23.12.2026 08:30",
+        "league": "ENDL1",
+        "matchCode": "4550460",
+        "home": "Madura United",
+        "away": "Persita Tangerang",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "80.33",
+        "odds": "1.12",
+        "matchCount": "61",
+        "matchLink": "4550460",
+        "status": "Pending",
+        "predictedScore": "1-2",
+        "predictedScoreText": "8/61",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "23.12.2026 06:29",
+        "patternScore": 72.03,
+        "patternText": "166.718/231.447",
+        "patternInfo": {
+            "m": 61,
+            "s": 3,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 86
+    },
+    {
+        "date": "23.12.2026 08:30",
+        "league": "ENDL1",
+        "matchCode": "4550460",
+        "home": "Madura United",
+        "away": "Persita Tangerang",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance X2",
+        "ihtimal": "75.41",
+        "odds": "1.10",
+        "matchCount": "61",
+        "matchLink": "4550460",
+        "status": "Pending",
+        "predictedScore": "1-2",
+        "predictedScoreText": "8/61",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "23.12.2026 06:29",
+        "patternScore": 69.85,
+        "patternText": "213.286/305.352",
+        "patternInfo": {
+            "m": 64,
+            "s": 4,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 79
+    },
+    {
+        "date": "23.12.2026 12:20",
+        "league": "SUUD1",
+        "matchCode": "4538774",
+        "home": "Al Najma",
+        "away": "Al-Saqer",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Match Result 1",
+        "ihtimal": "75.0",
+        "odds": "1.37",
+        "matchCount": "28",
+        "matchLink": "4538774",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 68.52,
+        "patternText": "219.571/320.459",
+        "patternInfo": {
+            "m": 56,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 90.48
+        },
+        "aiScore": 60
+    },
+    {
+        "date": "23.12.2026 12:20",
+        "league": "SUUD1",
+        "matchCode": "4538774",
+        "home": "Al Najma",
+        "away": "Al-Saqer",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "78.57",
+        "odds": "1.06",
+        "matchCount": "28",
+        "matchLink": "4538774",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 71.05,
+        "patternText": "315.860/444.559",
+        "patternInfo": {
+            "m": 74,
+            "s": 5,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 96
+    },
+    {
+        "date": "23.12.2026 12:20",
+        "league": "SUUD1",
+        "matchCode": "4538774",
+        "home": "Al Najma",
+        "away": "Al-Saqer",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Under 1.5",
+        "ihtimal": "71.43",
+        "odds": "1.20",
+        "matchCount": "28",
+        "matchLink": "4538774",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 68.44,
+        "patternText": "239.199/349.501",
+        "patternInfo": {
+            "m": 67,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 90.48
+        },
+        "aiScore": 65
     }
 ]
