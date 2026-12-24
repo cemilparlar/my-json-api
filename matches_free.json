@@ -1317,7 +1317,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 61
+        "aiScore": 60
     },
     {
         "date": "23.12.2026 12:25",
@@ -3702,7 +3702,7 @@
         "odds": "1.07",
         "matchCount": "11",
         "matchLink": "4580273",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-0",
         "predictedScoreText": "3/11",
         "mbs": 2,
@@ -3732,7 +3732,7 @@
         "odds": "1.79",
         "matchCount": "11",
         "matchLink": "4580273",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-0",
         "predictedScoreText": "3/11",
         "mbs": 2,
@@ -3762,7 +3762,7 @@
         "odds": "1.37",
         "matchCount": "11",
         "matchLink": "4580273",
-        "status": "Pending",
+        "status": "HATA",
         "predictedScore": "1-0",
         "predictedScoreText": "3/11",
         "mbs": 2,
@@ -6267,7 +6267,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "26.12.2026 15:00",
@@ -6417,7 +6417,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "26.12.2026 15:00",
@@ -6477,7 +6477,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "26.12.2026 15:00",
@@ -7587,7 +7587,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "26.12.2026 15:00",
@@ -7797,7 +7797,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "26.12.2026 15:00",
@@ -8127,7 +8127,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "26.12.2026 15:00",
@@ -8517,7 +8517,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "26.12.2026 15:00",
@@ -10467,7 +10467,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "26.12.2026 12:00",
@@ -11757,7 +11757,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "26.12.2026 15:00",
@@ -13377,7 +13377,7 @@
             "e": 85,
             "b": 86.67
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "26.12.2026 15:00",
@@ -14697,7 +14697,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "26.12.2026 15:00",
@@ -15117,7 +15117,7 @@
             "e": 85,
             "b": 91.3
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "26.12.2026 15:00",
@@ -15867,7 +15867,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "26.12.2026 15:00",
@@ -17097,7 +17097,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "26.12.2026 15:00",
@@ -17667,7 +17667,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 96
+        "aiScore": 95
     },
     {
         "date": "26.12.2026 15:00",
@@ -18057,7 +18057,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "26.12.2026 15:00",
@@ -19257,7 +19257,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "24.12.2026 15:00",
@@ -20157,7 +20157,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "26.12.2026 19:45",
@@ -22377,7 +22377,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "27.12.2026 14:00",
@@ -24597,7 +24597,7 @@
             "e": 85,
             "b": 86.67
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "27.12.2026 20:30",
@@ -27840,66 +27840,6 @@
         "aiScore": 75
     },
     {
-        "date": "24.12.2026 14:00",
-        "league": "TÜK",
-        "matchCode": "4584359",
-        "home": "Goztepe",
-        "away": "Corum FK",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "70.37",
-        "odds": "1.24",
-        "matchCount": "27",
-        "matchLink": "4584359",
-        "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "5/29",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "24.12.2026 13:28",
-        "patternScore": 68.45,
-        "patternText": "228.028/333.110",
-        "patternInfo": {
-            "m": 57,
-            "s": 1,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 60
-    },
-    {
-        "date": "24.12.2026 14:00",
-        "league": "TÜK",
-        "matchCode": "4584359",
-        "home": "Goztepe",
-        "away": "Corum FK",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "85.19",
-        "odds": "1.08",
-        "matchCount": "27",
-        "matchLink": "4584359",
-        "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "5/29",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "24.12.2026 13:28",
-        "patternScore": 70.49,
-        "patternText": "165.938/235.413",
-        "patternInfo": {
-            "m": 58,
-            "s": 4,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 94
-    },
-    {
         "date": "24.12.2026 15:30",
         "league": "IRAK",
         "matchCode": "4540976",
@@ -28048,5 +27988,65 @@
             "b": 100.0
         },
         "aiScore": 84
+    },
+    {
+        "date": "24.12.2026 14:00",
+        "league": "TÜK",
+        "matchCode": "4584359",
+        "home": "Goztepe",
+        "away": "Corum FK",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 4.5 Goals",
+        "ihtimal": "72.41",
+        "odds": "1.05",
+        "matchCount": "29",
+        "matchLink": "4584359",
+        "status": "Pending",
+        "predictedScore": "2-0",
+        "predictedScoreText": "5/29",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "24.12.2026 13:28",
+        "patternScore": 69.53,
+        "patternText": "240.906/346.496",
+        "patternInfo": {
+            "m": 55,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 88.89
+        },
+        "aiScore": 81
+    },
+    {
+        "date": "24.12.2026 14:00",
+        "league": "TÜK",
+        "matchCode": "4584359",
+        "home": "Goztepe",
+        "away": "Corum FK",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "89.66",
+        "odds": "1.08",
+        "matchCount": "29",
+        "matchLink": "4584359",
+        "status": "Pending",
+        "predictedScore": "2-0",
+        "predictedScoreText": "5/29",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "24.12.2026 13:28",
+        "patternScore": 70.49,
+        "patternText": "165.938/235.413",
+        "patternInfo": {
+            "m": 58,
+            "s": 4,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 96
     }
 ]
