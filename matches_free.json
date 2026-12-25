@@ -1,275 +1,5 @@
 [
     {
-        "date": "23.12.2026 19:30",
-        "league": "İKCL",
-        "matchCode": "4480389",
-        "home": "Arbroath",
-        "away": "Inverness CT",
-        "firstHalf": "0 - 0",
-        "finalScore": "0 - 1",
-        "prediction": "Double Chance 12",
-        "ihtimal": "70.0",
-        "odds": "1.07",
-        "matchCount": "20",
-        "matchLink": "4480389",
-        "status": "Won",
-        "predictedScore": "0-2",
-        "predictedScoreText": "4/23",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.22,
-        "patternText": "327.779/466.814",
-        "patternInfo": {
-            "m": 77,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 90.91
-        },
-        "aiScore": 77
-    },
-    {
-        "date": "23.12.2026 19:30",
-        "league": "İKCL",
-        "matchCode": "4480389",
-        "home": "Arbroath",
-        "away": "Inverness CT",
-        "firstHalf": "0 - 0",
-        "finalScore": "0 - 1",
-        "prediction": "Handicap (2:0) 1",
-        "ihtimal": "70.0",
-        "odds": "1.17",
-        "matchCount": "20",
-        "matchLink": "4480389",
-        "status": "Won",
-        "predictedScore": "0-2",
-        "predictedScoreText": "4/23",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.39,
-        "patternText": "232.706/340.282",
-        "patternInfo": {
-            "m": 58,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 85.0
-        },
-        "aiScore": 65
-    },
-    {
-        "date": "23.12.2026 19:30",
-        "league": "İKCL",
-        "matchCode": "4480389",
-        "home": "Arbroath",
-        "away": "Inverness CT",
-        "firstHalf": "0 - 0",
-        "finalScore": "0 - 1",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "75.0",
-        "odds": "1.07",
-        "matchCount": "20",
-        "matchLink": "4480389",
-        "status": "Lost",
-        "predictedScore": "0-2",
-        "predictedScoreText": "4/23",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.43,
-        "patternText": "271.944/391.677",
-        "patternInfo": {
-            "m": 74,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 84
-    },
-    {
-        "date": "23.12.2026 19:45",
-        "league": "İKCL",
-        "matchCode": "4480390",
-        "home": "Ayr United",
-        "away": "Morton FC",
-        "firstHalf": "0 - 0",
-        "finalScore": "1 - 0",
-        "prediction": "Handicap (0:2) 2",
-        "ihtimal": "86.20689655172413",
-        "odds": "1.19",
-        "matchCount": "29",
-        "matchLink": "4480390",
-        "status": "Won",
-        "predictedScore": "1-0",
-        "predictedScoreText": "14/77",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.26,
-        "patternText": "139.717/201.721",
-        "patternInfo": {
-            "m": 53,
-            "s": 4,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 79
-    },
-    {
-        "date": "23.12.2026 19:45",
-        "league": "İKCL",
-        "matchCode": "4480390",
-        "home": "Ayr United",
-        "away": "Morton FC",
-        "firstHalf": "0 - 0",
-        "finalScore": "1 - 0",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "72.41",
-        "odds": "1.07",
-        "matchCount": "29",
-        "matchLink": "4480390",
-        "status": "Lost",
-        "predictedScore": "1-0",
-        "predictedScoreText": "14/77",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.66,
-        "patternText": "268.624/385.620",
-        "patternInfo": {
-            "m": 70,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 82
-    },
-    {
-        "date": "23.12.2026 19:45",
-        "league": "İKCL",
-        "matchCode": "4480390",
-        "home": "Ayr United",
-        "away": "Morton FC",
-        "firstHalf": "0 - 0",
-        "finalScore": "1 - 0",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "86.21",
-        "odds": "1.18",
-        "matchCount": "29",
-        "matchLink": "4480390",
-        "status": "Won",
-        "predictedScore": "1-0",
-        "predictedScoreText": "14/77",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.16,
-        "patternText": "157.934/228.359",
-        "patternInfo": {
-            "m": 62,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 88.24
-        },
-        "aiScore": 76
-    },
-    {
-        "date": "23.12.2026 19:45",
-        "league": "İK2",
-        "matchCode": "4482685",
-        "home": "Elgin City",
-        "away": "Forfar Athletic",
-        "firstHalf": "0 - 2",
-        "finalScore": "0 - 4",
-        "prediction": "Match Result 1",
-        "ihtimal": "77.59",
-        "odds": "1.40",
-        "matchCount": "58",
-        "matchLink": "4482685",
-        "status": "Lost",
-        "predictedScore": "1-0",
-        "predictedScoreText": "7/43",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.17,
-        "patternText": "219.311/321.697",
-        "patternInfo": {
-            "m": 48,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 58
-    },
-    {
-        "date": "23.12.2026 19:45",
-        "league": "İK2",
-        "matchCode": "4482685",
-        "home": "Elgin City",
-        "away": "Forfar Athletic",
-        "firstHalf": "0 - 2",
-        "finalScore": "0 - 4",
-        "prediction": "Double Chance 12",
-        "ihtimal": "89.66",
-        "odds": "1.05",
-        "matchCount": "58",
-        "matchLink": "4482685",
-        "status": "Won",
-        "predictedScore": "1-0",
-        "predictedScoreText": "7/43",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 71.44,
-        "patternText": "195.499/273.654",
-        "patternInfo": {
-            "m": 64,
-            "s": 11,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 99
-    },
-    {
-        "date": "23.12.2026 19:45",
-        "league": "İK2",
-        "matchCode": "4482685",
-        "home": "Elgin City",
-        "away": "Forfar Athletic",
-        "firstHalf": "0 - 2",
-        "finalScore": "0 - 4",
-        "prediction": "Over 2.5 Goals",
-        "ihtimal": "72.41",
-        "odds": "1.46",
-        "matchCount": "58",
-        "matchLink": "4482685",
-        "status": "Won",
-        "predictedScore": "1-0",
-        "predictedScoreText": "7/43",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 67.92,
-        "patternText": "215.755/317.669",
-        "patternInfo": {
-            "m": 48,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 53
-    },
-    {
         "date": "23.12.2026 20:15",
         "league": "POR2",
         "matchCode": "4517393",
@@ -1107,7 +837,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "26.12.2026 12:30",
@@ -1167,7 +897,7 @@
             "e": 85,
             "b": 86.67
         },
-        "aiScore": 74
+        "aiScore": 75
     },
     {
         "date": "26.12.2026 12:30",
@@ -1227,7 +957,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "26.12.2026 12:30",
@@ -2157,7 +1887,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 52
+        "aiScore": 53
     },
     {
         "date": "26.12.2026 14:00",
@@ -2577,7 +2307,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 73
     },
     {
         "date": "26.12.2026 14:30",
@@ -2817,7 +2547,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 79
     },
     {
         "date": "26.12.2026 14:30",
@@ -3447,7 +3177,7 @@
             "e": 85,
             "b": 85.45
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "26.12.2026 15:00",
@@ -4107,7 +3837,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 98
+        "aiScore": 99
     },
     {
         "date": "26.12.2026 15:00",
@@ -5457,7 +5187,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "26.12.2026 15:00",
@@ -6507,7 +6237,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 68
     },
     {
         "date": "25.12.2026 12:50",
@@ -6597,7 +6327,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "25.12.2026 14:00",
@@ -7557,7 +7287,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "26.12.2026 12:00",
@@ -8727,7 +8457,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 74
+        "aiScore": 75
     },
     {
         "date": "26.12.2026 14:00",
@@ -10137,7 +9867,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 75
+        "aiScore": 76
     },
     {
         "date": "26.12.2026 13:00",
@@ -10977,7 +10707,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "26.12.2026 15:00",
@@ -14037,7 +13767,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 76
     },
     {
         "date": "26.12.2026 15:00",
@@ -14517,7 +14247,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 59
+        "aiScore": 58
     },
     {
         "date": "26.12.2026 15:00",
@@ -14757,7 +14487,7 @@
             "e": 85,
             "b": 85.29
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "26.12.2026 15:00",
@@ -19587,7 +19317,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "27.12.2026 14:00",
@@ -19617,7 +19347,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 77
     },
     {
         "date": "27.12.2026 14:00",
@@ -19977,7 +19707,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "27.12.2026 15:00",
@@ -20697,7 +20427,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 72
     },
     {
         "date": "27.12.2026 17:30",
@@ -20967,7 +20697,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 63
+        "aiScore": 64
     },
     {
         "date": "27.12.2026 18:00",
@@ -21057,7 +20787,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 73
+        "aiScore": 74
     },
     {
         "date": "27.12.2026 18:15",
@@ -22677,7 +22407,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 67
+        "aiScore": 68
     },
     {
         "date": "28.12.2026 18:00",
@@ -22827,7 +22557,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 97
+        "aiScore": 98
     },
     {
         "date": "28.12.2026 18:45",
@@ -23397,7 +23127,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "26.12.2026 14:30",
@@ -24327,7 +24057,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 65
     },
     {
         "date": "27.12.2026 13:00",
