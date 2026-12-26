@@ -1407,7 +1407,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 58
     },
     {
         "date": "26.12.2026 14:00",
@@ -1767,7 +1767,7 @@
             "e": 85,
             "b": 89.47
         },
-        "aiScore": 86
+        "aiScore": 87
     },
     {
         "date": "26.12.2026 15:00",
@@ -1827,7 +1827,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 75
     },
     {
         "date": "26.12.2026 15:00",
@@ -1857,7 +1857,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 63
     },
     {
         "date": "26.12.2026 15:00",
@@ -2277,7 +2277,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "26.12.2026 15:00",
@@ -2308,156 +2308,6 @@
             "b": 91.18
         },
         "aiScore": 75
-    },
-    {
-        "date": "26.12.2026 15:00",
-        "league": "İN2",
-        "matchCode": "4490027",
-        "home": "Cheltenham Town",
-        "away": "Port Vale",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance X2",
-        "ihtimal": "81.25",
-        "odds": "1.07",
-        "matchCount": "32",
-        "matchLink": "4490027",
-        "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "8/32",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.64,
-        "patternText": "259.532/372.701",
-        "patternInfo": {
-            "m": 90,
-            "s": 6,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 87
-    },
-    {
-        "date": "26.12.2026 15:00",
-        "league": "İN2",
-        "matchCode": "4490027",
-        "home": "Cheltenham Town",
-        "away": "Port Vale",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (0:1) 2",
-        "ihtimal": "81.25",
-        "odds": "1.05",
-        "matchCount": "32",
-        "matchLink": "4490027",
-        "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "8/32",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.33,
-        "patternText": "240.306/346.629",
-        "patternInfo": {
-            "m": 75,
-            "s": 5,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 81
-    },
-    {
-        "date": "26.12.2026 15:00",
-        "league": "İN2",
-        "matchCode": "4490027",
-        "home": "Cheltenham Town",
-        "away": "Port Vale",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (2:0) 1",
-        "ihtimal": "84.375",
-        "odds": "1.10",
-        "matchCount": "32",
-        "matchLink": "4490027",
-        "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "8/32",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.61,
-        "patternText": "241.142/346.399",
-        "patternInfo": {
-            "m": 76,
-            "s": 7,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 92
-    },
-    {
-        "date": "26.12.2026 15:00",
-        "league": "İN2",
-        "matchCode": "4490027",
-        "home": "Cheltenham Town",
-        "away": "Port Vale",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "75.0",
-        "odds": "1.17",
-        "matchCount": "32",
-        "matchLink": "4490027",
-        "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "8/32",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.86,
-        "patternText": "395.237/573.996",
-        "patternInfo": {
-            "m": 114,
-            "s": 7,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 71
-    },
-    {
-        "date": "26.12.2026 15:00",
-        "league": "İN2",
-        "matchCode": "4490027",
-        "home": "Cheltenham Town",
-        "away": "Port Vale",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "71.88",
-        "odds": "1.25",
-        "matchCount": "32",
-        "matchLink": "4490027",
-        "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "8/32",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.32,
-        "patternText": "379.762/555.865",
-        "patternInfo": {
-            "m": 94,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 59
     },
     {
         "date": "26.12.2026 15:00",
@@ -3537,7 +3387,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "26.12.2026 20:00",
@@ -3837,7 +3687,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 65
+        "aiScore": 66
     },
     {
         "date": "27.12.2026 08:30",
@@ -3897,7 +3747,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 86
+        "aiScore": 87
     },
     {
         "date": "27.12.2026 09:00",
@@ -4047,7 +3897,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 84
+        "aiScore": 85
     },
     {
         "date": "27.12.2026 09:00",
@@ -4917,7 +4767,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 69
     },
     {
         "date": "27.12.2026 14:00",
@@ -5457,7 +5307,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 79
+        "aiScore": 80
     },
     {
         "date": "27.12.2026 14:00",
@@ -5757,7 +5607,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 81
     },
     {
         "date": "27.12.2026 14:00",
@@ -5997,7 +5847,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 80
+        "aiScore": 81
     },
     {
         "date": "27.12.2026 15:00",
@@ -6747,7 +6597,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 55
+        "aiScore": 56
     },
     {
         "date": "27.12.2026 17:30",
@@ -7137,7 +6987,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 73
+        "aiScore": 74
     },
     {
         "date": "27.12.2026 18:15",
@@ -7227,7 +7077,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 69
     },
     {
         "date": "27.12.2026 18:15",
@@ -7797,7 +7647,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 86
     },
     {
         "date": "28.12.2026 08:00",
@@ -7857,7 +7707,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 96
     },
     {
         "date": "28.12.2026 08:00",
@@ -8247,7 +8097,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "28.12.2026 15:00",
@@ -8337,7 +8187,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 54
+        "aiScore": 55
     },
     {
         "date": "28.12.2026 15:00",
@@ -8967,7 +8817,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 84
     },
     {
         "date": "28.12.2026 18:45",
@@ -9237,7 +9087,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 54
+        "aiScore": 55
     },
     {
         "date": "26.12.2026 17:00",
@@ -9447,7 +9297,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 53
+        "aiScore": 54
     },
     {
         "date": "27.12.2026 13:00",
@@ -10017,7 +9867,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "25.12.2026 14:00",
@@ -10077,7 +9927,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 58
+        "aiScore": 59
     },
     {
         "date": "25.12.2026 14:00",
@@ -10437,7 +10287,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 81
     },
     {
         "date": "25.12.2026 11:30",
@@ -10557,7 +10407,7 @@
             "e": 85,
             "b": 83.33
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "25.12.2026 12:45",
@@ -10767,7 +10617,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 63
+        "aiScore": 64
     },
     {
         "date": "25.12.2026 13:30",
@@ -10857,7 +10707,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 74
+        "aiScore": 75
     },
     {
         "date": "25.12.2026 14:00",
@@ -11667,7 +11517,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 73
+        "aiScore": 74
     },
     {
         "date": "27.12.2026 12:30",
@@ -11697,7 +11547,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 82
     },
     {
         "date": "27.12.2026 12:30",
@@ -11877,7 +11727,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 71
     },
     {
         "date": "27.12.2026 13:00",
@@ -12237,7 +12087,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 55
+        "aiScore": 56
     },
     {
         "date": "27.12.2026 13:00",
@@ -12777,7 +12627,7 @@
             "e": 85,
             "b": 94.44
         },
-        "aiScore": 71
+        "aiScore": 72
     },
     {
         "date": "26.12.2026 12:30",
@@ -13077,7 +12927,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "27.12.2026 11:00",
@@ -13227,7 +13077,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 67
     },
     {
         "date": "27.12.2026 15:00",
@@ -13587,7 +13437,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 60
+        "aiScore": 61
     },
     {
         "date": "26.12.2026 13:00",
@@ -14667,7 +14517,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 75
+        "aiScore": 76
     },
     {
         "date": "26.12.2026 14:00",
@@ -15237,127 +15087,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 58
-    },
-    {
-        "date": "26.12.2026 14:30",
-        "league": "GAL",
-        "matchCode": "4508513",
-        "home": "Caernarfon Town",
-        "away": "Airbus Uk",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Match Result 1",
-        "ihtimal": "75.0",
-        "odds": "1.27",
-        "matchCount": "12",
-        "matchLink": "4508513",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "7/29",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:58",
-        "patternScore": 68.06,
-        "patternText": "381.122/559.996",
-        "patternInfo": {
-            "m": 74,
-            "s": 4,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 61
-    },
-    {
-        "date": "26.12.2026 14:30",
-        "league": "GAL",
-        "matchCode": "4508513",
-        "home": "Caernarfon Town",
-        "away": "Airbus Uk",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 2.5 Goals",
-        "ihtimal": "83.33",
-        "odds": "1.23",
-        "matchCount": "12",
-        "matchLink": "4508513",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "7/29",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:58",
-        "patternScore": 68.06,
-        "patternText": "252.036/370.289",
-        "patternInfo": {
-            "m": 66,
-            "s": 2,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 64
-    },
-    {
-        "date": "26.12.2026 14:30",
-        "league": "GAL",
-        "matchCode": "4508513",
-        "home": "Caernarfon Town",
-        "away": "Airbus Uk",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 3.5 Goals",
-        "ihtimal": "75.0",
-        "odds": "1.77",
-        "matchCount": "12",
-        "matchLink": "4508513",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "7/29",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:58",
-        "patternScore": 67.9,
-        "patternText": "357.110/525.950",
-        "patternInfo": {
-            "m": 56,
-            "s": 4,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 52
-    },
-    {
-        "date": "26.12.2026 14:30",
-        "league": "GAL",
-        "matchCode": "4508513",
-        "home": "Caernarfon Town",
-        "away": "Airbus Uk",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "83.33",
-        "odds": "1.20",
-        "matchCount": "12",
-        "matchLink": "4508513",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "7/29",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:58",
-        "patternScore": 68.32,
-        "patternText": "249.532/365.235",
-        "patternInfo": {
-            "m": 69,
-            "s": 4,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 70
+        "aiScore": 59
     },
     {
         "date": "26.12.2026 14:30",
@@ -15837,7 +15567,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 52
+        "aiScore": 51
     },
     {
         "date": "27.12.2026 13:00",
@@ -15867,7 +15597,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 53
+        "aiScore": 54
     },
     {
         "date": "27.12.2026 13:00",
@@ -16017,7 +15747,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 73
     },
     {
         "date": "26.12.2026 13:00",
@@ -17787,7 +17517,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 71
+        "aiScore": 72
     },
     {
         "date": "26.12.2026 15:00",
@@ -18147,7 +17877,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 73
     },
     {
         "date": "26.12.2026 15:00",
@@ -18867,7 +18597,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 92
     },
     {
         "date": "26.12.2026 15:00",
@@ -19167,7 +18897,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 79
+        "aiScore": 80
     },
     {
         "date": "26.12.2026 15:00",
@@ -19980,66 +19710,6 @@
         "aiScore": 75
     },
     {
-        "date": "26.12.2026 12:00",
-        "league": "ENDL1",
-        "matchCode": "4550466",
-        "home": "Garudayaksa",
-        "away": "Farmel",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "74.51",
-        "odds": "1.10",
-        "matchCount": "51",
-        "matchLink": "4550466",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "5/40",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:57",
-        "patternScore": 70.31,
-        "patternText": "448.123/637.379",
-        "patternInfo": {
-            "m": 87,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 74
-    },
-    {
-        "date": "26.12.2026 12:00",
-        "league": "ENDL1",
-        "matchCode": "4550466",
-        "home": "Garudayaksa",
-        "away": "Farmel",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "70.59",
-        "odds": "1.08",
-        "matchCount": "51",
-        "matchLink": "4550466",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "5/40",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:57",
-        "patternScore": 69.79,
-        "patternText": "383.531/549.575",
-        "patternInfo": {
-            "m": 80,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 88.89
-        },
-        "aiScore": 76
-    },
-    {
         "date": "26.12.2026 12:25",
         "league": "SUUD2",
         "matchCode": "4572907",
@@ -20097,7 +19767,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 69
     },
     {
         "date": "26.12.2026 12:45",
@@ -20217,7 +19887,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 54
+        "aiScore": 55
     },
     {
         "date": "26.12.2026 13:00",
@@ -20547,7 +20217,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 53
+        "aiScore": 52
     },
     {
         "date": "26.12.2026 15:00",
@@ -20641,36 +20311,6 @@
     },
     {
         "date": "26.12.2026 15:00",
-        "league": "İCON",
-        "matchCode": "4516201",
-        "home": "Chelmsford",
-        "away": "Braintree",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 4.5 Goals",
-        "ihtimal": "81.25",
-        "odds": "1.05",
-        "matchCount": "32",
-        "matchLink": "4516201",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "3/14",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:59",
-        "patternScore": 69.98,
-        "patternText": "249.599/356.655",
-        "patternInfo": {
-            "m": 105,
-            "s": 7,
-            "f": 0,
-            "e": 85,
-            "b": 92.86
-        },
-        "aiScore": 96
-    },
-    {
-        "date": "26.12.2026 15:00",
         "league": "İN1",
         "matchCode": "4489483",
         "home": "Peterborough United",
@@ -20697,7 +20337,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 67
+        "aiScore": 68
     },
     {
         "date": "26.12.2026 15:00",
@@ -20787,7 +20427,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 74
     },
     {
         "date": "26.12.2026 15:00",
@@ -20907,7 +20547,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 91
     },
     {
         "date": "26.12.2026 15:00",
@@ -21477,7 +21117,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 68
     },
     {
         "date": "26.12.2026 15:00",
@@ -21567,7 +21207,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 58
     },
     {
         "date": "26.12.2026 15:00",
@@ -21717,7 +21357,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 70
+        "aiScore": 71
     },
     {
         "date": "26.12.2026 15:00",
@@ -21897,7 +21537,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 54
+        "aiScore": 55
     },
     {
         "date": "26.12.2026 15:00",
@@ -22257,7 +21897,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 71
     },
     {
         "date": "26.12.2026 15:00",
@@ -23067,7 +22707,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 52
+        "aiScore": 51
     },
     {
         "date": "26.12.2026 15:00",
@@ -23277,7 +22917,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 83
     },
     {
         "date": "26.12.2026 15:00",
@@ -23457,7 +23097,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 59
+        "aiScore": 60
     },
     {
         "date": "26.12.2026 15:30",
@@ -23697,7 +23337,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 55
+        "aiScore": 56
     },
     {
         "date": "26.12.2026 12:30",
@@ -23817,7 +23457,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "26.12.2026 12:30",
@@ -23848,396 +23488,6 @@
             "b": 91.67
         },
         "aiScore": 88
-    },
-    {
-        "date": "26.12.2026 13:00",
-        "league": "TUN1",
-        "matchCode": "4539677",
-        "home": "Us Ben Guerdan",
-        "away": "ES Tunis",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 2.5 Goals",
-        "ihtimal": "100.0",
-        "odds": "1.24",
-        "matchCount": "2",
-        "matchLink": "4539677",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:58",
-        "patternScore": 58.41,
-        "patternText": "326.907/559.653",
-        "patternInfo": {
-            "m": 70,
-            "s": 3,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 56
-    },
-    {
-        "date": "26.12.2026 13:00",
-        "league": "TUN1",
-        "matchCode": "4539677",
-        "home": "Us Ben Guerdan",
-        "away": "ES Tunis",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "100.0",
-        "odds": "1.35",
-        "matchCount": "2",
-        "matchLink": "4539677",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:58",
-        "patternScore": 59.48,
-        "patternText": "346.595/582.729",
-        "patternInfo": {
-            "m": 73,
-            "s": 2,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 57
-    },
-    {
-        "date": "26.12.2026 13:00",
-        "league": "KATYK",
-        "matchCode": "4564572",
-        "home": "Al Waab",
-        "away": "Al Duhail",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance X2",
-        "ihtimal": "75.0",
-        "odds": "1.05",
-        "matchCount": "8",
-        "matchLink": "4564572",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:57",
-        "patternScore": 67.9,
-        "patternText": "387.948/571.354",
-        "patternInfo": {
-            "m": 69,
-            "s": 5,
-            "f": 0,
-            "e": 85,
-            "b": 91.67
-        },
-        "aiScore": 89
-    },
-    {
-        "date": "26.12.2026 13:00",
-        "league": "KATYK",
-        "matchCode": "4564572",
-        "home": "Al Waab",
-        "away": "Al Duhail",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 2.5 Goals",
-        "ihtimal": "75.0",
-        "odds": "1.35",
-        "matchCount": "8",
-        "matchLink": "4564572",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:57",
-        "patternScore": 66.99,
-        "patternText": "362.758/541.484",
-        "patternInfo": {
-            "m": 68,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 55
-    },
-    {
-        "date": "26.12.2026 13:00",
-        "league": "KATYK",
-        "matchCode": "4564572",
-        "home": "Al Waab",
-        "away": "Al Duhail",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 3.5 Goals",
-        "ihtimal": "75.0",
-        "odds": "2.09",
-        "matchCount": "8",
-        "matchLink": "4564572",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:57",
-        "patternScore": 67.08,
-        "patternText": "347.448/517.958",
-        "patternInfo": {
-            "m": 53,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 51
-    },
-    {
-        "date": "26.12.2026 13:00",
-        "league": "KATYK",
-        "matchCode": "4564572",
-        "home": "Al Waab",
-        "away": "Al Duhail",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Both Teams to Score - Yes",
-        "ihtimal": "87.5",
-        "odds": "1.38",
-        "matchCount": "8",
-        "matchLink": "4564572",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:57",
-        "patternScore": 66.53,
-        "patternText": "257.575/387.163",
-        "patternInfo": {
-            "m": 64,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 55
-    },
-    {
-        "date": "26.12.2026 13:00",
-        "league": "KATYK",
-        "matchCode": "4564572",
-        "home": "Al Waab",
-        "away": "Al Duhail",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Result 2",
-        "ihtimal": "75.0",
-        "odds": "1.94",
-        "matchCount": "8",
-        "matchLink": "4564572",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:57",
-        "patternScore": 67.14,
-        "patternText": "346.140/515.586",
-        "patternInfo": {
-            "m": 53,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 51
-    },
-    {
-        "date": "26.12.2026 13:00",
-        "league": "KATYK",
-        "matchCode": "4564572",
-        "home": "Al Waab",
-        "away": "Al Duhail",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "75.0",
-        "odds": "1.28",
-        "matchCount": "8",
-        "matchLink": "4564572",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:57",
-        "patternScore": 67.21,
-        "patternText": "359.988/535.594",
-        "patternInfo": {
-            "m": 65,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 58
-    },
-    {
-        "date": "26.12.2026 13:00",
-        "league": "KATYK",
-        "matchCode": "4564572",
-        "home": "Al Waab",
-        "away": "Al Duhail",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "100.0",
-        "odds": "1.11",
-        "matchCount": "8",
-        "matchLink": "4564572",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:57",
-        "patternScore": 63.95,
-        "patternText": "270.012/422.195",
-        "patternInfo": {
-            "m": 68,
-            "s": 8,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 93
-    },
-    {
-        "date": "26.12.2026 15:00",
-        "league": "KİRL",
-        "matchCode": "4486966",
-        "home": "Glentoran",
-        "away": "Linfield",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "72.22",
-        "odds": "1.10",
-        "matchCount": "18",
-        "matchLink": "4486966",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:59",
-        "patternScore": 70.18,
-        "patternText": "498.048/709.634",
-        "patternInfo": {
-            "m": 106,
-            "s": 4,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 82
-    },
-    {
-        "date": "26.12.2026 15:00",
-        "league": "KİRL",
-        "matchCode": "4486966",
-        "home": "Glentoran",
-        "away": "Linfield",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "83.33",
-        "odds": "1.17",
-        "matchCount": "18",
-        "matchLink": "4486966",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:59",
-        "patternScore": 69.35,
-        "patternText": "270.432/389.943",
-        "patternInfo": {
-            "m": 85,
-            "s": 2,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 83
-    },
-    {
-        "date": "26.12.2026 15:00",
-        "league": "KİRL",
-        "matchCode": "4486966",
-        "home": "Glentoran",
-        "away": "Linfield",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "72.22",
-        "odds": "1.07",
-        "matchCount": "18",
-        "matchLink": "4486966",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:59",
-        "patternScore": 68.99,
-        "patternText": "415.610/602.428",
-        "patternInfo": {
-            "m": 99,
-            "s": 3,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 75
-    },
-    {
-        "date": "26.12.2026 15:00",
-        "league": "KİRL",
-        "matchCode": "4486966",
-        "home": "Glentoran",
-        "away": "Linfield",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "72.22",
-        "odds": "1.23",
-        "matchCount": "18",
-        "matchLink": "4486966",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:59",
-        "patternScore": 68.49,
-        "patternText": "393.935/575.139",
-        "patternInfo": {
-            "m": 96,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 63
     },
     {
         "date": "26.12.2026 15:00",
@@ -24747,7 +23997,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 69
     },
     {
         "date": "26.12.2026 16:15",
@@ -24960,156 +24210,6 @@
         "aiScore": 74
     },
     {
-        "date": "26.12.2026 12:00",
-        "league": "ENDL1",
-        "matchCode": "4550465",
-        "home": "Pss Sleman",
-        "away": "Persija Jakarta",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "70.59",
-        "odds": "1.37",
-        "matchCount": "17",
-        "matchLink": "4550465",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:56",
-        "patternScore": 68.27,
-        "patternText": "369.863/541.751",
-        "patternInfo": {
-            "m": 71,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 56
-    },
-    {
-        "date": "26.12.2026 13:00",
-        "league": "KATYK",
-        "matchCode": "4564571",
-        "home": "Al Khor",
-        "away": "Al Rayyan",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (2:0) 1",
-        "ihtimal": "86.95652173913044",
-        "odds": "1.59",
-        "matchCount": "23",
-        "matchLink": "4564571",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:58",
-        "patternScore": 68.63,
-        "patternText": "213.828/311.559",
-        "patternInfo": {
-            "m": 43,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 57
-    },
-    {
-        "date": "26.12.2026 13:00",
-        "league": "KATYK",
-        "matchCode": "4564571",
-        "home": "Al Khor",
-        "away": "Al Rayyan",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 4.5 Goals",
-        "ihtimal": "78.26",
-        "odds": "1.05",
-        "matchCount": "23",
-        "matchLink": "4564571",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:58",
-        "patternScore": 69.04,
-        "patternText": "357.257/517.455",
-        "patternInfo": {
-            "m": 65,
-            "s": 11,
-            "f": 4,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 98
-    },
-    {
-        "date": "26.12.2026 13:00",
-        "league": "KATYK",
-        "matchCode": "4564571",
-        "home": "Al Khor",
-        "away": "Al Rayyan",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Both Teams to Score - Yes",
-        "ihtimal": "73.91",
-        "odds": "1.29",
-        "matchCount": "23",
-        "matchLink": "4564571",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:58",
-        "patternScore": 67.73,
-        "patternText": "345.725/510.437",
-        "patternInfo": {
-            "m": 61,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 59
-    },
-    {
-        "date": "26.12.2026 13:00",
-        "league": "KATYK",
-        "matchCode": "4564571",
-        "home": "Al Khor",
-        "away": "Al Rayyan",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "78.26",
-        "odds": "1.09",
-        "matchCount": "23",
-        "matchLink": "4564571",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 10:58",
-        "patternScore": 69.25,
-        "patternText": "402.523/581.281",
-        "patternInfo": {
-            "m": 67,
-            "s": 9,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 93
-    },
-    {
         "date": "26.12.2026 14:30",
         "league": "GAL",
         "matchCode": "4508516",
@@ -25288,96 +24388,6 @@
             "b": 100.0
         },
         "aiScore": 58
-    },
-    {
-        "date": "26.12.2026 15:00",
-        "league": "İNP",
-        "matchCode": "4481175",
-        "home": "Fulham",
-        "away": "Brighton & Hove Albion",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "80.0",
-        "odds": "1.12",
-        "matchCount": "5",
-        "matchLink": "4481175",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 11:00",
-        "patternScore": 69.57,
-        "patternText": "370.348/532.335",
-        "patternInfo": {
-            "m": 117,
-            "s": 6,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 84
-    },
-    {
-        "date": "26.12.2026 15:00",
-        "league": "İNP",
-        "matchCode": "4481175",
-        "home": "Fulham",
-        "away": "Brighton & Hove Albion",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "80.0",
-        "odds": "1.09",
-        "matchCount": "5",
-        "matchLink": "4481175",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 11:00",
-        "patternScore": 69.01,
-        "patternText": "326.490/473.073",
-        "patternInfo": {
-            "m": 115,
-            "s": 8,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 92
-    },
-    {
-        "date": "26.12.2026 15:00",
-        "league": "İNP",
-        "matchCode": "4481175",
-        "home": "Fulham",
-        "away": "Brighton & Hove Albion",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "80.0",
-        "odds": "1.30",
-        "matchCount": "5",
-        "matchLink": "4481175",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "26.12.2026 11:00",
-        "patternScore": 67.0,
-        "patternText": "283.957/423.792",
-        "patternInfo": {
-            "m": 100,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 60
     },
     {
         "date": "26.12.2026 15:00",
@@ -25707,7 +24717,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "26.12.2026 15:00",
@@ -25843,8 +24853,8 @@
         "matchCount": "24",
         "matchLink": "4564573",
         "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "6/24",
+        "predictedScore": "1-1",
+        "predictedScoreText": "5/27",
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "26.12.2026 10:42",
@@ -25873,8 +24883,8 @@
         "matchCount": "24",
         "matchLink": "4564573",
         "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "6/24",
+        "predictedScore": "1-1",
+        "predictedScoreText": "5/27",
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "26.12.2026 10:42",
@@ -25903,8 +24913,8 @@
         "matchCount": "24",
         "matchLink": "4564573",
         "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "6/24",
+        "predictedScore": "1-1",
+        "predictedScoreText": "5/27",
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "26.12.2026 10:42",
@@ -25933,8 +24943,8 @@
         "matchCount": "24",
         "matchLink": "4564573",
         "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "6/24",
+        "predictedScore": "1-1",
+        "predictedScoreText": "5/27",
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "26.12.2026 10:42",
@@ -25963,8 +24973,8 @@
         "matchCount": "24",
         "matchLink": "4564573",
         "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "6/24",
+        "predictedScore": "1-1",
+        "predictedScoreText": "5/27",
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "26.12.2026 10:42",
@@ -25993,8 +25003,8 @@
         "matchCount": "24",
         "matchLink": "4564573",
         "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "6/24",
+        "predictedScore": "1-1",
+        "predictedScoreText": "5/27",
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "26.12.2026 10:42",
@@ -26248,5 +25258,1175 @@
             "b": 93.33
         },
         "aiScore": 58
+    },
+    {
+        "date": "26.12.2026 11:30",
+        "league": "TAY",
+        "matchCode": "4539158",
+        "home": "Prachuap FC",
+        "away": "Ayutthaya United",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "79.49",
+        "odds": "1.06",
+        "matchCount": "39",
+        "matchLink": "4539158",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "9/39",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:55",
+        "patternScore": 70.49,
+        "patternText": "440.965/625.596",
+        "patternInfo": {
+            "m": 93,
+            "s": 7,
+            "f": 5,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 93
+    },
+    {
+        "date": "26.12.2026 11:30",
+        "league": "TAY",
+        "matchCode": "4539158",
+        "home": "Prachuap FC",
+        "away": "Ayutthaya United",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Both Teams to Score - Yes",
+        "ihtimal": "84.62",
+        "odds": "1.45",
+        "matchCount": "39",
+        "matchLink": "4539158",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "9/39",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:55",
+        "patternScore": 68.06,
+        "patternText": "200.559/294.668",
+        "patternInfo": {
+            "m": 62,
+            "s": 1,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 59
+    },
+    {
+        "date": "26.12.2026 12:00",
+        "league": "ENDL1",
+        "matchCode": "4550465",
+        "home": "Pss Sleman",
+        "away": "Persija Jakarta",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "75.0",
+        "odds": "1.39",
+        "matchCount": "4",
+        "matchLink": "4550465",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:56",
+        "patternScore": 65.2,
+        "patternText": "417.199/639.831",
+        "patternInfo": {
+            "m": 74,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 54
+    },
+    {
+        "date": "26.12.2026 12:00",
+        "league": "ENDL1",
+        "matchCode": "4550465",
+        "home": "Pss Sleman",
+        "away": "Persija Jakarta",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Under 1.5",
+        "ihtimal": "100.0",
+        "odds": "1.44",
+        "matchCount": "4",
+        "matchLink": "4550465",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:56",
+        "patternScore": 58.69,
+        "patternText": "336.166/572.826",
+        "patternInfo": {
+            "m": 71,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 88.89
+        },
+        "aiScore": 53
+    },
+    {
+        "date": "26.12.2026 12:00",
+        "league": "ENDL1",
+        "matchCode": "4550464",
+        "home": "PSIM Yogyakarta",
+        "away": "PSM Makassar",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "78.95",
+        "odds": "1.07",
+        "matchCount": "19",
+        "matchLink": "4550464",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:56",
+        "patternScore": 70.19,
+        "patternText": "463.938/661.014",
+        "patternInfo": {
+            "m": 93,
+            "s": 4,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 93
+    },
+    {
+        "date": "26.12.2026 12:00",
+        "league": "ENDL1",
+        "matchCode": "4550466",
+        "home": "Garudayaksa",
+        "away": "Farmel",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "72.5",
+        "odds": "1.10",
+        "matchCount": "40",
+        "matchLink": "4550466",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "5/40",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:57",
+        "patternScore": 70.36,
+        "patternText": "452.267/642.825",
+        "patternInfo": {
+            "m": 87,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 88.89
+        },
+        "aiScore": 73
+    },
+    {
+        "date": "26.12.2026 12:00",
+        "league": "ENDL1",
+        "matchCode": "4550466",
+        "home": "Garudayaksa",
+        "away": "Farmel",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 1X",
+        "ihtimal": "80.0",
+        "odds": "1.08",
+        "matchCount": "40",
+        "matchLink": "4550466",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "5/40",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:57",
+        "patternScore": 70.41,
+        "patternText": "259.606/368.694",
+        "patternInfo": {
+            "m": 78,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 83
+    },
+    {
+        "date": "26.12.2026 13:00",
+        "league": "KATYK",
+        "matchCode": "4564572",
+        "home": "Al Waab",
+        "away": "Al Duhail",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 1X",
+        "ihtimal": "73.33",
+        "odds": "1.85",
+        "matchCount": "15",
+        "matchLink": "4564572",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:57",
+        "patternScore": 68.55,
+        "patternText": "377.359/550.485",
+        "patternInfo": {
+            "m": 51,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 52
+    },
+    {
+        "date": "26.12.2026 13:00",
+        "league": "KATYK",
+        "matchCode": "4564572",
+        "home": "Al Waab",
+        "away": "Al Duhail",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (1:0) 1",
+        "ihtimal": "73.33333333333333",
+        "odds": "1.94",
+        "matchCount": "15",
+        "matchLink": "4564572",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:57",
+        "patternScore": 68.06,
+        "patternText": "346.079/508.467",
+        "patternInfo": {
+            "m": 51,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 52
+    },
+    {
+        "date": "26.12.2026 13:00",
+        "league": "KATYK",
+        "matchCode": "4564572",
+        "home": "Al Waab",
+        "away": "Al Duhail",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 2.5 Goals",
+        "ihtimal": "73.33",
+        "odds": "1.35",
+        "matchCount": "15",
+        "matchLink": "4564572",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:57",
+        "patternScore": 67.71,
+        "patternText": "346.617/511.891",
+        "patternInfo": {
+            "m": 67,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 55
+    },
+    {
+        "date": "26.12.2026 13:00",
+        "league": "KATYK",
+        "matchCode": "4564572",
+        "home": "Al Waab",
+        "away": "Al Duhail",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Both Teams to Score - Yes",
+        "ihtimal": "86.67",
+        "odds": "1.41",
+        "matchCount": "15",
+        "matchLink": "4564572",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:57",
+        "patternScore": 67.77,
+        "patternText": "230.393/339.963",
+        "patternInfo": {
+            "m": 59,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 56
+    },
+    {
+        "date": "26.12.2026 13:00",
+        "league": "KATYK",
+        "matchCode": "4564572",
+        "home": "Al Waab",
+        "away": "Al Duhail",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 1X",
+        "ihtimal": "73.33",
+        "odds": "1.41",
+        "matchCount": "15",
+        "matchLink": "4564572",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:57",
+        "patternScore": 68.79,
+        "patternText": "379.247/551.319",
+        "patternInfo": {
+            "m": 62,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 57
+    },
+    {
+        "date": "26.12.2026 13:00",
+        "league": "KATYK",
+        "matchCode": "4564572",
+        "home": "Al Waab",
+        "away": "Al Duhail",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "80.0",
+        "odds": "1.10",
+        "matchCount": "15",
+        "matchLink": "4564572",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:57",
+        "patternScore": 69.29,
+        "patternText": "265.069/382.557",
+        "patternInfo": {
+            "m": 68,
+            "s": 6,
+            "f": 0,
+            "e": 85,
+            "b": 90.91
+        },
+        "aiScore": 84
+    },
+    {
+        "date": "26.12.2026 13:00",
+        "league": "KATYK",
+        "matchCode": "4564571",
+        "home": "Al Khor",
+        "away": "Al Rayyan",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "78.85",
+        "odds": "1.09",
+        "matchCount": "52",
+        "matchLink": "4564571",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:58",
+        "patternScore": 70.45,
+        "patternText": "471.243/668.869",
+        "patternInfo": {
+            "m": 70,
+            "s": 6,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 92
+    },
+    {
+        "date": "26.12.2026 13:00",
+        "league": "KATYK",
+        "matchCode": "4564571",
+        "home": "Al Khor",
+        "away": "Al Rayyan",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (2:0) 1",
+        "ihtimal": "73.07692307692307",
+        "odds": "1.59",
+        "matchCount": "52",
+        "matchLink": "4564571",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:58",
+        "patternScore": 68.25,
+        "patternText": "313.183/458.847",
+        "patternInfo": {
+            "m": 44,
+            "s": 4,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 54
+    },
+    {
+        "date": "26.12.2026 13:00",
+        "league": "KATYK",
+        "matchCode": "4564571",
+        "home": "Al Khor",
+        "away": "Al Rayyan",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 2.5 Goals",
+        "ihtimal": "76.92",
+        "odds": "1.32",
+        "matchCount": "52",
+        "matchLink": "4564571",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:58",
+        "patternScore": 67.82,
+        "patternText": "324.175/477.989",
+        "patternInfo": {
+            "m": 51,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 57
+    },
+    {
+        "date": "26.12.2026 13:00",
+        "league": "KATYK",
+        "matchCode": "4564571",
+        "home": "Al Khor",
+        "away": "Al Rayyan",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "80.77",
+        "odds": "1.09",
+        "matchCount": "52",
+        "matchLink": "4564571",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:58",
+        "patternScore": 69.76,
+        "patternText": "256.156/367.215",
+        "patternInfo": {
+            "m": 62,
+            "s": 5,
+            "f": 0,
+            "e": 85,
+            "b": 90.91
+        },
+        "aiScore": 86
+    },
+    {
+        "date": "26.12.2026 13:00",
+        "league": "TUN1",
+        "matchCode": "4539677",
+        "home": "Us Ben Guerdan",
+        "away": "ES Tunis",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "100.0",
+        "odds": "1.11",
+        "matchCount": "2",
+        "matchLink": "4539677",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:58",
+        "patternScore": 61.86,
+        "patternText": "416.331/672.995",
+        "patternInfo": {
+            "m": 78,
+            "s": 3,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 79
+    },
+    {
+        "date": "26.12.2026 13:00",
+        "league": "TUN1",
+        "matchCode": "4539677",
+        "home": "Us Ben Guerdan",
+        "away": "ES Tunis",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "100.0",
+        "odds": "1.34",
+        "matchCount": "2",
+        "matchLink": "4539677",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:58",
+        "patternScore": 59.47,
+        "patternText": "346.793/583.131",
+        "patternInfo": {
+            "m": 73,
+            "s": 2,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 58
+    },
+    {
+        "date": "26.12.2026 14:30",
+        "league": "GAL",
+        "matchCode": "4508513",
+        "home": "Caernarfon Town",
+        "away": "Airbus Uk",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Match Result 1",
+        "ihtimal": "75.86",
+        "odds": "1.29",
+        "matchCount": "29",
+        "matchLink": "4508513",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "7/29",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:58",
+        "patternScore": 68.41,
+        "patternText": "360.959/527.627",
+        "patternInfo": {
+            "m": 66,
+            "s": 5,
+            "f": 0,
+            "e": 85,
+            "b": 91.67
+        },
+        "aiScore": 60
+    },
+    {
+        "date": "26.12.2026 14:30",
+        "league": "GAL",
+        "matchCode": "4508513",
+        "home": "Caernarfon Town",
+        "away": "Airbus Uk",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 4.5 Goals",
+        "ihtimal": "75.86",
+        "odds": "1.11",
+        "matchCount": "29",
+        "matchLink": "4508513",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "7/29",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:58",
+        "patternScore": 69.36,
+        "patternText": "385.690/556.033",
+        "patternInfo": {
+            "m": 76,
+            "s": 8,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 82
+    },
+    {
+        "date": "26.12.2026 14:30",
+        "league": "GAL",
+        "matchCode": "4508513",
+        "home": "Caernarfon Town",
+        "away": "Airbus Uk",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 12",
+        "ihtimal": "75.86",
+        "odds": "1.21",
+        "matchCount": "29",
+        "matchLink": "4508513",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "7/29",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:58",
+        "patternScore": 68.43,
+        "patternText": "364.579/532.757",
+        "patternInfo": {
+            "m": 70,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 91.67
+        },
+        "aiScore": 63
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "İCON",
+        "matchCode": "4516201",
+        "home": "Chelmsford",
+        "away": "Braintree",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 2.5 Goals",
+        "ihtimal": "78.57",
+        "odds": "1.34",
+        "matchCount": "14",
+        "matchLink": "4516201",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/14",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:59",
+        "patternScore": 67.75,
+        "patternText": "372.855/550.354",
+        "patternInfo": {
+            "m": 97,
+            "s": 2,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 56
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "İCON",
+        "matchCode": "4516201",
+        "home": "Chelmsford",
+        "away": "Braintree",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 4.5 Goals",
+        "ihtimal": "85.71",
+        "odds": "1.05",
+        "matchCount": "14",
+        "matchLink": "4516201",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/14",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:59",
+        "patternScore": 69.49,
+        "patternText": "268.249/386.013",
+        "patternInfo": {
+            "m": 103,
+            "s": 11,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 98
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "KİRL",
+        "matchCode": "4486966",
+        "home": "Glentoran",
+        "away": "Linfield",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "80.0",
+        "odds": "1.17",
+        "matchCount": "15",
+        "matchLink": "4486966",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:59",
+        "patternScore": 69.35,
+        "patternText": "270.432/389.943",
+        "patternInfo": {
+            "m": 85,
+            "s": 2,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 81
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "KİRL",
+        "matchCode": "4486966",
+        "home": "Glentoran",
+        "away": "Linfield",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "86.67",
+        "odds": "1.07",
+        "matchCount": "15",
+        "matchLink": "4486966",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:59",
+        "patternScore": 69.49,
+        "patternText": "284.550/409.487",
+        "patternInfo": {
+            "m": 90,
+            "s": 2,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 90
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "KİRL",
+        "matchCode": "4486966",
+        "home": "Glentoran",
+        "away": "Linfield",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 1X",
+        "ihtimal": "80.0",
+        "odds": "1.28",
+        "matchCount": "15",
+        "matchLink": "4486966",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:59",
+        "patternScore": 69.46,
+        "patternText": "270.835/389.904",
+        "patternInfo": {
+            "m": 79,
+            "s": 4,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 67
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "KİRL",
+        "matchCode": "4486966",
+        "home": "Glentoran",
+        "away": "Linfield",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "73.33",
+        "odds": "1.23",
+        "matchCount": "15",
+        "matchLink": "4486966",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 10:59",
+        "patternScore": 68.49,
+        "patternText": "393.935/575.139",
+        "patternInfo": {
+            "m": 96,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 64
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "İNP",
+        "matchCode": "4481175",
+        "home": "Fulham",
+        "away": "Brighton & Hove Albion",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Match Result 2",
+        "ihtimal": "78.57",
+        "odds": "1.59",
+        "matchCount": "14",
+        "matchLink": "4481175",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 11:00",
+        "patternScore": 67.92,
+        "patternText": "361.423/532.148",
+        "patternInfo": {
+            "m": 78,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 85.19
+        },
+        "aiScore": 53
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "İNP",
+        "matchCode": "4481175",
+        "home": "Fulham",
+        "away": "Brighton & Hove Albion",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "85.71",
+        "odds": "1.12",
+        "matchCount": "14",
+        "matchLink": "4481175",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 11:00",
+        "patternScore": 70.44,
+        "patternText": "349.301/495.910",
+        "patternInfo": {
+            "m": 115,
+            "s": 7,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 89
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "İNP",
+        "matchCode": "4481175",
+        "home": "Fulham",
+        "away": "Brighton & Hove Albion",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "92.86",
+        "odds": "1.09",
+        "matchCount": "14",
+        "matchLink": "4481175",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 11:00",
+        "patternScore": 69.57,
+        "patternText": "218.333/313.824",
+        "patternInfo": {
+            "m": 96,
+            "s": 5,
+            "f": 0,
+            "e": 85,
+            "b": 92.86
+        },
+        "aiScore": 93
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "İNP",
+        "matchCode": "4481175",
+        "home": "Fulham",
+        "away": "Brighton & Hove Albion",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 2.5 Goals",
+        "ihtimal": "78.57",
+        "odds": "1.58",
+        "matchCount": "14",
+        "matchLink": "4481175",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 11:00",
+        "patternScore": 67.77,
+        "patternText": "368.259/543.388",
+        "patternInfo": {
+            "m": 89,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 85.19
+        },
+        "aiScore": 53
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "İNP",
+        "matchCode": "4481175",
+        "home": "Fulham",
+        "away": "Brighton & Hove Albion",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "78.57",
+        "odds": "1.18",
+        "matchCount": "14",
+        "matchLink": "4481175",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "26.12.2026 11:00",
+        "patternScore": 68.33,
+        "patternText": "402.709/589.333",
+        "patternInfo": {
+            "m": 107,
+            "s": 4,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 68
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "İN2",
+        "matchCode": "4490027",
+        "home": "Cheltenham Town",
+        "away": "Port Vale",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance X2",
+        "ihtimal": "81.48",
+        "odds": "1.05",
+        "matchCount": "27",
+        "matchLink": "4490027",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "8/32",
+        "mbs": 2,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 69.59,
+        "patternText": "256.077/367.982",
+        "patternInfo": {
+            "m": 81,
+            "s": 9,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 95
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "İN2",
+        "matchCode": "4490027",
+        "home": "Cheltenham Town",
+        "away": "Port Vale",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (2:0) 1",
+        "ihtimal": "77.77777777777779",
+        "odds": "1.12",
+        "matchCount": "27",
+        "matchLink": "4490027",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "8/32",
+        "mbs": 2,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 69.06,
+        "patternText": "371.792/538.358",
+        "patternInfo": {
+            "m": 90,
+            "s": 13,
+            "f": 0,
+            "e": 85,
+            "b": 95.0
+        },
+        "aiScore": 79
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "İN2",
+        "matchCode": "4490027",
+        "home": "Cheltenham Town",
+        "away": "Port Vale",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "74.07",
+        "odds": "1.18",
+        "matchCount": "27",
+        "matchLink": "4490027",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "8/32",
+        "mbs": 2,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 68.74,
+        "patternText": "395.750/575.697",
+        "patternInfo": {
+            "m": 100,
+            "s": 5,
+            "f": 0,
+            "e": 85,
+            "b": 92.31
+        },
+        "aiScore": 68
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "İN2",
+        "matchCode": "4490027",
+        "home": "Cheltenham Town",
+        "away": "Port Vale",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 1X",
+        "ihtimal": "70.37",
+        "odds": "1.29",
+        "matchCount": "27",
+        "matchLink": "4490027",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "8/32",
+        "mbs": 2,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 69.28,
+        "patternText": "394.773/569.790",
+        "patternInfo": {
+            "m": 87,
+            "s": 8,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 62
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "İN2",
+        "matchCode": "4490027",
+        "home": "Cheltenham Town",
+        "away": "Port Vale",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "77.78",
+        "odds": "1.16",
+        "matchCount": "27",
+        "matchLink": "4490027",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "8/32",
+        "mbs": 2,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 68.87,
+        "patternText": "395.738/574.633",
+        "patternInfo": {
+            "m": 107,
+            "s": 5,
+            "f": 0,
+            "e": 85,
+            "b": 88.89
+        },
+        "aiScore": 68
+    },
+    {
+        "date": "26.12.2026 15:00",
+        "league": "İN2",
+        "matchCode": "4490027",
+        "home": "Cheltenham Town",
+        "away": "Port Vale",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Under 1.5",
+        "ihtimal": "70.37",
+        "odds": "1.26",
+        "matchCount": "27",
+        "matchLink": "4490027",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "8/32",
+        "mbs": 2,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 68.3,
+        "patternText": "381.983/559.232",
+        "patternInfo": {
+            "m": 95,
+            "s": 5,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 61
     }
 ]
