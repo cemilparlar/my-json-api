@@ -4227,7 +4227,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "27.12.2026 16:00",
@@ -4737,7 +4737,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "27.12.2026 18:00",
@@ -7047,7 +7047,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 68
     },
     {
         "date": "27.12.2026 13:00",
@@ -7917,7 +7917,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 71
     },
     {
         "date": "27.12.2026 13:00",
@@ -10557,7 +10557,7 @@
             "e": 85,
             "b": 83.67
         },
-        "aiScore": 69
+        "aiScore": 70
     },
     {
         "date": "26.12.2026 14:00",
@@ -13797,7 +13797,7 @@
             "e": 85,
             "b": 83.33
         },
-        "aiScore": 63
+        "aiScore": 62
     },
     {
         "date": "26.12.2026 12:00",
@@ -21327,7 +21327,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 69
     },
     {
         "date": "26.12.2026 15:00",
@@ -23337,7 +23337,7 @@
             "e": 85,
             "b": 86.36
         },
-        "aiScore": 62
+        "aiScore": 61
     },
     {
         "date": "26.12.2026 15:30",
@@ -24870,66 +24870,6 @@
         "aiScore": 84
     },
     {
-        "date": "27.12.2026 02:00",
-        "league": "KOSTA",
-        "matchCode": "4586494",
-        "home": "CS Cartaginés",
-        "away": "LD Alajuelense",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "75.0",
-        "odds": "1.15",
-        "matchCount": "68",
-        "matchLink": "4586494",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "15/77",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.12.2026 00:46",
-        "patternScore": 70.31,
-        "patternText": "355.869/506.160",
-        "patternInfo": {
-            "m": 81,
-            "s": 6,
-            "f": 0,
-            "e": 85,
-            "b": 94.74
-        },
-        "aiScore": 71
-    },
-    {
-        "date": "27.12.2026 02:00",
-        "league": "KOSTA",
-        "matchCode": "4586494",
-        "home": "CS Cartaginés",
-        "away": "LD Alajuelense",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "73.53",
-        "odds": "1.29",
-        "matchCount": "68",
-        "matchLink": "4586494",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "15/77",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.12.2026 00:46",
-        "patternScore": 69.04,
-        "patternText": "268.387/388.726",
-        "patternInfo": {
-            "m": 60,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 94.74
-        },
-        "aiScore": 61
-    },
-    {
         "date": "27.12.2026 04:10",
         "league": "JPK",
         "matchCode": "4593763",
@@ -25018,5 +24958,65 @@
             "b": 100.0
         },
         "aiScore": 90
+    },
+    {
+        "date": "27.12.2026 02:00",
+        "league": "KOSTA",
+        "matchCode": "4586494",
+        "home": "CS Cartaginés",
+        "away": "LD Alajuelense",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "71.43",
+        "odds": "1.16",
+        "matchCount": "77",
+        "matchLink": "4586494",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "15/77",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "27.12.2026 00:46",
+        "patternScore": 70.04,
+        "patternText": "339.593/484.872",
+        "patternInfo": {
+            "m": 72,
+            "s": 4,
+            "f": 0,
+            "e": 85,
+            "b": 94.74
+        },
+        "aiScore": 67
+    },
+    {
+        "date": "27.12.2026 02:00",
+        "league": "KOSTA",
+        "matchCode": "4586494",
+        "home": "CS Cartaginés",
+        "away": "LD Alajuelense",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance X2",
+        "ihtimal": "70.13",
+        "odds": "1.17",
+        "matchCount": "77",
+        "matchLink": "4586494",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "15/77",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "27.12.2026 00:46",
+        "patternScore": 69.03,
+        "patternText": "266.889/386.608",
+        "patternInfo": {
+            "m": 61,
+            "s": 7,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 65
     }
 ]
