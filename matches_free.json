@@ -717,7 +717,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 58
+        "aiScore": 59
     },
     {
         "date": "26.12.2026 15:00",
@@ -957,7 +957,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 89
     },
     {
         "date": "26.12.2026 15:00",
@@ -1558,216 +1558,6 @@
             "b": 100.0
         },
         "aiScore": 93
-    },
-    {
-        "date": "27.12.2026 07:00",
-        "league": "AVUS",
-        "matchCode": "4546781",
-        "home": "Melbourne City FC",
-        "away": "Auckland",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "74.42",
-        "odds": "1.14",
-        "matchCount": "43",
-        "matchLink": "4546781",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "8/43",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.18,
-        "patternText": "356.977/508.635",
-        "patternInfo": {
-            "m": 74,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 69
-    },
-    {
-        "date": "27.12.2026 07:00",
-        "league": "AVUS",
-        "matchCode": "4546781",
-        "home": "Melbourne City FC",
-        "away": "Auckland",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (0:2) 2",
-        "ihtimal": "74.4186046511628",
-        "odds": "1.10",
-        "matchCount": "43",
-        "matchLink": "4546781",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "8/43",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.21,
-        "patternText": "269.938/390.042",
-        "patternInfo": {
-            "m": 65,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 89.29
-        },
-        "aiScore": 72
-    },
-    {
-        "date": "27.12.2026 07:00",
-        "league": "AVUS",
-        "matchCode": "4546781",
-        "home": "Melbourne City FC",
-        "away": "Auckland",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (1:0) 1",
-        "ihtimal": "74.4186046511628",
-        "odds": "1.11",
-        "matchCount": "43",
-        "matchLink": "4546781",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "8/43",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.07,
-        "patternText": "276.267/399.987",
-        "patternInfo": {
-            "m": 64,
-            "s": 6,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 75
-    },
-    {
-        "date": "27.12.2026 07:00",
-        "league": "AVUS",
-        "matchCode": "4546781",
-        "home": "Melbourne City FC",
-        "away": "Auckland",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "76.74",
-        "odds": "1.10",
-        "matchCount": "43",
-        "matchLink": "4546781",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "8/43",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.64,
-        "patternText": "295.498/424.297",
-        "patternInfo": {
-            "m": 66,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 89.29
-        },
-        "aiScore": 76
-    },
-    {
-        "date": "27.12.2026 07:00",
-        "league": "AVUS",
-        "matchCode": "4546781",
-        "home": "Melbourne City FC",
-        "away": "Auckland",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "74.42",
-        "odds": "1.21",
-        "matchCount": "43",
-        "matchLink": "4546781",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "8/43",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.68,
-        "patternText": "288.017/419.335",
-        "patternInfo": {
-            "m": 66,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 66
-    },
-    {
-        "date": "27.12.2026 07:00",
-        "league": "AVUS",
-        "matchCode": "4546781",
-        "home": "Melbourne City FC",
-        "away": "Auckland",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "81.4",
-        "odds": "1.08",
-        "matchCount": "43",
-        "matchLink": "4546781",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "8/43",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 71.0,
-        "patternText": "198.227/279.183",
-        "patternInfo": {
-            "m": 70,
-            "s": 6,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 90
-    },
-    {
-        "date": "27.12.2026 07:00",
-        "league": "AVUS",
-        "matchCode": "4546781",
-        "home": "Melbourne City FC",
-        "away": "Auckland",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "74.42",
-        "odds": "1.19",
-        "matchCount": "43",
-        "matchLink": "4546781",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "8/43",
-        "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.73,
-        "patternText": "276.678/402.558",
-        "patternInfo": {
-            "m": 63,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 65
     },
     {
         "date": "27.12.2026 08:30",
@@ -2427,7 +2217,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 58
+        "aiScore": 59
     },
     {
         "date": "27.12.2026 12:00",
@@ -2457,7 +2247,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 55
+        "aiScore": 56
     },
     {
         "date": "27.12.2026 12:00",
@@ -3327,7 +3117,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "27.12.2026 14:00",
@@ -4227,7 +4017,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 63
+        "aiScore": 64
     },
     {
         "date": "27.12.2026 16:00",
@@ -4707,7 +4497,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 55
+        "aiScore": 56
     },
     {
         "date": "27.12.2026 18:00",
@@ -4737,7 +4527,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 65
     },
     {
         "date": "27.12.2026 18:00",
@@ -6087,7 +5877,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 52
+        "aiScore": 53
     },
     {
         "date": "28.12.2026 15:00",
@@ -7287,7 +7077,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 59
+        "aiScore": 60
     },
     {
         "date": "28.12.2026 18:00",
@@ -7767,7 +7557,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 58
     },
     {
         "date": "27.12.2026 12:30",
@@ -7887,7 +7677,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 54
+        "aiScore": 55
     },
     {
         "date": "27.12.2026 13:00",
@@ -8907,7 +8697,7 @@
             "e": 85,
             "b": 82.35
         },
-        "aiScore": 60
+        "aiScore": 61
     },
     {
         "date": "27.12.2026 11:00",
@@ -9987,7 +9777,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "26.12.2026 13:00",
@@ -10557,7 +10347,7 @@
             "e": 85,
             "b": 83.67
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "26.12.2026 14:00",
@@ -11697,7 +11487,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "26.12.2026 15:00",
@@ -12057,7 +11847,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 89
     },
     {
         "date": "26.12.2026 15:00",
@@ -12267,7 +12057,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 63
+        "aiScore": 64
     },
     {
         "date": "26.12.2026 15:00",
@@ -12657,7 +12447,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 88
     },
     {
         "date": "26.12.2026 15:00",
@@ -13797,7 +13587,7 @@
             "e": 85,
             "b": 83.33
         },
-        "aiScore": 62
+        "aiScore": 63
     },
     {
         "date": "26.12.2026 12:00",
@@ -15207,7 +14997,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 74
     },
     {
         "date": "26.12.2026 15:00",
@@ -15267,7 +15057,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 57
+        "aiScore": 58
     },
     {
         "date": "26.12.2026 15:00",
@@ -15567,7 +15357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 60
+        "aiScore": 61
     },
     {
         "date": "26.12.2026 12:30",
@@ -15597,7 +15387,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 89
     },
     {
         "date": "26.12.2026 12:30",
@@ -16557,7 +16347,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 59
+        "aiScore": 60
     },
     {
         "date": "26.12.2026 14:30",
@@ -16797,7 +16587,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "26.12.2026 12:30",
@@ -17607,7 +17397,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 53
+        "aiScore": 54
     },
     {
         "date": "26.12.2026 15:00",
@@ -17697,7 +17487,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 64
+        "aiScore": 65
     },
     {
         "date": "26.12.2026 17:15",
@@ -18027,7 +17817,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "26.12.2026 12:30",
@@ -18327,7 +18117,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 90
     },
     {
         "date": "26.12.2026 13:00",
@@ -18417,7 +18207,7 @@
             "e": 85,
             "b": 81.82
         },
-        "aiScore": 54
+        "aiScore": 55
     },
     {
         "date": "26.12.2026 15:00",
@@ -20037,7 +19827,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 56
+        "aiScore": 57
     },
     {
         "date": "26.12.2026 15:00",
@@ -20187,7 +19977,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 75
     },
     {
         "date": "26.12.2026 14:30",
@@ -21117,7 +20907,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 72
     },
     {
         "date": "26.12.2026 15:00",
@@ -22827,7 +22617,7 @@
             "e": 85,
             "b": 89.66
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "26.12.2026 15:00",
@@ -23337,7 +23127,7 @@
             "e": 85,
             "b": 86.36
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "26.12.2026 15:30",
@@ -24777,7 +24567,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 63
     },
     {
         "date": "26.12.2026 20:00",
@@ -25017,6 +24807,216 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 66
+    },
+    {
+        "date": "27.12.2026 07:00",
+        "league": "AVUS",
+        "matchCode": "4546781",
+        "home": "Melbourne City FC",
+        "away": "Auckland",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 1X",
+        "ihtimal": "74.19",
+        "odds": "1.14",
+        "matchCount": "31",
+        "matchLink": "4546781",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "6/31",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "27.12.2026 01:02",
+        "patternScore": 69.4,
+        "patternText": "304.481/438.708",
+        "patternInfo": {
+            "m": 65,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 73
+    },
+    {
+        "date": "27.12.2026 07:00",
+        "league": "AVUS",
+        "matchCode": "4546781",
+        "home": "Melbourne City FC",
+        "away": "Auckland",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (0:2) 2",
+        "ihtimal": "77.41935483870968",
+        "odds": "1.08",
+        "matchCount": "31",
+        "matchLink": "4546781",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "6/31",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "27.12.2026 01:02",
+        "patternScore": 69.34,
+        "patternText": "277.970/400.859",
+        "patternInfo": {
+            "m": 64,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 92.31
+        },
+        "aiScore": 80
+    },
+    {
+        "date": "27.12.2026 07:00",
+        "league": "AVUS",
+        "matchCode": "4546781",
+        "home": "Melbourne City FC",
+        "away": "Auckland",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (1:0) 1",
+        "ihtimal": "74.19354838709677",
+        "odds": "1.12",
+        "matchCount": "31",
+        "matchLink": "4546781",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "6/31",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "27.12.2026 01:02",
+        "patternScore": 68.99,
+        "patternText": "279.679/405.365",
+        "patternInfo": {
+            "m": 62,
+            "s": 3,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 71
+    },
+    {
+        "date": "27.12.2026 07:00",
+        "league": "AVUS",
+        "matchCode": "4546781",
+        "home": "Melbourne City FC",
+        "away": "Auckland",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "87.1",
+        "odds": "1.10",
+        "matchCount": "31",
+        "matchLink": "4546781",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "6/31",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "27.12.2026 01:02",
+        "patternScore": 70.43,
+        "patternText": "190.061/269.841",
+        "patternInfo": {
+            "m": 64,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 87
+    },
+    {
+        "date": "27.12.2026 07:00",
+        "league": "AVUS",
+        "matchCode": "4546781",
+        "home": "Melbourne City FC",
+        "away": "Auckland",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Both Teams to Score - Yes",
+        "ihtimal": "70.97",
+        "odds": "1.50",
+        "matchCount": "31",
+        "matchLink": "4546781",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "6/31",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "27.12.2026 01:02",
+        "patternScore": 67.88,
+        "patternText": "256.120/377.334",
+        "patternInfo": {
+            "m": 53,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 52
+    },
+    {
+        "date": "27.12.2026 07:00",
+        "league": "AVUS",
+        "matchCode": "4546781",
+        "home": "Melbourne City FC",
+        "away": "Auckland",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 12",
+        "ihtimal": "74.19",
+        "odds": "1.41",
+        "matchCount": "31",
+        "matchLink": "4546781",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "6/31",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "27.12.2026 01:02",
+        "patternScore": 68.27,
+        "patternText": "252.056/369.218",
+        "patternInfo": {
+            "m": 54,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 54
+    },
+    {
+        "date": "27.12.2026 07:00",
+        "league": "AVUS",
+        "matchCode": "4546781",
+        "home": "Melbourne City FC",
+        "away": "Auckland",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "83.87",
+        "odds": "1.20",
+        "matchCount": "31",
+        "matchLink": "4546781",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "6/31",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "27.12.2026 01:02",
+        "patternScore": 69.33,
+        "patternText": "174.507/251.696",
+        "patternInfo": {
+            "m": 62,
+            "s": 2,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 70
     }
 ]
