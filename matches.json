@@ -687,7 +687,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 58
+        "aiScore": 59
     },
     {
         "date": "26.12.2026 15:00",
@@ -1857,7 +1857,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "27.12.2026 14:00",
@@ -2067,7 +2067,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 92
     },
     {
         "date": "27.12.2026 14:00",
@@ -2157,7 +2157,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 67
     },
     {
         "date": "27.12.2026 14:00",
@@ -3507,7 +3507,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "27.12.2026 16:15",
@@ -3567,7 +3567,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 93
     },
     {
         "date": "27.12.2026 16:30",
@@ -4647,7 +4647,7 @@
             "e": 85,
             "b": 86.67
         },
-        "aiScore": 65
+        "aiScore": 66
     },
     {
         "date": "27.12.2026 20:30",
@@ -7407,7 +7407,7 @@
             "e": 85,
             "b": 82.35
         },
-        "aiScore": 60
+        "aiScore": 61
     },
     {
         "date": "27.12.2026 11:00",
@@ -7827,7 +7827,7 @@
             "e": 85,
             "b": 83.33
         },
-        "aiScore": 67
+        "aiScore": 68
     },
     {
         "date": "26.12.2026 13:00",
@@ -8127,7 +8127,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 65
     },
     {
         "date": "26.12.2026 08:40",
@@ -8487,7 +8487,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "26.12.2026 14:00",
@@ -9807,7 +9807,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "26.12.2026 15:00",
@@ -10647,7 +10647,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 63
+        "aiScore": 64
     },
     {
         "date": "26.12.2026 15:00",
@@ -12147,7 +12147,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 76
     },
     {
         "date": "26.12.2026 12:00",
@@ -12597,7 +12597,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 63
     },
     {
         "date": "26.12.2026 15:00",
@@ -15507,7 +15507,7 @@
             "e": 85,
             "b": 93.75
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "26.12.2026 15:00",
@@ -15927,7 +15927,7 @@
             "e": 85,
             "b": 83.33
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "26.12.2026 15:00",
@@ -17787,7 +17787,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "26.12.2026 15:00",
@@ -18327,7 +18327,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 56
     },
     {
         "date": "26.12.2026 14:30",
@@ -19767,7 +19767,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "26.12.2026 15:00",
@@ -24390,36 +24390,6 @@
         "aiScore": 86
     },
     {
-        "date": "27.12.2026 12:50",
-        "league": "BAE2",
-        "matchCode": "4574679",
-        "home": "Gulf United",
-        "away": "Dubai City",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "72.22",
-        "odds": "1.07",
-        "matchCount": "36",
-        "matchLink": "4574679",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.12.2026 07:08",
-        "patternScore": 70.47,
-        "patternText": "395.453/561.128",
-        "patternInfo": {
-            "m": 78,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 86.67
-        },
-        "aiScore": 77
-    },
-    {
         "date": "27.12.2026 13:00",
         "league": "TUN1",
         "matchCode": "4539682",
@@ -24898,5 +24868,65 @@
             "b": 100.0
         },
         "aiScore": 59
+    },
+    {
+        "date": "27.12.2026 12:50",
+        "league": "BAE2",
+        "matchCode": "4574679",
+        "home": "Gulf United",
+        "away": "Dubai City",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 1X",
+        "ihtimal": "78.43",
+        "odds": "1.06",
+        "matchCount": "51",
+        "matchLink": "4574679",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/51",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "27.12.2026 07:42",
+        "patternScore": 69.72,
+        "patternText": "335.067/480.561",
+        "patternInfo": {
+            "m": 67,
+            "s": 5,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 88
+    },
+    {
+        "date": "27.12.2026 12:50",
+        "league": "BAE2",
+        "matchCode": "4574679",
+        "home": "Gulf United",
+        "away": "Dubai City",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "72.55",
+        "odds": "1.38",
+        "matchCount": "51",
+        "matchLink": "4574679",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/51",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "27.12.2026 07:42",
+        "patternScore": 68.37,
+        "patternText": "302.549/442.525",
+        "patternInfo": {
+            "m": 60,
+            "s": 2,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 57
     }
 ]
