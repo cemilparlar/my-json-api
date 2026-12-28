@@ -499,7 +499,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.81,
-        "patternText": "248.436/345.962",
+        "patternText": "248.450/345.976",
         "patternInfo": {
             "m": 82,
             "s": 10,
@@ -529,7 +529,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.8,
-        "patternText": "244.916/361.228",
+        "patternText": "244.930/361.242",
         "patternInfo": {
             "m": 66,
             "s": 2,
@@ -559,7 +559,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.66,
-        "patternText": "247.786/366.226",
+        "patternText": "247.800/366.240",
         "patternInfo": {
             "m": 72,
             "s": 2,
@@ -589,7 +589,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 64.22,
-        "patternText": "292.289/455.124",
+        "patternText": "292.303/455.138",
         "patternInfo": {
             "m": 64,
             "s": 2,
@@ -619,7 +619,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 57.65,
-        "patternText": "252.275/437.635",
+        "patternText": "252.281/437.641",
         "patternInfo": {
             "m": 71,
             "s": 5,
@@ -769,7 +769,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.98,
-        "patternText": "194.528/277.979",
+        "patternText": "194.542/277.993",
         "patternInfo": {
             "m": 72,
             "s": 5,
@@ -799,7 +799,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.75,
-        "patternText": "161.118/237.825",
+        "patternText": "161.128/237.835",
         "patternInfo": {
             "m": 62,
             "s": 2,
@@ -1018,36 +1018,6 @@
             "b": 100.0
         },
         "aiScore": 84
-    },
-    {
-        "date": "27.12.2026 09:00",
-        "league": "AVUS",
-        "matchCode": "4546782",
-        "home": "Adelaide United",
-        "away": "Central Coast Mariners",
-        "firstHalf": "1 - 0",
-        "finalScore": "3 - 0",
-        "prediction": "Under 4.5 Goals",
-        "ihtimal": "100.0",
-        "odds": "1.14",
-        "matchCount": "3",
-        "matchLink": "4546782",
-        "status": "Won",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "27.12.2026 07:24",
-        "patternScore": 58.44,
-        "patternText": "273.279/467.623",
-        "patternInfo": {
-            "m": 68,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 68
     },
     {
         "date": "27.12.2026 13:00",
@@ -1459,7 +1429,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.42,
-        "patternText": "208.839/305.252",
+        "patternText": "208.849/305.262",
         "patternInfo": {
             "m": 51,
             "s": 1,
@@ -1489,7 +1459,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.77,
-        "patternText": "202.573/298.902",
+        "patternText": "202.583/298.912",
         "patternInfo": {
             "m": 50,
             "s": 1,
@@ -1519,7 +1489,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.37,
-        "patternText": "204.641/299.312",
+        "patternText": "204.651/299.322",
         "patternInfo": {
             "m": 52,
             "s": 2,
@@ -1925,14 +1895,14 @@
         "matchCode": "4556575",
         "home": "Musanze",
         "away": "Bugesera",
-        "firstHalf": "-",
-        "finalScore": "-",
+        "firstHalf": "1 - 0",
+        "finalScore": "1 - 1",
         "prediction": "Double Chance 1X",
         "ihtimal": "71.74",
         "odds": "1.13",
         "matchCount": "92",
         "matchLink": "4556575",
-        "status": "Pending",
+        "status": "Won",
         "predictedScore": "1-0",
         "predictedScoreText": "16/92",
         "mbs": 3,
@@ -3709,7 +3679,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.91,
-        "patternText": "275.333/388.265",
+        "patternText": "275.341/388.273",
         "patternInfo": {
             "m": 57,
             "s": 4,
@@ -3739,7 +3709,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.3,
-        "patternText": "224.133/318.831",
+        "patternText": "224.139/318.837",
         "patternInfo": {
             "m": 53,
             "s": 2,
@@ -4437,7 +4407,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "27.12.2026 18:15",
@@ -4557,7 +4527,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "27.12.2026 17:00",
@@ -5389,7 +5359,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.99,
-        "patternText": "350.070/500.191",
+        "patternText": "350.096/500.217",
         "patternInfo": {
             "m": 97,
             "s": 3,
@@ -5418,8 +5388,8 @@
         "mbs": 1,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 68.49,
-        "patternText": "256.621/374.658",
+        "patternScore": 68.5,
+        "patternText": "256.631/374.668",
         "patternInfo": {
             "m": 86,
             "s": 1,
@@ -5449,7 +5419,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.6,
-        "patternText": "278.508/400.172",
+        "patternText": "278.512/400.176",
         "patternInfo": {
             "m": 96,
             "s": 8,
@@ -5479,7 +5449,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.83,
-        "patternText": "200.793/283.488",
+        "patternText": "200.797/283.492",
         "patternInfo": {
             "m": 69,
             "s": 5,
@@ -5509,7 +5479,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.72,
-        "patternText": "273.188/391.837",
+        "patternText": "273.192/391.841",
         "patternInfo": {
             "m": 76,
             "s": 9,
@@ -5539,7 +5509,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.67,
-        "patternText": "258.517/376.459",
+        "patternText": "258.521/376.463",
         "patternInfo": {
             "m": 69,
             "s": 5,
@@ -5569,7 +5539,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.35,
-        "patternText": "263.047/379.297",
+        "patternText": "263.053/379.303",
         "patternInfo": {
             "m": 67,
             "s": 6,
@@ -5599,7 +5569,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.09,
-        "patternText": "249.627/366.636",
+        "patternText": "249.631/366.640",
         "patternInfo": {
             "m": 66,
             "s": 5,
@@ -5629,7 +5599,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 66.96,
-        "patternText": "253.271/378.217",
+        "patternText": "253.275/378.221",
         "patternInfo": {
             "m": 68,
             "s": 1,
@@ -5658,8 +5628,8 @@
         "mbs": 1,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 69.28,
-        "patternText": "366.065/528.348",
+        "patternScore": 69.29,
+        "patternText": "366.073/528.356",
         "patternInfo": {
             "m": 90,
             "s": 4,
@@ -5689,7 +5659,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.17,
-        "patternText": "199.718/292.973",
+        "patternText": "199.720/292.975",
         "patternInfo": {
             "m": 86,
             "s": 4,
@@ -5719,7 +5689,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.15,
-        "patternText": "307.038/450.527",
+        "patternText": "307.042/450.531",
         "patternInfo": {
             "m": 87,
             "s": 4,
@@ -5749,7 +5719,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.1,
-        "patternText": "287.428/422.087",
+        "patternText": "287.434/422.093",
         "patternInfo": {
             "m": 75,
             "s": 3,
@@ -5779,7 +5749,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.12,
-        "patternText": "291.625/434.461",
+        "patternText": "291.629/434.465",
         "patternInfo": {
             "m": 85,
             "s": 1,
@@ -5809,7 +5779,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.28,
-        "patternText": "526.646/749.309",
+        "patternText": "526.660/749.323",
         "patternInfo": {
             "m": 114,
             "s": 2,
@@ -5839,7 +5809,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.65,
-        "patternText": "398.311/580.220",
+        "patternText": "398.319/580.228",
         "patternInfo": {
             "m": 93,
             "s": 3,
@@ -5869,7 +5839,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.78,
-        "patternText": "454.716/651.662",
+        "patternText": "454.726/651.672",
         "patternInfo": {
             "m": 116,
             "s": 6,
@@ -5899,7 +5869,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.15,
-        "patternText": "437.911/633.263",
+        "patternText": "437.919/633.271",
         "patternInfo": {
             "m": 123,
             "s": 9,
@@ -5929,7 +5899,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.86,
-        "patternText": "264.585/389.888",
+        "patternText": "264.589/389.892",
         "patternInfo": {
             "m": 94,
             "s": 6,
@@ -5959,7 +5929,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.41,
-        "patternText": "312.179/449.779",
+        "patternText": "312.183/449.783",
         "patternInfo": {
             "m": 114,
             "s": 6,
@@ -5989,7 +5959,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.3,
-        "patternText": "287.264/420.600",
+        "patternText": "287.268/420.604",
         "patternInfo": {
             "m": 108,
             "s": 5,
@@ -6019,7 +5989,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.42,
-        "patternText": "328.074/465.872",
+        "patternText": "328.082/465.880",
         "patternInfo": {
             "m": 98,
             "s": 2,
@@ -6049,7 +6019,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.68,
-        "patternText": "240.584/350.321",
+        "patternText": "240.588/350.325",
         "patternInfo": {
             "m": 82,
             "s": 1,
@@ -6079,7 +6049,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.5,
-        "patternText": "244.265/356.601",
+        "patternText": "244.273/356.609",
         "patternInfo": {
             "m": 72,
             "s": 3,
@@ -6087,7 +6057,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "29.12.2026 19:45",
@@ -6109,7 +6079,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.37,
-        "patternText": "234.643/343.175",
+        "patternText": "234.647/343.179",
         "patternInfo": {
             "m": 73,
             "s": 5,
@@ -6139,7 +6109,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.27,
-        "patternText": "264.796/382.264",
+        "patternText": "264.800/382.268",
         "patternInfo": {
             "m": 91,
             "s": 3,
@@ -6169,7 +6139,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.24,
-        "patternText": "271.126/391.563",
+        "patternText": "271.130/391.567",
         "patternInfo": {
             "m": 87,
             "s": 13,
@@ -6177,7 +6147,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "29.12.2026 19:45",
@@ -6198,8 +6168,8 @@
         "mbs": 2,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 69.57,
-        "patternText": "276.127/396.878",
+        "patternScore": 69.58,
+        "patternText": "276.133/396.884",
         "patternInfo": {
             "m": 92,
             "s": 5,
@@ -6229,7 +6199,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.36,
-        "patternText": "330.772/470.127",
+        "patternText": "330.780/470.135",
         "patternInfo": {
             "m": 102,
             "s": 1,
@@ -6259,7 +6229,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.04,
-        "patternText": "234.829/340.115",
+        "patternText": "234.833/340.119",
         "patternInfo": {
             "m": 71,
             "s": 4,
@@ -6289,7 +6259,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.15,
-        "patternText": "250.645/362.467",
+        "patternText": "250.649/362.471",
         "patternInfo": {
             "m": 86,
             "s": 6,
@@ -6319,7 +6289,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.21,
-        "patternText": "175.410/249.836",
+        "patternText": "175.412/249.838",
         "patternInfo": {
             "m": 77,
             "s": 12,
@@ -6349,7 +6319,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.72,
-        "patternText": "243.832/354.807",
+        "patternText": "243.836/354.811",
         "patternInfo": {
             "m": 75,
             "s": 1,
@@ -6379,7 +6349,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.13,
-        "patternText": "249.274/365.881",
+        "patternText": "249.282/365.889",
         "patternInfo": {
             "m": 79,
             "s": 6,
@@ -6409,7 +6379,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.44,
-        "patternText": "170.610/245.692",
+        "patternText": "170.620/245.702",
         "patternInfo": {
             "m": 66,
             "s": 3,
@@ -6439,7 +6409,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.71,
-        "patternText": "151.751/220.846",
+        "patternText": "151.759/220.854",
         "patternInfo": {
             "m": 68,
             "s": 3,
@@ -6469,7 +6439,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.43,
-        "patternText": "271.305/396.466",
+        "patternText": "271.315/396.476",
         "patternInfo": {
             "m": 84,
             "s": 10,
@@ -6499,7 +6469,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.72,
-        "patternText": "248.188/366.481",
+        "patternText": "248.198/366.491",
         "patternInfo": {
             "m": 71,
             "s": 3,
@@ -6529,7 +6499,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.45,
-        "patternText": "294.391/423.899",
+        "patternText": "294.405/423.913",
         "patternInfo": {
             "m": 98,
             "s": 4,
@@ -6559,7 +6529,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.03,
-        "patternText": "284.893/412.685",
+        "patternText": "284.903/412.695",
         "patternInfo": {
             "m": 88,
             "s": 7,
@@ -6589,7 +6559,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.71,
-        "patternText": "220.446/307.420",
+        "patternText": "220.450/307.424",
         "patternInfo": {
             "m": 89,
             "s": 9,
@@ -6619,7 +6589,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.8,
-        "patternText": "278.085/398.431",
+        "patternText": "278.089/398.435",
         "patternInfo": {
             "m": 97,
             "s": 6,
@@ -6649,7 +6619,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.13,
-        "patternText": "252.898/371.222",
+        "patternText": "252.902/371.226",
         "patternInfo": {
             "m": 80,
             "s": 10,
@@ -6679,7 +6649,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.8,
-        "patternText": "234.406/326.450",
+        "patternText": "234.410/326.454",
         "patternInfo": {
             "m": 98,
             "s": 5,
@@ -6709,7 +6679,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.49,
-        "patternText": "277.691/399.636",
+        "patternText": "277.701/399.646",
         "patternInfo": {
             "m": 101,
             "s": 6,
@@ -6739,7 +6709,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.92,
-        "patternText": "172.448/246.647",
+        "patternText": "172.450/246.649",
         "patternInfo": {
             "m": 82,
             "s": 8,
@@ -6769,7 +6739,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.73,
-        "patternText": "266.206/387.338",
+        "patternText": "266.210/387.342",
         "patternInfo": {
             "m": 90,
             "s": 3,
@@ -6799,7 +6769,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.27,
-        "patternText": "209.539/294.020",
+        "patternText": "209.543/294.024",
         "patternInfo": {
             "m": 86,
             "s": 8,
@@ -6829,7 +6799,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.63,
-        "patternText": "271.937/390.553",
+        "patternText": "271.941/390.557",
         "patternInfo": {
             "m": 92,
             "s": 7,
@@ -6859,7 +6829,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.71,
-        "patternText": "274.951/394.414",
+        "patternText": "274.957/394.420",
         "patternInfo": {
             "m": 98,
             "s": 11,
@@ -6889,7 +6859,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.2,
-        "patternText": "336.880/479.889",
+        "patternText": "336.888/479.897",
         "patternInfo": {
             "m": 92,
             "s": 8,
@@ -6919,7 +6889,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.6,
-        "patternText": "277.048/398.048",
+        "patternText": "277.052/398.052",
         "patternInfo": {
             "m": 90,
             "s": 12,
@@ -6949,7 +6919,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.61,
-        "patternText": "263.117/383.507",
+        "patternText": "263.125/383.515",
         "patternInfo": {
             "m": 85,
             "s": 6,
@@ -6979,7 +6949,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.81,
-        "patternText": "282.273/404.329",
+        "patternText": "282.279/404.335",
         "patternInfo": {
             "m": 87,
             "s": 10,
@@ -7009,7 +6979,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.99,
-        "patternText": "319.744/456.858",
+        "patternText": "319.752/456.866",
         "patternInfo": {
             "m": 92,
             "s": 3,
@@ -7039,7 +7009,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.95,
-        "patternText": "169.717/242.628",
+        "patternText": "169.719/242.630",
         "patternInfo": {
             "m": 88,
             "s": 6,
@@ -7069,7 +7039,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.14,
-        "patternText": "226.749/332.778",
+        "patternText": "226.753/332.782",
         "patternInfo": {
             "m": 63,
             "s": 2,
@@ -7099,7 +7069,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.12,
-        "patternText": "154.066/222.889",
+        "patternText": "154.068/222.891",
         "patternInfo": {
             "m": 73,
             "s": 9,
@@ -7129,7 +7099,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.48,
-        "patternText": "157.457/226.631",
+        "patternText": "157.459/226.633",
         "patternInfo": {
             "m": 68,
             "s": 2,
@@ -7159,7 +7129,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.74,
-        "patternText": "159.886/229.257",
+        "patternText": "159.888/229.259",
         "patternInfo": {
             "m": 71,
             "s": 3,
@@ -7189,7 +7159,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.32,
-        "patternText": "243.920/351.885",
+        "patternText": "243.924/351.889",
         "patternInfo": {
             "m": 71,
             "s": 11,
@@ -7219,7 +7189,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.19,
-        "patternText": "167.732/238.956",
+        "patternText": "167.734/238.958",
         "patternInfo": {
             "m": 75,
             "s": 3,
@@ -7249,7 +7219,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.84,
-        "patternText": "275.533/400.252",
+        "patternText": "275.537/400.256",
         "patternInfo": {
             "m": 96,
             "s": 9,
@@ -7279,7 +7249,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.1,
-        "patternText": "262.395/379.727",
+        "patternText": "262.401/379.733",
         "patternInfo": {
             "m": 77,
             "s": 5,
@@ -7309,7 +7279,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.48,
-        "patternText": "254.743/371.987",
+        "patternText": "254.751/371.995",
         "patternInfo": {
             "m": 79,
             "s": 2,
@@ -7339,7 +7309,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.64,
-        "patternText": "225.097/314.198",
+        "patternText": "225.101/314.202",
         "patternInfo": {
             "m": 85,
             "s": 2,
@@ -7369,7 +7339,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.12,
-        "patternText": "242.975/351.534",
+        "patternText": "242.979/351.538",
         "patternInfo": {
             "m": 76,
             "s": 1,
@@ -7399,7 +7369,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.77,
-        "patternText": "175.692/248.270",
+        "patternText": "175.698/248.276",
         "patternInfo": {
             "m": 79,
             "s": 12,
@@ -7429,7 +7399,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.12,
-        "patternText": "266.965/386.220",
+        "patternText": "266.969/386.224",
         "patternInfo": {
             "m": 93,
             "s": 2,
@@ -7459,7 +7429,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.16,
-        "patternText": "209.195/293.970",
+        "patternText": "209.199/293.974",
         "patternInfo": {
             "m": 83,
             "s": 1,
@@ -7489,7 +7459,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.12,
-        "patternText": "240.362/347.748",
+        "patternText": "240.366/347.752",
         "patternInfo": {
             "m": 74,
             "s": 1,
@@ -7519,7 +7489,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.98,
-        "patternText": "244.530/354.504",
+        "patternText": "244.534/354.508",
         "patternInfo": {
             "m": 72,
             "s": 3,
@@ -7549,7 +7519,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.93,
-        "patternText": "280.323/400.848",
+        "patternText": "280.327/400.852",
         "patternInfo": {
             "m": 95,
             "s": 10,
@@ -7579,7 +7549,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.27,
-        "patternText": "162.396/234.437",
+        "patternText": "162.398/234.439",
         "patternInfo": {
             "m": 77,
             "s": 4,
@@ -7609,7 +7579,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.39,
-        "patternText": "162.770/227.999",
+        "patternText": "162.780/228.009",
         "patternInfo": {
             "m": 88,
             "s": 8,
@@ -7639,7 +7609,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.92,
-        "patternText": "258.393/374.940",
+        "patternText": "258.403/374.950",
         "patternInfo": {
             "m": 88,
             "s": 6,
@@ -7669,7 +7639,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.49,
-        "patternText": "281.224/404.702",
+        "patternText": "281.234/404.712",
         "patternInfo": {
             "m": 95,
             "s": 7,
@@ -7699,7 +7669,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.74,
-        "patternText": "177.377/254.334",
+        "patternText": "177.385/254.342",
         "patternInfo": {
             "m": 87,
             "s": 1,
@@ -7729,7 +7699,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.46,
-        "patternText": "150.247/213.242",
+        "patternText": "150.249/213.244",
         "patternInfo": {
             "m": 72,
             "s": 9,
@@ -7759,7 +7729,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.15,
-        "patternText": "249.615/360.987",
+        "patternText": "249.619/360.991",
         "patternInfo": {
             "m": 84,
             "s": 3,
@@ -7789,7 +7759,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.1,
-        "patternText": "247.065/362.796",
+        "patternText": "247.069/362.800",
         "patternInfo": {
             "m": 80,
             "s": 11,
@@ -7819,7 +7789,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.35,
-        "patternText": "215.018/301.359",
+        "patternText": "215.022/301.363",
         "patternInfo": {
             "m": 93,
             "s": 1,
@@ -7849,7 +7819,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.62,
-        "patternText": "141.654/206.420",
+        "patternText": "141.656/206.422",
         "patternInfo": {
             "m": 70,
             "s": 1,
@@ -7879,7 +7849,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.68,
-        "patternText": "108.352/155.493",
+        "patternText": "108.354/155.495",
         "patternInfo": {
             "m": 79,
             "s": 9,
@@ -7909,7 +7879,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.05,
-        "patternText": "339.140/484.130",
+        "patternText": "339.148/484.138",
         "patternInfo": {
             "m": 103,
             "s": 4,
@@ -7939,7 +7909,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.18,
-        "patternText": "247.378/362.850",
+        "patternText": "247.382/362.854",
         "patternInfo": {
             "m": 89,
             "s": 4,
@@ -7969,7 +7939,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.42,
-        "patternText": "105.938/152.615",
+        "patternText": "105.940/152.617",
         "patternInfo": {
             "m": 77,
             "s": 6,
@@ -7999,7 +7969,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.89,
-        "patternText": "289.401/420.071",
+        "patternText": "289.405/420.075",
         "patternInfo": {
             "m": 104,
             "s": 8,
@@ -8029,7 +7999,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.7,
-        "patternText": "336.268/475.627",
+        "patternText": "336.276/475.635",
         "patternInfo": {
             "m": 103,
             "s": 13,
@@ -8059,7 +8029,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.68,
-        "patternText": "240.490/350.174",
+        "patternText": "240.494/350.178",
         "patternInfo": {
             "m": 79,
             "s": 3,
@@ -8089,7 +8059,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.59,
-        "patternText": "267.660/384.647",
+        "patternText": "267.664/384.651",
         "patternInfo": {
             "m": 91,
             "s": 5,
@@ -8119,7 +8089,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.64,
-        "patternText": "268.859/391.677",
+        "patternText": "268.863/391.681",
         "patternInfo": {
             "m": 91,
             "s": 12,
@@ -8149,7 +8119,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.89,
-        "patternText": "267.053/387.643",
+        "patternText": "267.057/387.647",
         "patternInfo": {
             "m": 89,
             "s": 2,
@@ -8179,7 +8149,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.45,
-        "patternText": "244.639/352.248",
+        "patternText": "244.643/352.252",
         "patternInfo": {
             "m": 73,
             "s": 9,
@@ -8209,7 +8179,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.52,
-        "patternText": "252.602/368.665",
+        "patternText": "252.606/368.669",
         "patternInfo": {
             "m": 77,
             "s": 6,
@@ -8239,7 +8209,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.78,
-        "patternText": "270.955/388.325",
+        "patternText": "270.961/388.331",
         "patternInfo": {
             "m": 83,
             "s": 1,
@@ -8269,7 +8239,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.94,
-        "patternText": "244.064/359.214",
+        "patternText": "244.068/359.218",
         "patternInfo": {
             "m": 70,
             "s": 1,
@@ -8299,7 +8269,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.42,
-        "patternText": "341.797/485.398",
+        "patternText": "341.805/485.406",
         "patternInfo": {
             "m": 100,
             "s": 5,
@@ -8329,7 +8299,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.62,
-        "patternText": "269.608/387.250",
+        "patternText": "269.612/387.254",
         "patternInfo": {
             "m": 88,
             "s": 9,
@@ -8359,7 +8329,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.69,
-        "patternText": "270.659/394.033",
+        "patternText": "270.663/394.037",
         "patternInfo": {
             "m": 89,
             "s": 14,
@@ -8367,7 +8337,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "29.12.2026 19:45",
@@ -8389,7 +8359,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.56,
-        "patternText": "175.950/249.363",
+        "patternText": "175.956/249.369",
         "patternInfo": {
             "m": 82,
             "s": 13,
@@ -8419,7 +8389,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.78,
-        "patternText": "354.159/500.370",
+        "patternText": "354.167/500.378",
         "patternInfo": {
             "m": 102,
             "s": 11,
@@ -8449,7 +8419,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.94,
-        "patternText": "251.002/364.073",
+        "patternText": "251.006/364.077",
         "patternInfo": {
             "m": 72,
             "s": 7,
@@ -8479,7 +8449,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.15,
-        "patternText": "248.915/359.942",
+        "patternText": "248.919/359.946",
         "patternInfo": {
             "m": 83,
             "s": 14,
@@ -8509,7 +8479,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.1,
-        "patternText": "216.939/305.112",
+        "patternText": "216.949/305.122",
         "patternInfo": {
             "m": 91,
             "s": 9,
@@ -8539,7 +8509,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.42,
-        "patternText": "243.434/355.806",
+        "patternText": "243.438/355.810",
         "patternInfo": {
             "m": 80,
             "s": 3,
@@ -8569,7 +8539,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.03,
-        "patternText": "179.661/252.926",
+        "patternText": "179.663/252.928",
         "patternInfo": {
             "m": 92,
             "s": 11,
@@ -8599,7 +8569,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.9,
-        "patternText": "231.957/341.630",
+        "patternText": "231.961/341.634",
         "patternInfo": {
             "m": 61,
             "s": 2,
@@ -8629,7 +8599,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.39,
-        "patternText": "276.727/398.776",
+        "patternText": "276.733/398.782",
         "patternInfo": {
             "m": 90,
             "s": 6,
@@ -8659,7 +8629,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.21,
-        "patternText": "158.653/229.231",
+        "patternText": "158.655/229.233",
         "patternInfo": {
             "m": 84,
             "s": 2,
@@ -8689,7 +8659,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.22,
-        "patternText": "156.387/222.713",
+        "patternText": "156.389/222.715",
         "patternInfo": {
             "m": 77,
             "s": 7,
@@ -8719,7 +8689,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.93,
-        "patternText": "261.843/379.879",
+        "patternText": "261.847/379.883",
         "patternInfo": {
             "m": 91,
             "s": 3,
@@ -8749,7 +8719,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.97,
-        "patternText": "276.167/400.436",
+        "patternText": "276.171/400.440",
         "patternInfo": {
             "m": 87,
             "s": 2,
@@ -8779,7 +8749,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.65,
-        "patternText": "277.047/397.789",
+        "patternText": "277.053/397.795",
         "patternInfo": {
             "m": 85,
             "s": 8,
@@ -8809,7 +8779,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.48,
-        "patternText": "348.102/493.877",
+        "patternText": "348.120/493.895",
         "patternInfo": {
             "m": 110,
             "s": 6,
@@ -8839,7 +8809,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.48,
-        "patternText": "341.230/484.170",
+        "patternText": "341.242/484.182",
         "patternInfo": {
             "m": 109,
             "s": 2,
@@ -8869,7 +8839,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.21,
-        "patternText": "243.519/351.854",
+        "patternText": "243.527/351.862",
         "patternInfo": {
             "m": 77,
             "s": 7,
@@ -8899,7 +8869,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.53,
-        "patternText": "269.290/387.298",
+        "patternText": "269.298/387.306",
         "patternInfo": {
             "m": 91,
             "s": 6,
@@ -8929,7 +8899,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.29,
-        "patternText": "280.107/404.229",
+        "patternText": "280.115/404.237",
         "patternInfo": {
             "m": 102,
             "s": 8,
@@ -8959,7 +8929,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.88,
-        "patternText": "252.719/366.902",
+        "patternText": "252.727/366.910",
         "patternInfo": {
             "m": 85,
             "s": 7,
@@ -8989,7 +8959,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.29,
-        "patternText": "257.175/376.598",
+        "patternText": "257.183/376.606",
         "patternInfo": {
             "m": 87,
             "s": 4,
@@ -9019,7 +8989,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.06,
-        "patternText": "183.816/258.669",
+        "patternText": "183.824/258.677",
         "patternInfo": {
             "m": 87,
             "s": 15,
@@ -9049,7 +9019,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.79,
-        "patternText": "152.346/218.287",
+        "patternText": "152.350/218.291",
         "patternInfo": {
             "m": 72,
             "s": 7,
@@ -9079,7 +9049,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.78,
-        "patternText": "277.595/397.813",
+        "patternText": "277.603/397.821",
         "patternInfo": {
             "m": 100,
             "s": 8,
@@ -9109,7 +9079,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.96,
-        "patternText": "273.567/396.723",
+        "patternText": "273.575/396.731",
         "patternInfo": {
             "m": 105,
             "s": 7,
@@ -9139,7 +9109,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.81,
-        "patternText": "259.293/376.838",
+        "patternText": "259.305/376.850",
         "patternInfo": {
             "m": 97,
             "s": 6,
@@ -9169,7 +9139,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.5,
-        "patternText": "338.691/480.410",
+        "patternText": "338.699/480.418",
         "patternInfo": {
             "m": 89,
             "s": 4,
@@ -9199,7 +9169,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.79,
-        "patternText": "253.223/368.127",
+        "patternText": "253.227/368.131",
         "patternInfo": {
             "m": 78,
             "s": 11,
@@ -9229,7 +9199,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.06,
-        "patternText": "281.940/402.448",
+        "patternText": "281.944/402.452",
         "patternInfo": {
             "m": 98,
             "s": 15,
@@ -9259,7 +9229,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.38,
-        "patternText": "267.185/385.080",
+        "patternText": "267.189/385.084",
         "patternInfo": {
             "m": 84,
             "s": 3,
@@ -9289,7 +9259,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.55,
-        "patternText": "286.256/417.568",
+        "patternText": "286.260/417.572",
         "patternInfo": {
             "m": 84,
             "s": 6,
@@ -9319,7 +9289,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.4,
-        "patternText": "272.262/398.019",
+        "patternText": "272.266/398.023",
         "patternInfo": {
             "m": 74,
             "s": 4,
@@ -9349,7 +9319,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.2,
-        "patternText": "290.623/419.950",
+        "patternText": "290.627/419.954",
         "patternInfo": {
             "m": 93,
             "s": 18,
@@ -9379,7 +9349,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.54,
-        "patternText": "271.924/402.587",
+        "patternText": "271.928/402.591",
         "patternInfo": {
             "m": 83,
             "s": 6,
@@ -9409,7 +9379,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.15,
-        "patternText": "92.136/137.215",
+        "patternText": "92.138/137.217",
         "patternInfo": {
             "m": 56,
             "s": 5,
@@ -9439,7 +9409,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.16,
-        "patternText": "177.541/256.715",
+        "patternText": "177.547/256.721",
         "patternInfo": {
             "m": 63,
             "s": 4,
@@ -9468,8 +9438,8 @@
         "mbs": 1,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 64.02,
-        "patternText": "286.133/446.910",
+        "patternScore": 64.03,
+        "patternText": "286.137/446.914",
         "patternInfo": {
             "m": 79,
             "s": 3,
@@ -9499,7 +9469,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 65.95,
-        "patternText": "341.127/517.235",
+        "patternText": "341.131/517.239",
         "patternInfo": {
             "m": 103,
             "s": 4,
@@ -9529,7 +9499,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 63.99,
-        "patternText": "312.680/488.633",
+        "patternText": "312.684/488.637",
         "patternInfo": {
             "m": 91,
             "s": 2,
@@ -9559,7 +9529,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.23,
-        "patternText": "243.420/351.613",
+        "patternText": "243.428/351.621",
         "patternInfo": {
             "m": 75,
             "s": 5,
@@ -9589,7 +9559,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.14,
-        "patternText": "280.734/400.231",
+        "patternText": "280.742/400.239",
         "patternInfo": {
             "m": 95,
             "s": 13,
@@ -9619,7 +9589,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.78,
-        "patternText": "264.892/385.109",
+        "patternText": "264.904/385.121",
         "patternInfo": {
             "m": 86,
             "s": 7,
@@ -9649,7 +9619,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.36,
-        "patternText": "286.399/407.043",
+        "patternText": "286.409/407.053",
         "patternInfo": {
             "m": 92,
             "s": 13,
@@ -9679,7 +9649,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.22,
-        "patternText": "253.952/372.267",
+        "patternText": "253.960/372.275",
         "patternInfo": {
             "m": 78,
             "s": 9,
@@ -9709,7 +9679,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.03,
-        "patternText": "210.648/309.654",
+        "patternText": "210.652/309.658",
         "patternInfo": {
             "m": 65,
             "s": 4,
@@ -9739,7 +9709,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.25,
-        "patternText": "141.222/201.038",
+        "patternText": "141.224/201.040",
         "patternInfo": {
             "m": 61,
             "s": 4,
@@ -9769,7 +9739,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 58.07,
-        "patternText": "248.892/428.574",
+        "patternText": "248.894/428.576",
         "patternInfo": {
             "m": 92,
             "s": 1,
@@ -9799,7 +9769,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 64.13,
-        "patternText": "262.959/410.016",
+        "patternText": "262.963/410.020",
         "patternInfo": {
             "m": 83,
             "s": 1,
@@ -9859,7 +9829,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 64.65,
-        "patternText": "273.003/422.280",
+        "patternText": "273.007/422.284",
         "patternInfo": {
             "m": 85,
             "s": 8,
@@ -9919,7 +9889,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 65.21,
-        "patternText": "296.299/454.392",
+        "patternText": "296.303/454.396",
         "patternInfo": {
             "m": 93,
             "s": 5,
@@ -9949,7 +9919,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.24,
-        "patternText": "196.242/275.468",
+        "patternText": "196.254/275.480",
         "patternInfo": {
             "m": 84,
             "s": 1,
@@ -9978,8 +9948,8 @@
         "mbs": 1,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 68.36,
-        "patternText": "234.464/342.960",
+        "patternScore": 68.37,
+        "patternText": "234.474/342.970",
         "patternInfo": {
             "m": 86,
             "s": 1,
@@ -10009,7 +9979,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.46,
-        "patternText": "142.033/201.572",
+        "patternText": "142.041/201.580",
         "patternInfo": {
             "m": 77,
             "s": 5,
@@ -10039,7 +10009,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.71,
-        "patternText": "230.922/336.101",
+        "patternText": "230.932/336.111",
         "patternInfo": {
             "m": 86,
             "s": 4,
@@ -10047,7 +10017,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "29.12.2026 20:15",
@@ -10069,7 +10039,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.8,
-        "patternText": "227.712/335.875",
+        "patternText": "227.722/335.885",
         "patternInfo": {
             "m": 88,
             "s": 4,
@@ -10099,7 +10069,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.58,
-        "patternText": "213.673/316.182",
+        "patternText": "213.677/316.186",
         "patternInfo": {
             "m": 59,
             "s": 5,
@@ -10128,8 +10098,8 @@
         "mbs": 1,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 70.25,
-        "patternText": "318.654/453.569",
+        "patternScore": 70.26,
+        "patternText": "318.662/453.577",
         "patternInfo": {
             "m": 86,
             "s": 11,
@@ -10159,7 +10129,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.42,
-        "patternText": "218.793/324.540",
+        "patternText": "218.797/324.544",
         "patternInfo": {
             "m": 68,
             "s": 9,
@@ -10189,7 +10159,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.2,
-        "patternText": "220.295/327.832",
+        "patternText": "220.299/327.836",
         "patternInfo": {
             "m": 68,
             "s": 6,
@@ -10219,7 +10189,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.64,
-        "patternText": "255.465/372.208",
+        "patternText": "255.475/372.218",
         "patternInfo": {
             "m": 85,
             "s": 13,
@@ -10249,7 +10219,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.0,
-        "patternText": "345.562/493.639",
+        "patternText": "345.570/493.647",
         "patternInfo": {
             "m": 94,
             "s": 6,
@@ -10279,7 +10249,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.9,
-        "patternText": "166.252/241.312",
+        "patternText": "166.254/241.314",
         "patternInfo": {
             "m": 78,
             "s": 11,
@@ -10309,7 +10279,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.78,
-        "patternText": "101.836/148.051",
+        "patternText": "101.838/148.053",
         "patternInfo": {
             "m": 70,
             "s": 9,
@@ -10339,7 +10309,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.86,
-        "patternText": "275.885/400.636",
+        "patternText": "275.889/400.640",
         "patternInfo": {
             "m": 84,
             "s": 3,
@@ -10369,7 +10339,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.04,
-        "patternText": "248.484/370.659",
+        "patternText": "248.488/370.663",
         "patternInfo": {
             "m": 68,
             "s": 1,
@@ -10399,7 +10369,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.88,
-        "patternText": "241.274/345.290",
+        "patternText": "241.278/345.294",
         "patternInfo": {
             "m": 83,
             "s": 13,
@@ -10429,7 +10399,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.92,
-        "patternText": "203.952/295.914",
+        "patternText": "203.954/295.916",
         "patternInfo": {
             "m": 84,
             "s": 14,
@@ -10459,7 +10429,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.57,
-        "patternText": "278.489/412.171",
+        "patternText": "278.493/412.175",
         "patternInfo": {
             "m": 78,
             "s": 3,
@@ -10489,7 +10459,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 66.64,
-        "patternText": "244.590/367.041",
+        "patternText": "244.594/367.045",
         "patternInfo": {
             "m": 65,
             "s": 1,
@@ -10519,7 +10489,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 66.64,
-        "patternText": "158.393/237.687",
+        "patternText": "158.395/237.689",
         "patternInfo": {
             "m": 56,
             "s": 2,
@@ -10549,7 +10519,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 66.74,
-        "patternText": "166.267/249.115",
+        "patternText": "166.269/249.117",
         "patternInfo": {
             "m": 71,
             "s": 3,
@@ -10579,7 +10549,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.96,
-        "patternText": "198.831/292.563",
+        "patternText": "198.833/292.565",
         "patternInfo": {
             "m": 84,
             "s": 6,
@@ -10609,7 +10579,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.72,
-        "patternText": "143.991/203.609",
+        "patternText": "144.009/203.627",
         "patternInfo": {
             "m": 79,
             "s": 10,
@@ -10639,7 +10609,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.18,
-        "patternText": "162.553/231.629",
+        "patternText": "162.561/231.637",
         "patternInfo": {
             "m": 75,
             "s": 6,
@@ -10668,8 +10638,8 @@
         "mbs": 1,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 68.33,
-        "patternText": "259.116/379.185",
+        "patternScore": 68.34,
+        "patternText": "259.126/379.195",
         "patternInfo": {
             "m": 87,
             "s": 1,
@@ -10699,7 +10669,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.12,
-        "patternText": "269.603/390.045",
+        "patternText": "269.613/390.055",
         "patternInfo": {
             "m": 87,
             "s": 1,
@@ -10729,7 +10699,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.16,
-        "patternText": "325.649/464.162",
+        "patternText": "325.657/464.170",
         "patternInfo": {
             "m": 83,
             "s": 3,
@@ -10758,8 +10728,8 @@
         "mbs": 1,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 69.41,
-        "patternText": "242.368/349.159",
+        "patternScore": 69.42,
+        "patternText": "242.372/349.163",
         "patternInfo": {
             "m": 70,
             "s": 4,
@@ -10789,7 +10759,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.6,
-        "patternText": "240.312/350.291",
+        "patternText": "240.316/350.295",
         "patternInfo": {
             "m": 69,
             "s": 1,
@@ -10819,7 +10789,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.57,
-        "patternText": "264.725/380.516",
+        "patternText": "264.729/380.520",
         "patternInfo": {
             "m": 75,
             "s": 4,
@@ -10849,7 +10819,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.96,
-        "patternText": "155.598/225.629",
+        "patternText": "155.600/225.631",
         "patternInfo": {
             "m": 67,
             "s": 4,
@@ -10879,7 +10849,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.58,
-        "patternText": "168.838/239.217",
+        "patternText": "168.844/239.223",
         "patternInfo": {
             "m": 71,
             "s": 4,
@@ -10909,7 +10879,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.95,
-        "patternText": "242.805/357.341",
+        "patternText": "242.809/357.345",
         "patternInfo": {
             "m": 70,
             "s": 2,
@@ -10939,7 +10909,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 60.09,
-        "patternText": "282.100/469.497",
+        "patternText": "282.102/469.499",
         "patternInfo": {
             "m": 99,
             "s": 14,
@@ -11149,7 +11119,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 63.86,
-        "patternText": "265.019/414.978",
+        "patternText": "265.023/414.982",
         "patternInfo": {
             "m": 58,
             "s": 2,
@@ -11179,7 +11149,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 66.79,
-        "patternText": "367.271/549.902",
+        "patternText": "367.279/549.910",
         "patternInfo": {
             "m": 70,
             "s": 4,
@@ -11187,7 +11157,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "29.12.2026 12:00",
@@ -11209,7 +11179,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 63.94,
-        "patternText": "257.007/401.970",
+        "patternText": "257.011/401.974",
         "patternInfo": {
             "m": 39,
             "s": 1,
@@ -11239,7 +11209,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 63.88,
-        "patternText": "269.301/421.584",
+        "patternText": "269.305/421.588",
         "patternInfo": {
             "m": 59,
             "s": 1,
@@ -11269,7 +11239,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 66.9,
-        "patternText": "313.717/468.931",
+        "patternText": "313.721/468.935",
         "patternInfo": {
             "m": 68,
             "s": 9,
@@ -11299,7 +11269,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 65.59,
-        "patternText": "298.379/454.948",
+        "patternText": "298.383/454.952",
         "patternInfo": {
             "m": 63,
             "s": 2,
@@ -11329,7 +11299,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 66.91,
-        "patternText": "319.639/477.694",
+        "patternText": "319.645/477.700",
         "patternInfo": {
             "m": 66,
             "s": 4,
@@ -11359,7 +11329,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 65.81,
-        "patternText": "299.864/455.658",
+        "patternText": "299.868/455.662",
         "patternInfo": {
             "m": 65,
             "s": 4,
@@ -11388,8 +11358,8 @@
         "mbs": 2,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 70.6,
-        "patternText": "316.892/448.825",
+        "patternScore": 70.61,
+        "patternText": "316.900/448.833",
         "patternInfo": {
             "m": 78,
             "s": 7,
@@ -11419,7 +11389,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.6,
-        "patternText": "236.422/344.649",
+        "patternText": "236.426/344.653",
         "patternInfo": {
             "m": 61,
             "s": 5,
@@ -11449,7 +11419,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.76,
-        "patternText": "257.718/369.433",
+        "patternText": "257.732/369.447",
         "patternInfo": {
             "m": 66,
             "s": 1,
@@ -11479,7 +11449,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.06,
-        "patternText": "229.638/337.397",
+        "patternText": "229.642/337.401",
         "patternInfo": {
             "m": 56,
             "s": 2,
@@ -11509,7 +11479,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.25,
-        "patternText": "261.292/388.541",
+        "patternText": "261.296/388.545",
         "patternInfo": {
             "m": 74,
             "s": 4,
@@ -11539,7 +11509,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.97,
-        "patternText": "379.703/542.632",
+        "patternText": "379.711/542.640",
         "patternInfo": {
             "m": 90,
             "s": 5,
@@ -11569,7 +11539,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.22,
-        "patternText": "192.918/282.790",
+        "patternText": "192.920/282.792",
         "patternInfo": {
             "m": 76,
             "s": 8,
@@ -11599,7 +11569,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.0,
-        "patternText": "255.402/381.197",
+        "patternText": "255.406/381.201",
         "patternInfo": {
             "m": 62,
             "s": 3,
@@ -11629,7 +11599,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.12,
-        "patternText": "254.326/378.937",
+        "patternText": "254.330/378.941",
         "patternInfo": {
             "m": 72,
             "s": 4,
@@ -11659,7 +11629,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.64,
-        "patternText": "282.497/417.677",
+        "patternText": "282.501/417.681",
         "patternInfo": {
             "m": 81,
             "s": 3,
@@ -11689,7 +11659,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.21,
-        "patternText": "106.743/156.489",
+        "patternText": "106.751/156.497",
         "patternInfo": {
             "m": 58,
             "s": 5,
@@ -11719,7 +11689,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.71,
-        "patternText": "257.286/379.978",
+        "patternText": "257.290/379.982",
         "patternInfo": {
             "m": 69,
             "s": 1,
@@ -11749,7 +11719,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.09,
-        "patternText": "274.196/402.676",
+        "patternText": "274.200/402.680",
         "patternInfo": {
             "m": 70,
             "s": 3,
@@ -11779,7 +11749,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.85,
-        "patternText": "173.104/247.832",
+        "patternText": "173.106/247.834",
         "patternInfo": {
             "m": 67,
             "s": 6,
@@ -11809,7 +11779,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.4,
-        "patternText": "243.878/361.828",
+        "patternText": "243.882/361.832",
         "patternInfo": {
             "m": 59,
             "s": 1,
@@ -11839,7 +11809,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.46,
-        "patternText": "156.885/229.154",
+        "patternText": "156.887/229.156",
         "patternInfo": {
             "m": 58,
             "s": 2,
@@ -11869,7 +11839,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.52,
-        "patternText": "213.824/298.975",
+        "patternText": "213.828/298.979",
         "patternInfo": {
             "m": 61,
             "s": 1,
@@ -11899,7 +11869,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.16,
-        "patternText": "328.863/468.755",
+        "patternText": "328.877/468.769",
         "patternInfo": {
             "m": 78,
             "s": 4,
@@ -11929,7 +11899,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.67,
-        "patternText": "164.578/236.210",
+        "patternText": "164.580/236.212",
         "patternInfo": {
             "m": 65,
             "s": 4,
@@ -11959,7 +11929,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 64.19,
-        "patternText": "217.206/338.388",
+        "patternText": "217.208/338.390",
         "patternInfo": {
             "m": 79,
             "s": 5,
@@ -11989,7 +11959,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 66.44,
-        "patternText": "172.686/259.921",
+        "patternText": "172.688/259.923",
         "patternInfo": {
             "m": 72,
             "s": 7,
@@ -12019,7 +11989,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.79,
-        "patternText": "332.586/476.556",
+        "patternText": "332.604/476.574",
         "patternInfo": {
             "m": 83,
             "s": 1,
@@ -12049,7 +12019,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.2,
-        "patternText": "180.809/257.558",
+        "patternText": "180.825/257.574",
         "patternInfo": {
             "m": 71,
             "s": 3,
@@ -12057,7 +12027,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "29.12.2026 18:00",
@@ -12079,7 +12049,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.92,
-        "patternText": "293.555/425.935",
+        "patternText": "293.565/425.945",
         "patternInfo": {
             "m": 83,
             "s": 4,
@@ -12109,7 +12079,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.9,
-        "patternText": "208.472/294.036",
+        "patternText": "208.476/294.040",
         "patternInfo": {
             "m": 70,
             "s": 3,
@@ -12139,7 +12109,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.14,
-        "patternText": "268.566/388.463",
+        "patternText": "268.570/388.467",
         "patternInfo": {
             "m": 72,
             "s": 2,
@@ -12169,7 +12139,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.16,
-        "patternText": "283.042/409.232",
+        "patternText": "283.046/409.236",
         "patternInfo": {
             "m": 69,
             "s": 1,
@@ -12199,7 +12169,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.29,
-        "patternText": "273.653/394.945",
+        "patternText": "273.657/394.949",
         "patternInfo": {
             "m": 69,
             "s": 2,
@@ -12229,7 +12199,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.58,
-        "patternText": "258.340/376.685",
+        "patternText": "258.344/376.689",
         "patternInfo": {
             "m": 70,
             "s": 6,
@@ -12259,7 +12229,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.03,
-        "patternText": "176.275/262.995",
+        "patternText": "176.277/262.997",
         "patternInfo": {
             "m": 68,
             "s": 1,
@@ -12289,7 +12259,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 66.88,
-        "patternText": "162.917/243.597",
+        "patternText": "162.919/243.599",
         "patternInfo": {
             "m": 50,
             "s": 1,
@@ -12349,7 +12319,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.21,
-        "patternText": "261.850/389.605",
+        "patternText": "261.854/389.609",
         "patternInfo": {
             "m": 69,
             "s": 6,
@@ -12379,7 +12349,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.09,
-        "patternText": "298.326/438.146",
+        "patternText": "298.330/438.150",
         "patternInfo": {
             "m": 80,
             "s": 7,
@@ -12409,7 +12379,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.73,
-        "patternText": "404.004/571.207",
+        "patternText": "404.014/571.217",
         "patternInfo": {
             "m": 87,
             "s": 2,
@@ -12439,7 +12409,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.11,
-        "patternText": "344.730/491.698",
+        "patternText": "344.736/491.704",
         "patternInfo": {
             "m": 87,
             "s": 7,
@@ -12469,7 +12439,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.56,
-        "patternText": "314.292/458.400",
+        "patternText": "314.298/458.406",
         "patternInfo": {
             "m": 78,
             "s": 4,
@@ -12499,7 +12469,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.96,
-        "patternText": "426.777/601.413",
+        "patternText": "426.787/601.423",
         "patternInfo": {
             "m": 90,
             "s": 4,
@@ -12529,7 +12499,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.95,
-        "patternText": "316.577/452.607",
+        "patternText": "316.583/452.613",
         "patternInfo": {
             "m": 82,
             "s": 9,
@@ -12558,8 +12528,8 @@
         "mbs": null,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 70.44,
-        "patternText": "364.227/517.041",
+        "patternScore": 70.45,
+        "patternText": "364.237/517.051",
         "patternInfo": {
             "m": 86,
             "s": 1,
@@ -12589,7 +12559,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.38,
-        "patternText": "220.703/309.214",
+        "patternText": "220.707/309.218",
         "patternInfo": {
             "m": 73,
             "s": 4,
@@ -12619,7 +12589,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.39,
-        "patternText": "250.548/366.328",
+        "patternText": "250.552/366.332",
         "patternInfo": {
             "m": 69,
             "s": 2,
@@ -12649,7 +12619,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.97,
-        "patternText": "159.545/231.326",
+        "patternText": "159.547/231.328",
         "patternInfo": {
             "m": 59,
             "s": 1,
@@ -12679,7 +12649,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.44,
-        "patternText": "177.485/251.976",
+        "patternText": "177.491/251.982",
         "patternInfo": {
             "m": 66,
             "s": 5,
@@ -12709,7 +12679,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.15,
-        "patternText": "525.625/749.268",
+        "patternText": "525.639/749.282",
         "patternInfo": {
             "m": 97,
             "s": 5,
@@ -12739,7 +12709,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.92,
-        "patternText": "417.091/605.146",
+        "patternText": "417.099/605.154",
         "patternInfo": {
             "m": 92,
             "s": 2,
@@ -12769,7 +12739,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.34,
-        "patternText": "446.556/644.036",
+        "patternText": "446.564/644.044",
         "patternInfo": {
             "m": 95,
             "s": 3,
@@ -12799,7 +12769,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.2,
-        "patternText": "344.407/490.613",
+        "patternText": "344.417/490.623",
         "patternInfo": {
             "m": 85,
             "s": 4,
@@ -12829,7 +12799,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.61,
-        "patternText": "205.307/286.695",
+        "patternText": "205.311/286.699",
         "patternInfo": {
             "m": 74,
             "s": 3,
@@ -12859,7 +12829,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 66.14,
-        "patternText": "66.109/99.957",
+        "patternText": "66.111/99.959",
         "patternInfo": {
             "m": 47,
             "s": 3,
@@ -12889,7 +12859,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.31,
-        "patternText": "235.558/339.876",
+        "patternText": "235.562/339.880",
         "patternInfo": {
             "m": 67,
             "s": 3,
@@ -12919,7 +12889,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.73,
-        "patternText": "153.417/220.024",
+        "patternText": "153.419/220.026",
         "patternInfo": {
             "m": 68,
             "s": 3,
@@ -12949,7 +12919,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.12,
-        "patternText": "112.729/160.771",
+        "patternText": "112.731/160.773",
         "patternInfo": {
             "m": 51,
             "s": 2,
@@ -12979,7 +12949,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.88,
-        "patternText": "219.039/313.444",
+        "patternText": "219.043/313.448",
         "patternInfo": {
             "m": 60,
             "s": 3,
@@ -13009,7 +12979,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.52,
-        "patternText": "136.917/191.448",
+        "patternText": "136.923/191.454",
         "patternInfo": {
             "m": 61,
             "s": 2,
@@ -13039,7 +13009,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.2,
-        "patternText": "210.243/308.277",
+        "patternText": "210.247/308.281",
         "patternInfo": {
             "m": 57,
             "s": 1,
@@ -13069,7 +13039,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.88,
-        "patternText": "257.629/368.698",
+        "patternText": "257.633/368.702",
         "patternInfo": {
             "m": 73,
             "s": 2,
@@ -13099,7 +13069,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.39,
-        "patternText": "313.045/444.723",
+        "patternText": "313.067/444.745",
         "patternInfo": {
             "m": 65,
             "s": 2,
@@ -13129,7 +13099,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.04,
-        "patternText": "259.782/370.911",
+        "patternText": "259.800/370.929",
         "patternInfo": {
             "m": 62,
             "s": 5,
@@ -13159,7 +13129,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.23,
-        "patternText": "303.165/431.659",
+        "patternText": "303.187/431.681",
         "patternInfo": {
             "m": 65,
             "s": 7,
@@ -13189,7 +13159,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.83,
-        "patternText": "141.910/203.230",
+        "patternText": "141.920/203.240",
         "patternInfo": {
             "m": 54,
             "s": 1,
@@ -13219,7 +13189,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.8,
-        "patternText": "156.546/221.116",
+        "patternText": "156.556/221.126",
         "patternInfo": {
             "m": 61,
             "s": 7,
@@ -13249,7 +13219,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.38,
-        "patternText": "271.585/391.421",
+        "patternText": "271.589/391.425",
         "patternInfo": {
             "m": 79,
             "s": 7,
@@ -13257,7 +13227,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "30.12.2026 16:00",
@@ -13279,7 +13249,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.36,
-        "patternText": "225.312/329.603",
+        "patternText": "225.316/329.607",
         "patternInfo": {
             "m": 52,
             "s": 3,
@@ -13309,7 +13279,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 72.1,
-        "patternText": "225.191/312.343",
+        "patternText": "225.195/312.347",
         "patternInfo": {
             "m": 70,
             "s": 8,
@@ -13339,7 +13309,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.25,
-        "patternText": "220.476/323.059",
+        "patternText": "220.480/323.063",
         "patternInfo": {
             "m": 51,
             "s": 2,
@@ -13368,8 +13338,8 @@
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 69.43,
-        "patternText": "147.733/212.765",
+        "patternScore": 69.44,
+        "patternText": "147.735/212.767",
         "patternInfo": {
             "m": 58,
             "s": 5,
@@ -13399,7 +13369,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.03,
-        "patternText": "159.218/227.366",
+        "patternText": "159.222/227.370",
         "patternInfo": {
             "m": 58,
             "s": 4,
@@ -13429,7 +13399,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.18,
-        "patternText": "174.932/245.747",
+        "patternText": "174.938/245.753",
         "patternInfo": {
             "m": 66,
             "s": 5,
@@ -13459,7 +13429,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.26,
-        "patternText": "221.265/310.492",
+        "patternText": "221.277/310.504",
         "patternInfo": {
             "m": 72,
             "s": 11,
@@ -13489,7 +13459,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.1,
-        "patternText": "161.399/233.561",
+        "patternText": "161.407/233.569",
         "patternInfo": {
             "m": 68,
             "s": 4,
@@ -13519,7 +13489,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.7,
-        "patternText": "284.604/408.328",
+        "patternText": "284.618/408.342",
         "patternInfo": {
             "m": 81,
             "s": 13,
@@ -13549,7 +13519,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.26,
-        "patternText": "153.870/225.407",
+        "patternText": "153.878/225.415",
         "patternInfo": {
             "m": 61,
             "s": 3,
@@ -13579,7 +13549,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.49,
-        "patternText": "353.210/501.069",
+        "patternText": "353.218/501.077",
         "patternInfo": {
             "m": 85,
             "s": 1,
@@ -13609,7 +13579,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.2,
-        "patternText": "174.986/249.265",
+        "patternText": "174.988/249.267",
         "patternInfo": {
             "m": 78,
             "s": 9,
@@ -13639,7 +13609,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.2,
-        "patternText": "262.675/385.151",
+        "patternText": "262.679/385.155",
         "patternInfo": {
             "m": 76,
             "s": 1,
@@ -13669,7 +13639,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.83,
-        "patternText": "233.921/344.873",
+        "patternText": "233.925/344.877",
         "patternInfo": {
             "m": 70,
             "s": 3,
@@ -13699,7 +13669,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.67,
-        "patternText": "277.624/404.269",
+        "patternText": "277.628/404.273",
         "patternInfo": {
             "m": 84,
             "s": 2,
@@ -13729,7 +13699,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.73,
-        "patternText": "254.579/375.870",
+        "patternText": "254.583/375.874",
         "patternInfo": {
             "m": 75,
             "s": 1,
@@ -13758,8 +13728,8 @@
         "mbs": 2,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 69.78,
-        "patternText": "155.907/223.413",
+        "patternScore": 69.79,
+        "patternText": "155.915/223.421",
         "patternInfo": {
             "m": 70,
             "s": 7,
@@ -13789,7 +13759,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.43,
-        "patternText": "279.845/403.057",
+        "patternText": "279.859/403.071",
         "patternInfo": {
             "m": 80,
             "s": 4,
@@ -13819,7 +13789,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.61,
-        "patternText": "266.586/388.558",
+        "patternText": "266.596/388.568",
         "patternInfo": {
             "m": 81,
             "s": 5,
@@ -13849,7 +13819,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.21,
-        "patternText": "328.446/467.811",
+        "patternText": "328.460/467.825",
         "patternInfo": {
             "m": 86,
             "s": 6,
@@ -13879,7 +13849,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.38,
-        "patternText": "154.247/219.165",
+        "patternText": "154.249/219.167",
         "patternInfo": {
             "m": 74,
             "s": 9,
@@ -13909,7 +13879,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.5,
-        "patternText": "168.958/239.656",
+        "patternText": "168.960/239.658",
         "patternInfo": {
             "m": 79,
             "s": 7,
@@ -13939,7 +13909,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.68,
-        "patternText": "227.453/336.071",
+        "patternText": "227.457/336.075",
         "patternInfo": {
             "m": 67,
             "s": 1,
@@ -13969,7 +13939,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.61,
-        "patternText": "243.549/354.977",
+        "patternText": "243.553/354.981",
         "patternInfo": {
             "m": 74,
             "s": 2,
@@ -13999,7 +13969,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.67,
-        "patternText": "254.659/370.836",
+        "patternText": "254.663/370.840",
         "patternInfo": {
             "m": 82,
             "s": 3,
@@ -14029,7 +13999,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 60.62,
-        "patternText": "315.489/520.480",
+        "patternText": "315.491/520.482",
         "patternInfo": {
             "m": 90,
             "s": 13,
@@ -14119,7 +14089,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 57.38,
-        "patternText": "253.495/441.799",
+        "patternText": "253.497/441.801",
         "patternInfo": {
             "m": 95,
             "s": 3,
@@ -14179,7 +14149,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.46,
-        "patternText": "316.117/448.665",
+        "patternText": "316.125/448.673",
         "patternInfo": {
             "m": 73,
             "s": 5,
@@ -14209,7 +14179,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.79,
-        "patternText": "215.698/318.175",
+        "patternText": "215.702/318.179",
         "patternInfo": {
             "m": 50,
             "s": 1,
@@ -14239,7 +14209,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.99,
-        "patternText": "252.804/366.425",
+        "patternText": "252.808/366.429",
         "patternInfo": {
             "m": 66,
             "s": 9,
@@ -14269,7 +14239,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.91,
-        "patternText": "277.315/396.666",
+        "patternText": "277.323/396.674",
         "patternInfo": {
             "m": 67,
             "s": 2,
@@ -14299,7 +14269,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.31,
-        "patternText": "135.878/193.259",
+        "patternText": "135.880/193.261",
         "patternInfo": {
             "m": 61,
             "s": 8,
@@ -14329,7 +14299,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.31,
-        "patternText": "225.328/325.113",
+        "patternText": "225.334/325.119",
         "patternInfo": {
             "m": 62,
             "s": 5,
@@ -14359,7 +14329,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.96,
-        "patternText": "126.030/182.746",
+        "patternText": "126.032/182.748",
         "patternInfo": {
             "m": 56,
             "s": 5,
@@ -14389,7 +14359,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.97,
-        "patternText": "306.195/431.436",
+        "patternText": "306.213/431.454",
         "patternInfo": {
             "m": 51,
             "s": 1,
@@ -14419,7 +14389,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.89,
-        "patternText": "230.071/329.188",
+        "patternText": "230.081/329.198",
         "patternInfo": {
             "m": 51,
             "s": 3,
@@ -14449,7 +14419,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.26,
-        "patternText": "295.244/420.246",
+        "patternText": "295.252/420.254",
         "patternInfo": {
             "m": 68,
             "s": 4,
@@ -14479,7 +14449,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.33,
-        "patternText": "147.161/209.245",
+        "patternText": "147.163/209.247",
         "patternInfo": {
             "m": 64,
             "s": 1,
@@ -14509,7 +14479,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.7,
-        "patternText": "198.291/292.897",
+        "patternText": "198.295/292.901",
         "patternInfo": {
             "m": 54,
             "s": 2,
@@ -14539,7 +14509,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.37,
-        "patternText": "226.805/331.751",
+        "patternText": "226.809/331.755",
         "patternInfo": {
             "m": 66,
             "s": 3,
@@ -14547,7 +14517,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 67
     },
     {
         "date": "31.12.2026 12:30",
@@ -14569,7 +14539,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.76,
-        "patternText": "313.963/443.683",
+        "patternText": "313.971/443.691",
         "patternInfo": {
             "m": 72,
             "s": 10,
@@ -14599,7 +14569,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.81,
-        "patternText": "320.725/452.925",
+        "patternText": "320.747/452.947",
         "patternInfo": {
             "m": 84,
             "s": 11,
@@ -14629,7 +14599,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.0,
-        "patternText": "153.068/215.603",
+        "patternText": "153.078/215.613",
         "patternInfo": {
             "m": 61,
             "s": 6,
@@ -14659,7 +14629,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.92,
-        "patternText": "244.900/355.349",
+        "patternText": "244.914/355.363",
         "patternInfo": {
             "m": 77,
             "s": 8,
@@ -14689,7 +14659,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.44,
-        "patternText": "204.878/286.785",
+        "patternText": "204.882/286.789",
         "patternInfo": {
             "m": 66,
             "s": 2,
@@ -14719,7 +14689,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.63,
-        "patternText": "288.772/408.871",
+        "patternText": "288.780/408.879",
         "patternInfo": {
             "m": 63,
             "s": 2,
@@ -14749,7 +14719,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.74,
-        "patternText": "204.032/296.835",
+        "patternText": "204.036/296.839",
         "patternInfo": {
             "m": 54,
             "s": 1,
@@ -14779,7 +14749,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.38,
-        "patternText": "242.743/344.908",
+        "patternText": "242.747/344.912",
         "patternInfo": {
             "m": 60,
             "s": 4,
@@ -14809,7 +14779,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.11,
-        "patternText": "134.273/188.818",
+        "patternText": "134.279/188.824",
         "patternInfo": {
             "m": 58,
             "s": 4,
@@ -14839,7 +14809,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.83,
-        "patternText": "243.669/359.237",
+        "patternText": "243.683/359.251",
         "patternInfo": {
             "m": 64,
             "s": 1,
@@ -14869,7 +14839,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.9,
-        "patternText": "276.699/395.873",
+        "patternText": "276.707/395.881",
         "patternInfo": {
             "m": 66,
             "s": 5,
@@ -14899,7 +14869,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.73,
-        "patternText": "342.011/490.470",
+        "patternText": "342.019/490.478",
         "patternInfo": {
             "m": 89,
             "s": 4,
@@ -14929,7 +14899,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.3,
-        "patternText": "247.017/367.043",
+        "patternText": "247.021/367.047",
         "patternInfo": {
             "m": 77,
             "s": 3,
@@ -14959,7 +14929,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.46,
-        "patternText": "291.143/425.305",
+        "patternText": "291.147/425.309",
         "patternInfo": {
             "m": 82,
             "s": 3,
@@ -14989,7 +14959,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.66,
-        "patternText": "232.898/344.243",
+        "patternText": "232.902/344.247",
         "patternInfo": {
             "m": 70,
             "s": 1,
@@ -15019,7 +14989,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.46,
-        "patternText": "231.628/343.369",
+        "patternText": "231.632/343.373",
         "patternInfo": {
             "m": 63,
             "s": 1,
@@ -15049,7 +15019,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.83,
-        "patternText": "171.147/245.108",
+        "patternText": "171.149/245.110",
         "patternInfo": {
             "m": 71,
             "s": 7,
@@ -15079,7 +15049,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.16,
-        "patternText": "306.148/436.373",
+        "patternText": "306.170/436.395",
         "patternInfo": {
             "m": 62,
             "s": 1,
@@ -15109,7 +15079,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.94,
-        "patternText": "165.781/233.706",
+        "patternText": "165.799/233.724",
         "patternInfo": {
             "m": 63,
             "s": 10,
@@ -15139,7 +15109,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.21,
-        "patternText": "313.074/445.922",
+        "patternText": "313.088/445.936",
         "patternInfo": {
             "m": 70,
             "s": 2,
@@ -15169,7 +15139,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.22,
-        "patternText": "274.177/390.444",
+        "patternText": "274.183/390.450",
         "patternInfo": {
             "m": 69,
             "s": 4,
@@ -15199,7 +15169,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.65,
-        "patternText": "157.515/222.957",
+        "patternText": "157.519/222.961",
         "patternInfo": {
             "m": 67,
             "s": 5,
@@ -15229,7 +15199,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.56,
-        "patternText": "273.574/399.028",
+        "patternText": "273.582/399.036",
         "patternInfo": {
             "m": 72,
             "s": 3,
@@ -15237,7 +15207,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "30.12.2026 18:00",
@@ -15259,7 +15229,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.67,
-        "patternText": "280.178/408.006",
+        "patternText": "280.182/408.010",
         "patternInfo": {
             "m": 75,
             "s": 10,
@@ -15289,7 +15259,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.61,
-        "patternText": "307.202/435.051",
+        "patternText": "307.210/435.059",
         "patternInfo": {
             "m": 72,
             "s": 2,
@@ -15319,7 +15289,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.55,
-        "patternText": "227.998/337.518",
+        "patternText": "228.008/337.528",
         "patternInfo": {
             "m": 66,
             "s": 1,
@@ -15349,7 +15319,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.39,
-        "patternText": "228.162/338.592",
+        "patternText": "228.172/338.602",
         "patternInfo": {
             "m": 65,
             "s": 1,
@@ -15379,7 +15349,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.89,
-        "patternText": "227.032/334.416",
+        "patternText": "227.042/334.426",
         "patternInfo": {
             "m": 66,
             "s": 1,
@@ -15409,7 +15379,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.62,
-        "patternText": "163.777/235.253",
+        "patternText": "163.785/235.261",
         "patternInfo": {
             "m": 72,
             "s": 5,
@@ -15499,7 +15469,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 08:35",
         "patternScore": 70.82,
-        "patternText": "340.758/481.150",
+        "patternText": "340.808/481.200",
         "patternInfo": {
             "m": 73,
             "s": 7,
@@ -15528,8 +15498,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 08:35",
-        "patternScore": 68.25,
-        "patternText": "226.084/331.242",
+        "patternScore": 68.26,
+        "patternText": "226.118/331.276",
         "patternInfo": {
             "m": 57,
             "s": 2,
@@ -15589,7 +15559,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.53,
-        "patternText": "348.757/494.503",
+        "patternText": "348.779/494.525",
         "patternInfo": {
             "m": 92,
             "s": 5,
@@ -15619,7 +15589,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.33,
-        "patternText": "272.952/393.689",
+        "patternText": "272.978/393.715",
         "patternInfo": {
             "m": 82,
             "s": 2,
@@ -15648,8 +15618,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:24",
-        "patternScore": 65.06,
-        "patternText": "313.310/481.542",
+        "patternScore": 65.07,
+        "patternText": "313.332/481.564",
         "patternInfo": {
             "m": 60,
             "s": 2,
@@ -15679,7 +15649,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:24",
         "patternScore": 64.23,
-        "patternText": "288.582/449.320",
+        "patternText": "288.596/449.334",
         "patternInfo": {
             "m": 62,
             "s": 1,
@@ -15709,7 +15679,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:24",
         "patternScore": 63.96,
-        "patternText": "287.920/450.152",
+        "patternText": "287.934/450.166",
         "patternInfo": {
             "m": 73,
             "s": 2,
@@ -15739,7 +15709,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:24",
         "patternScore": 56.94,
-        "patternText": "244.072/428.646",
+        "patternText": "244.078/428.652",
         "patternInfo": {
             "m": 69,
             "s": 3,
@@ -15768,8 +15738,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:24",
-        "patternScore": 70.92,
-        "patternText": "358.154/504.984",
+        "patternScore": 70.93,
+        "patternText": "358.176/505.006",
         "patternInfo": {
             "m": 86,
             "s": 9,
@@ -15798,8 +15768,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:24",
-        "patternScore": 67.91,
-        "patternText": "234.802/345.732",
+        "patternScore": 67.92,
+        "patternText": "234.816/345.746",
         "patternInfo": {
             "m": 56,
             "s": 3,
@@ -15829,7 +15799,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:27",
         "patternScore": 70.84,
-        "patternText": "200.977/283.708",
+        "patternText": "200.991/283.722",
         "patternInfo": {
             "m": 71,
             "s": 6,
@@ -15858,8 +15828,8 @@
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:28",
-        "patternScore": 68.56,
-        "patternText": "283.048/412.822",
+        "patternScore": 68.57,
+        "patternText": "283.070/412.844",
         "patternInfo": {
             "m": 78,
             "s": 3,
@@ -15888,8 +15858,8 @@
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:28",
-        "patternScore": 68.02,
-        "patternText": "259.317/381.213",
+        "patternScore": 68.03,
+        "patternText": "259.331/381.227",
         "patternInfo": {
             "m": 75,
             "s": 5,
@@ -15919,7 +15889,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:28",
         "patternScore": 69.8,
-        "patternText": "123.063/176.313",
+        "patternText": "123.077/176.327",
         "patternInfo": {
             "m": 65,
             "s": 4,
@@ -15949,7 +15919,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:30",
         "patternScore": 72.02,
-        "patternText": "227.935/316.472",
+        "patternText": "227.949/316.486",
         "patternInfo": {
             "m": 85,
             "s": 7,
@@ -15978,8 +15948,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:30",
-        "patternScore": 70.04,
-        "patternText": "83.421/119.098",
+        "patternScore": 70.05,
+        "patternText": "83.431/119.108",
         "patternInfo": {
             "m": 60,
             "s": 6,
@@ -16009,7 +15979,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:30",
         "patternScore": 70.77,
-        "patternText": "170.936/241.542",
+        "patternText": "170.954/241.560",
         "patternInfo": {
             "m": 73,
             "s": 8,
@@ -16039,7 +16009,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:30",
         "patternScore": 68.09,
-        "patternText": "244.550/359.173",
+        "patternText": "244.564/359.187",
         "patternInfo": {
             "m": 64,
             "s": 1,
@@ -16069,7 +16039,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:32",
         "patternScore": 64.99,
-        "patternText": "218.594/336.341",
+        "patternText": "218.604/336.351",
         "patternInfo": {
             "m": 72,
             "s": 8,
@@ -16099,7 +16069,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:32",
         "patternScore": 60.69,
-        "patternText": "162.442/267.655",
+        "patternText": "162.448/267.661",
         "patternInfo": {
             "m": 61,
             "s": 3,
@@ -16128,8 +16098,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:32",
-        "patternScore": 68.53,
-        "patternText": "248.279/362.269",
+        "patternScore": 68.54,
+        "patternText": "248.293/362.283",
         "patternInfo": {
             "m": 60,
             "s": 2,
@@ -16159,7 +16129,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:32",
         "patternScore": 68.29,
-        "patternText": "235.237/344.475",
+        "patternText": "235.251/344.489",
         "patternInfo": {
             "m": 66,
             "s": 1,
@@ -16189,7 +16159,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:35",
         "patternScore": 70.92,
-        "patternText": "340.088/479.517",
+        "patternText": "340.110/479.539",
         "patternInfo": {
             "m": 76,
             "s": 9,
@@ -16219,7 +16189,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:35",
         "patternScore": 70.07,
-        "patternText": "269.260/384.257",
+        "patternText": "269.278/384.275",
         "patternInfo": {
             "m": 70,
             "s": 8,
@@ -16249,7 +16219,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:36",
         "patternScore": 70.57,
-        "patternText": "336.374/476.643",
+        "patternText": "336.396/476.665",
         "patternInfo": {
             "m": 93,
             "s": 7,
@@ -16279,7 +16249,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:36",
         "patternScore": 70.09,
-        "patternText": "272.066/388.167",
+        "patternText": "272.080/388.181",
         "patternInfo": {
             "m": 81,
             "s": 4,
@@ -16309,7 +16279,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:36",
         "patternScore": 68.83,
-        "patternText": "257.545/374.184",
+        "patternText": "257.559/374.198",
         "patternInfo": {
             "m": 75,
             "s": 5,
@@ -16339,7 +16309,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:36",
         "patternScore": 69.63,
-        "patternText": "264.712/380.177",
+        "patternText": "264.730/380.195",
         "patternInfo": {
             "m": 76,
             "s": 6,
@@ -16369,7 +16339,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 09:43",
         "patternScore": 70.51,
-        "patternText": "325.864/462.148",
+        "patternText": "325.886/462.170",
         "patternInfo": {
             "m": 73,
             "s": 4,
@@ -16399,7 +16369,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.62,
-        "patternText": "349.457/494.871",
+        "patternText": "349.465/494.879",
         "patternInfo": {
             "m": 109,
             "s": 20,
@@ -16429,7 +16399,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 10:42",
         "patternScore": 70.55,
-        "patternText": "335.658/475.761",
+        "patternText": "335.680/475.783",
         "patternInfo": {
             "m": 89,
             "s": 7,
@@ -16459,7 +16429,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 10:42",
         "patternScore": 69.19,
-        "patternText": "257.188/371.721",
+        "patternText": "257.202/371.735",
         "patternInfo": {
             "m": 71,
             "s": 3,
@@ -16489,7 +16459,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 10:42",
         "patternScore": 69.89,
-        "patternText": "158.290/226.473",
+        "patternText": "158.300/226.483",
         "patternInfo": {
             "m": 61,
             "s": 4,
@@ -16549,7 +16519,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.66,
-        "patternText": "198.973/277.651",
+        "patternText": "198.983/277.661",
         "patternInfo": {
             "m": 69,
             "s": 5,
@@ -16579,7 +16549,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.5,
-        "patternText": "149.892/212.625",
+        "patternText": "149.894/212.627",
         "patternInfo": {
             "m": 63,
             "s": 3,
@@ -16608,8 +16578,8 @@
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 70.0,
-        "patternText": "312.756/446.780",
+        "patternScore": 70.01,
+        "patternText": "312.798/446.822",
         "patternInfo": {
             "m": 77,
             "s": 5,
@@ -16638,8 +16608,8 @@
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 69.58,
-        "patternText": "277.566/398.889",
+        "patternScore": 69.59,
+        "patternText": "277.574/398.897",
         "patternInfo": {
             "m": 60,
             "s": 2,
@@ -16669,7 +16639,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.46,
-        "patternText": "277.880/394.395",
+        "patternText": "277.886/394.401",
         "patternInfo": {
             "m": 62,
             "s": 5,
@@ -16699,7 +16669,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.86,
-        "patternText": "209.454/291.467",
+        "patternText": "209.458/291.471",
         "patternInfo": {
             "m": 68,
             "s": 5,
@@ -16729,7 +16699,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.09,
-        "patternText": "259.031/369.578",
+        "patternText": "259.035/369.582",
         "patternInfo": {
             "m": 72,
             "s": 6,
@@ -16759,7 +16729,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.55,
-        "patternText": "322.064/456.524",
+        "patternText": "322.078/456.538",
         "patternInfo": {
             "m": 75,
             "s": 3,
@@ -16789,7 +16759,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.24,
-        "patternText": "213.592/312.984",
+        "patternText": "213.596/312.988",
         "patternInfo": {
             "m": 43,
             "s": 1,
@@ -16819,7 +16789,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 72.22,
-        "patternText": "207.073/286.741",
+        "patternText": "207.077/286.745",
         "patternInfo": {
             "m": 76,
             "s": 14,
@@ -16849,7 +16819,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.92,
-        "patternText": "249.677/367.585",
+        "patternText": "249.691/367.599",
         "patternInfo": {
             "m": 66,
             "s": 4,
@@ -16879,7 +16849,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.12,
-        "patternText": "190.344/279.420",
+        "patternText": "190.346/279.422",
         "patternInfo": {
             "m": 69,
             "s": 8,
@@ -16909,7 +16879,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 66.57,
-        "patternText": "166.352/249.909",
+        "patternText": "166.354/249.911",
         "patternInfo": {
             "m": 59,
             "s": 5,
@@ -16939,7 +16909,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 66.7,
-        "patternText": "163.958/245.819",
+        "patternText": "163.960/245.821",
         "patternInfo": {
             "m": 61,
             "s": 5,
@@ -16969,7 +16939,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.21,
-        "patternText": "173.018/257.447",
+        "patternText": "173.022/257.451",
         "patternInfo": {
             "m": 63,
             "s": 5,
@@ -16999,7 +16969,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 69.43,
-        "patternText": "257.528/370.934",
+        "patternText": "257.532/370.938",
         "patternInfo": {
             "m": 94,
             "s": 10,
@@ -17029,7 +16999,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 71.26,
-        "patternText": "172.055/241.462",
+        "patternText": "172.065/241.472",
         "patternInfo": {
             "m": 63,
             "s": 8,
@@ -17058,8 +17028,8 @@
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 68.68,
-        "patternText": "245.528/357.473",
+        "patternScore": 68.69,
+        "patternText": "245.538/357.483",
         "patternInfo": {
             "m": 67,
             "s": 2,
@@ -17089,7 +17059,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.81,
-        "patternText": "229.664/333.767",
+        "patternText": "229.668/333.771",
         "patternInfo": {
             "m": 65,
             "s": 2,
@@ -17119,7 +17089,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.86,
-        "patternText": "150.327/212.144",
+        "patternText": "150.329/212.146",
         "patternInfo": {
             "m": 66,
             "s": 4,
@@ -17149,7 +17119,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.78,
-        "patternText": "327.990/463.419",
+        "patternText": "328.002/463.431",
         "patternInfo": {
             "m": 78,
             "s": 7,
@@ -17179,7 +17149,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.86,
-        "patternText": "251.139/364.713",
+        "patternText": "251.147/364.721",
         "patternInfo": {
             "m": 66,
             "s": 5,
@@ -17209,7 +17179,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.24,
-        "patternText": "271.503/386.513",
+        "patternText": "271.513/386.523",
         "patternInfo": {
             "m": 74,
             "s": 10,
@@ -17345,14 +17315,14 @@
         "matchCode": "4547729",
         "home": "NEC Nijmegen",
         "away": "Vipers SC",
-        "firstHalf": "-",
-        "finalScore": "-",
+        "firstHalf": "0 - 0",
+        "finalScore": "2 - 1",
         "prediction": "Double Chance 12",
         "ihtimal": "77.27",
         "odds": "1.18",
         "matchCount": "22",
         "matchLink": "4547729",
-        "status": "Pending",
+        "status": "Won",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 3,
@@ -17375,14 +17345,14 @@
         "matchCode": "4547729",
         "home": "NEC Nijmegen",
         "away": "Vipers SC",
-        "firstHalf": "-",
-        "finalScore": "-",
+        "firstHalf": "0 - 0",
+        "finalScore": "2 - 1",
         "prediction": "1st Half Double Chance 1X",
         "ihtimal": "86.36",
         "odds": "1.13",
         "matchCount": "22",
         "matchLink": "4547729",
-        "status": "Pending",
+        "status": "Won",
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 3,
@@ -17397,7 +17367,7 @@
             "e": 85,
             "b": 95.45
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "29.12.2026 12:30",
@@ -17419,7 +17389,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 68.86,
-        "patternText": "233.886/339.634",
+        "patternText": "233.890/339.638",
         "patternInfo": {
             "m": 59,
             "s": 6,
@@ -17448,8 +17418,8 @@
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
-        "patternScore": 70.32,
-        "patternText": "336.330/478.256",
+        "patternScore": 70.33,
+        "patternText": "336.372/478.298",
         "patternInfo": {
             "m": 76,
             "s": 5,
@@ -17479,7 +17449,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.91,
-        "patternText": "227.182/334.558",
+        "patternText": "227.208/334.584",
         "patternInfo": {
             "m": 59,
             "s": 2,
@@ -17509,7 +17479,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 57.38,
-        "patternText": "245.222/427.345",
+        "patternText": "245.228/427.351",
         "patternInfo": {
             "m": 71,
             "s": 2,
@@ -17539,7 +17509,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 56.54,
-        "patternText": "231.088/408.707",
+        "patternText": "231.094/408.713",
         "patternInfo": {
             "m": 60,
             "s": 1,
@@ -17569,7 +17539,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 70.42,
-        "patternText": "358.582/509.183",
+        "patternText": "358.604/509.205",
         "patternInfo": {
             "m": 79,
             "s": 8,
@@ -17598,8 +17568,8 @@
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:17",
-        "patternScore": 69.01,
-        "patternText": "253.392/367.167",
+        "patternScore": 69.02,
+        "patternText": "253.426/367.201",
         "patternInfo": {
             "m": 67,
             "s": 3,
@@ -17629,7 +17599,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:17",
         "patternScore": 67.43,
-        "patternText": "234.214/347.369",
+        "patternText": "234.248/347.403",
         "patternInfo": {
             "m": 64,
             "s": 3,
@@ -17659,7 +17629,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:17",
         "patternScore": 68.44,
-        "patternText": "244.054/356.614",
+        "patternText": "244.088/356.648",
         "patternInfo": {
             "m": 53,
             "s": 3,
@@ -17689,7 +17659,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:18",
         "patternScore": 69.98,
-        "patternText": "243.750/348.314",
+        "patternText": "243.764/348.328",
         "patternInfo": {
             "m": 61,
             "s": 1,
@@ -17719,7 +17689,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:20",
         "patternScore": 69.88,
-        "patternText": "319.091/456.651",
+        "patternText": "319.113/456.673",
         "patternInfo": {
             "m": 80,
             "s": 4,
@@ -17749,7 +17719,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:20",
         "patternScore": 67.84,
-        "patternText": "226.921/334.479",
+        "patternText": "226.935/334.493",
         "patternInfo": {
             "m": 63,
             "s": 1,
@@ -17778,8 +17748,8 @@
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:20",
-        "patternScore": 71.09,
-        "patternText": "189.077/265.956",
+        "patternScore": 71.1,
+        "patternText": "189.095/265.974",
         "patternInfo": {
             "m": 74,
             "s": 3,
@@ -17808,8 +17778,8 @@
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:20",
-        "patternScore": 68.39,
-        "patternText": "266.785/390.073",
+        "patternScore": 68.4,
+        "patternText": "266.811/390.099",
         "patternInfo": {
             "m": 76,
             "s": 2,
@@ -17839,7 +17809,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:36",
         "patternScore": 69.21,
-        "patternText": "257.181/371.587",
+        "patternText": "257.203/371.609",
         "patternInfo": {
             "m": 59,
             "s": 4,
@@ -17869,7 +17839,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:36",
         "patternScore": 68.54,
-        "patternText": "229.778/335.236",
+        "patternText": "229.792/335.250",
         "patternInfo": {
             "m": 65,
             "s": 4,
@@ -17899,7 +17869,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:36",
         "patternScore": 69.7,
-        "patternText": "255.025/365.909",
+        "patternText": "255.039/365.923",
         "patternInfo": {
             "m": 68,
             "s": 8,
@@ -17929,7 +17899,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:36",
         "patternScore": 69.88,
-        "patternText": "270.381/386.929",
+        "patternText": "270.399/386.947",
         "patternInfo": {
             "m": 74,
             "s": 2,
@@ -17958,8 +17928,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:36",
-        "patternScore": 69.15,
-        "patternText": "265.912/384.521",
+        "patternScore": 69.16,
+        "patternText": "265.926/384.535",
         "patternInfo": {
             "m": 79,
             "s": 11,
@@ -17989,7 +17959,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:36",
         "patternScore": 68.06,
-        "patternText": "151.908/223.212",
+        "patternText": "151.918/223.222",
         "patternInfo": {
             "m": 63,
             "s": 2,
@@ -18019,7 +17989,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:36",
         "patternScore": 68.21,
-        "patternText": "252.055/369.533",
+        "patternText": "252.069/369.547",
         "patternInfo": {
             "m": 73,
             "s": 8,
@@ -18049,7 +18019,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:36",
         "patternScore": 70.79,
-        "patternText": "348.642/492.524",
+        "patternText": "348.664/492.546",
         "patternInfo": {
             "m": 91,
             "s": 8,
@@ -18079,7 +18049,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:36",
         "patternScore": 69.24,
-        "patternText": "240.942/347.976",
+        "patternText": "240.956/347.990",
         "patternInfo": {
             "m": 79,
             "s": 4,
@@ -18109,7 +18079,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:36",
         "patternScore": 69.86,
-        "patternText": "276.857/396.285",
+        "patternText": "276.875/396.303",
         "patternInfo": {
             "m": 81,
             "s": 3,
@@ -18138,8 +18108,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:54",
-        "patternScore": 67.38,
-        "patternText": "265.582/394.132",
+        "patternScore": 67.39,
+        "patternText": "265.596/394.146",
         "patternInfo": {
             "m": 67,
             "s": 1,
@@ -18169,7 +18139,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:55",
         "patternScore": 66.7,
-        "patternText": "249.563/374.170",
+        "patternText": "249.577/374.184",
         "patternInfo": {
             "m": 48,
             "s": 1,
@@ -18199,7 +18169,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:57",
         "patternScore": 69.72,
-        "patternText": "260.938/374.286",
+        "patternText": "260.952/374.300",
         "patternInfo": {
             "m": 75,
             "s": 4,
@@ -18229,7 +18199,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:57",
         "patternScore": 68.71,
-        "patternText": "261.802/381.008",
+        "patternText": "261.816/381.022",
         "patternInfo": {
             "m": 74,
             "s": 3,
@@ -18259,7 +18229,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:57",
         "patternScore": 69.81,
-        "patternText": "277.806/397.948",
+        "patternText": "277.824/397.966",
         "patternInfo": {
             "m": 77,
             "s": 4,
@@ -18289,7 +18259,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 12:57",
         "patternScore": 68.2,
-        "patternText": "248.116/363.812",
+        "patternText": "248.130/363.826",
         "patternInfo": {
             "m": 71,
             "s": 3,
@@ -18319,7 +18289,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:12",
         "patternScore": 70.53,
-        "patternText": "181.335/257.120",
+        "patternText": "181.349/257.134",
         "patternInfo": {
             "m": 72,
             "s": 6,
@@ -18349,7 +18319,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:12",
         "patternScore": 69.12,
-        "patternText": "145.929/211.136",
+        "patternText": "145.939/211.146",
         "patternInfo": {
             "m": 62,
             "s": 3,
@@ -18379,7 +18349,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:12",
         "patternScore": 71.32,
-        "patternText": "188.110/263.765",
+        "patternText": "188.128/263.783",
         "patternInfo": {
             "m": 83,
             "s": 14,
@@ -18409,7 +18379,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:13",
         "patternScore": 66.99,
-        "patternText": "173.768/259.394",
+        "patternText": "173.778/259.404",
         "patternInfo": {
             "m": 64,
             "s": 4,
@@ -18439,7 +18409,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:13",
         "patternScore": 70.08,
-        "patternText": "252.614/360.456",
+        "patternText": "252.628/360.470",
         "patternInfo": {
             "m": 75,
             "s": 9,
@@ -18469,7 +18439,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:13",
         "patternScore": 67.49,
-        "patternText": "252.076/373.515",
+        "patternText": "252.090/373.529",
         "patternInfo": {
             "m": 70,
             "s": 1,
@@ -18499,7 +18469,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:28",
         "patternScore": 67.73,
-        "patternText": "394.677/582.757",
+        "patternText": "394.699/582.779",
         "patternInfo": {
             "m": 84,
             "s": 9,
@@ -18528,8 +18498,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:28",
-        "patternScore": 66.49,
-        "patternText": "328.634/494.226",
+        "patternScore": 66.5,
+        "patternText": "328.648/494.240",
         "patternInfo": {
             "m": 73,
             "s": 3,
@@ -18559,7 +18529,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:28",
         "patternScore": 66.0,
-        "patternText": "327.636/496.440",
+        "patternText": "327.662/496.466",
         "patternInfo": {
             "m": 72,
             "s": 5,
@@ -18589,7 +18559,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:28",
         "patternScore": 65.11,
-        "patternText": "307.912/472.942",
+        "patternText": "307.926/472.956",
         "patternInfo": {
             "m": 66,
             "s": 3,
@@ -18619,7 +18589,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:29",
         "patternScore": 70.5,
-        "patternText": "336.669/477.546",
+        "patternText": "336.691/477.568",
         "patternInfo": {
             "m": 95,
             "s": 6,
@@ -18649,7 +18619,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:29",
         "patternScore": 68.65,
-        "patternText": "254.766/371.095",
+        "patternText": "254.780/371.109",
         "patternInfo": {
             "m": 75,
             "s": 3,
@@ -18678,8 +18648,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:29",
-        "patternScore": 69.81,
-        "patternText": "276.263/395.708",
+        "patternScore": 69.82,
+        "patternText": "276.281/395.726",
         "patternInfo": {
             "m": 83,
             "s": 1,
@@ -18709,7 +18679,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:30",
         "patternScore": 67.64,
-        "patternText": "246.298/364.119",
+        "patternText": "246.312/364.133",
         "patternInfo": {
             "m": 63,
             "s": 1,
@@ -18739,7 +18709,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:30",
         "patternScore": 67.51,
-        "patternText": "250.364/370.881",
+        "patternText": "250.378/370.895",
         "patternInfo": {
             "m": 68,
             "s": 1,
@@ -18769,7 +18739,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:30",
         "patternScore": 67.75,
-        "patternText": "250.122/369.185",
+        "patternText": "250.136/369.199",
         "patternInfo": {
             "m": 77,
             "s": 3,
@@ -18798,8 +18768,8 @@
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:31",
-        "patternScore": 67.68,
-        "patternText": "201.422/297.589",
+        "patternScore": 67.69,
+        "patternText": "201.444/297.611",
         "patternInfo": {
             "m": 72,
             "s": 3,
@@ -18829,7 +18799,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:31",
         "patternScore": 59.64,
-        "patternText": "149.721/251.039",
+        "patternText": "149.727/251.045",
         "patternInfo": {
             "m": 57,
             "s": 1,
@@ -18859,7 +18829,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:31",
         "patternScore": 61.3,
-        "patternText": "164.627/268.567",
+        "patternText": "164.633/268.573",
         "patternInfo": {
             "m": 64,
             "s": 2,
@@ -18889,7 +18859,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:51",
         "patternScore": 70.81,
-        "patternText": "340.601/481.032",
+        "patternText": "340.623/481.054",
         "patternInfo": {
             "m": 87,
             "s": 7,
@@ -18919,7 +18889,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:51",
         "patternScore": 69.82,
-        "patternText": "259.525/371.727",
+        "patternText": "259.539/371.741",
         "patternInfo": {
             "m": 80,
             "s": 6,
@@ -18949,7 +18919,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:52",
         "patternScore": 70.65,
-        "patternText": "333.645/472.229",
+        "patternText": "333.667/472.251",
         "patternInfo": {
             "m": 93,
             "s": 9,
@@ -18978,8 +18948,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 13:52",
-        "patternScore": 69.82,
-        "patternText": "275.154/394.076",
+        "patternScore": 69.83,
+        "patternText": "275.188/394.110",
         "patternInfo": {
             "m": 79,
             "s": 5,
@@ -19009,7 +18979,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:08",
         "patternScore": 68.58,
-        "patternText": "233.829/340.945",
+        "patternText": "233.843/340.959",
         "patternInfo": {
             "m": 56,
             "s": 6,
@@ -19039,7 +19009,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:08",
         "patternScore": 68.33,
-        "patternText": "222.465/325.579",
+        "patternText": "222.479/325.593",
         "patternInfo": {
             "m": 54,
             "s": 4,
@@ -19047,7 +19017,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 58
+        "aiScore": 59
     },
     {
         "date": "28.12.2026 14:50",
@@ -19069,7 +19039,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:08",
         "patternScore": 70.12,
-        "patternText": "269.871/384.883",
+        "patternText": "269.889/384.901",
         "patternInfo": {
             "m": 72,
             "s": 7,
@@ -19099,7 +19069,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:08",
         "patternScore": 68.31,
-        "patternText": "251.063/367.543",
+        "patternText": "251.077/367.557",
         "patternInfo": {
             "m": 69,
             "s": 8,
@@ -19129,7 +19099,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:08",
         "patternScore": 70.67,
-        "patternText": "334.051/472.679",
+        "patternText": "334.073/472.701",
         "patternInfo": {
             "m": 92,
             "s": 9,
@@ -19159,7 +19129,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:08",
         "patternScore": 71.16,
-        "patternText": "161.994/227.648",
+        "patternText": "162.004/227.658",
         "patternInfo": {
             "m": 81,
             "s": 11,
@@ -19188,8 +19158,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:08",
-        "patternScore": 70.81,
-        "patternText": "331.624/468.301",
+        "patternScore": 70.82,
+        "patternText": "331.646/468.323",
         "patternInfo": {
             "m": 96,
             "s": 26,
@@ -19219,7 +19189,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:08",
         "patternScore": 69.47,
-        "patternText": "238.484/343.297",
+        "patternText": "238.498/343.311",
         "patternInfo": {
             "m": 83,
             "s": 11,
@@ -19249,7 +19219,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:08",
         "patternScore": 70.24,
-        "patternText": "278.194/396.070",
+        "patternText": "278.212/396.088",
         "patternInfo": {
             "m": 88,
             "s": 15,
@@ -19279,7 +19249,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:09",
         "patternScore": 70.32,
-        "patternText": "347.502/494.156",
+        "patternText": "347.544/494.198",
         "patternInfo": {
             "m": 74,
             "s": 4,
@@ -19308,8 +19278,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:09",
-        "patternScore": 70.24,
-        "patternText": "317.712/452.298",
+        "patternScore": 70.25,
+        "patternText": "317.734/452.320",
         "patternInfo": {
             "m": 67,
             "s": 2,
@@ -19339,7 +19309,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:11",
         "patternScore": 69.16,
-        "patternText": "272.842/394.491",
+        "patternText": "272.864/394.513",
         "patternInfo": {
             "m": 73,
             "s": 5,
@@ -19369,7 +19339,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:11",
         "patternScore": 69.29,
-        "patternText": "160.714/231.936",
+        "patternText": "160.724/231.946",
         "patternInfo": {
             "m": 64,
             "s": 6,
@@ -19398,8 +19368,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:11",
-        "patternScore": 69.81,
-        "patternText": "287.057/411.174",
+        "patternScore": 69.82,
+        "patternText": "287.091/411.208",
         "patternInfo": {
             "m": 82,
             "s": 3,
@@ -19429,7 +19399,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:11",
         "patternScore": 68.2,
-        "patternText": "257.776/377.964",
+        "patternText": "257.790/377.978",
         "patternInfo": {
             "m": 74,
             "s": 4,
@@ -19459,7 +19429,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:11",
         "patternScore": 69.86,
-        "patternText": "273.005/390.790",
+        "patternText": "273.019/390.804",
         "patternInfo": {
             "m": 80,
             "s": 12,
@@ -19489,7 +19459,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:11",
         "patternScore": 70.37,
-        "patternText": "291.961/414.884",
+        "patternText": "291.979/414.902",
         "patternInfo": {
             "m": 77,
             "s": 2,
@@ -19519,7 +19489,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:12",
         "patternScore": 69.18,
-        "patternText": "259.487/375.091",
+        "patternText": "259.501/375.105",
         "patternInfo": {
             "m": 82,
             "s": 6,
@@ -19549,7 +19519,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:12",
         "patternScore": 68.72,
-        "patternText": "150.322/218.756",
+        "patternText": "150.332/218.766",
         "patternInfo": {
             "m": 69,
             "s": 5,
@@ -19579,7 +19549,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:12",
         "patternScore": 68.26,
-        "patternText": "162.042/237.398",
+        "patternText": "162.052/237.408",
         "patternInfo": {
             "m": 67,
             "s": 1,
@@ -19609,7 +19579,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:12",
         "patternScore": 71.36,
-        "patternText": "144.238/202.133",
+        "patternText": "144.252/202.147",
         "patternInfo": {
             "m": 70,
             "s": 6,
@@ -19639,7 +19609,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:12",
         "patternScore": 70.5,
-        "patternText": "171.728/243.582",
+        "patternText": "171.738/243.592",
         "patternInfo": {
             "m": 75,
             "s": 1,
@@ -19669,7 +19639,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:12",
         "patternScore": 69.83,
-        "patternText": "284.118/406.862",
+        "patternText": "284.136/406.880",
         "patternInfo": {
             "m": 82,
             "s": 2,
@@ -19699,7 +19669,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:12",
         "patternScore": 69.49,
-        "patternText": "282.233/406.160",
+        "patternText": "282.267/406.194",
         "patternInfo": {
             "m": 78,
             "s": 10,
@@ -19729,7 +19699,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:12",
         "patternScore": 68.52,
-        "patternText": "267.099/389.824",
+        "patternText": "267.125/389.850",
         "patternInfo": {
             "m": 73,
             "s": 6,
@@ -19758,8 +19728,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:12",
-        "patternScore": 68.64,
-        "patternText": "256.203/373.238",
+        "patternScore": 68.65,
+        "patternText": "256.229/373.264",
         "patternInfo": {
             "m": 71,
             "s": 6,
@@ -19789,7 +19759,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:12",
         "patternScore": 67.89,
-        "patternText": "259.541/382.296",
+        "patternText": "259.567/382.322",
         "patternInfo": {
             "m": 76,
             "s": 4,
@@ -19819,7 +19789,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:24",
         "patternScore": 67.95,
-        "patternText": "244.029/359.126",
+        "patternText": "244.043/359.140",
         "patternInfo": {
             "m": 60,
             "s": 1,
@@ -19849,7 +19819,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:24",
         "patternScore": 68.33,
-        "patternText": "242.531/354.934",
+        "patternText": "242.545/354.948",
         "patternInfo": {
             "m": 64,
             "s": 5,
@@ -19879,7 +19849,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:24",
         "patternScore": 67.88,
-        "patternText": "246.865/363.674",
+        "patternText": "246.879/363.688",
         "patternInfo": {
             "m": 65,
             "s": 5,
@@ -19909,7 +19879,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:24",
         "patternScore": 68.04,
-        "patternText": "233.609/343.342",
+        "patternText": "233.623/343.356",
         "patternInfo": {
             "m": 46,
             "s": 4,
@@ -19939,7 +19909,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:24",
         "patternScore": 67.64,
-        "patternText": "246.159/363.912",
+        "patternText": "246.173/363.926",
         "patternInfo": {
             "m": 67,
             "s": 5,
@@ -19969,7 +19939,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:24",
         "patternScore": 68.8,
-        "patternText": "155.195/225.580",
+        "patternText": "155.205/225.590",
         "patternInfo": {
             "m": 65,
             "s": 4,
@@ -19999,7 +19969,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:24",
         "patternScore": 70.08,
-        "patternText": "180.806/257.995",
+        "patternText": "180.816/258.005",
         "patternInfo": {
             "m": 72,
             "s": 5,
@@ -20029,7 +19999,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:25",
         "patternScore": 72.11,
-        "patternText": "230.405/319.515",
+        "patternText": "230.419/319.529",
         "patternInfo": {
             "m": 79,
             "s": 6,
@@ -20058,8 +20028,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:25",
-        "patternScore": 69.46,
-        "patternText": "243.262/350.198",
+        "patternScore": 69.47,
+        "patternText": "243.276/350.212",
         "patternInfo": {
             "m": 69,
             "s": 6,
@@ -20088,8 +20058,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:25",
-        "patternScore": 70.87,
-        "patternText": "173.152/244.312",
+        "patternScore": 70.88,
+        "patternText": "173.170/244.330",
         "patternInfo": {
             "m": 71,
             "s": 7,
@@ -20119,7 +20089,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:25",
         "patternScore": 69.76,
-        "patternText": "280.882/402.652",
+        "patternText": "280.896/402.666",
         "patternInfo": {
             "m": 77,
             "s": 3,
@@ -20149,7 +20119,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:25",
         "patternScore": 70.47,
-        "patternText": "329.474/467.568",
+        "patternText": "329.508/467.602",
         "patternInfo": {
             "m": 92,
             "s": 8,
@@ -20179,7 +20149,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:25",
         "patternScore": 69.56,
-        "patternText": "156.535/225.045",
+        "patternText": "156.545/225.055",
         "patternInfo": {
             "m": 61,
             "s": 6,
@@ -20209,7 +20179,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:25",
         "patternScore": 70.02,
-        "patternText": "275.874/393.990",
+        "patternText": "275.892/394.008",
         "patternInfo": {
             "m": 81,
             "s": 10,
@@ -20239,7 +20209,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:25",
         "patternScore": 68.26,
-        "patternText": "247.769/362.967",
+        "patternText": "247.783/362.981",
         "patternInfo": {
             "m": 71,
             "s": 7,
@@ -20269,7 +20239,7 @@
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
         "patternScore": 67.67,
-        "patternText": "241.700/357.198",
+        "patternText": "241.726/357.224",
         "patternInfo": {
             "m": 66,
             "s": 1,
@@ -20299,7 +20269,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:25",
         "patternScore": 69.47,
-        "patternText": "241.503/347.634",
+        "patternText": "241.517/347.648",
         "patternInfo": {
             "m": 79,
             "s": 3,
@@ -20329,7 +20299,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:26",
         "patternScore": 68.41,
-        "patternText": "266.141/389.064",
+        "patternText": "266.155/389.078",
         "patternInfo": {
             "m": 58,
             "s": 1,
@@ -20359,7 +20329,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:26",
         "patternScore": 70.84,
-        "patternText": "341.306/481.826",
+        "patternText": "341.328/481.848",
         "patternInfo": {
             "m": 68,
             "s": 6,
@@ -20389,7 +20359,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:26",
         "patternScore": 69.26,
-        "patternText": "277.190/400.208",
+        "patternText": "277.204/400.222",
         "patternInfo": {
             "m": 75,
             "s": 6,
@@ -20419,7 +20389,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:26",
         "patternScore": 69.39,
-        "patternText": "154.325/222.408",
+        "patternText": "154.335/222.418",
         "patternInfo": {
             "m": 59,
             "s": 1,
@@ -20449,7 +20419,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:26",
         "patternScore": 68.56,
-        "patternText": "275.125/401.318",
+        "patternText": "275.139/401.332",
         "patternInfo": {
             "m": 76,
             "s": 5,
@@ -20478,8 +20448,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:26",
-        "patternScore": 67.7,
-        "patternText": "245.332/362.355",
+        "patternScore": 67.71,
+        "patternText": "245.346/362.369",
         "patternInfo": {
             "m": 68,
             "s": 5,
@@ -20508,8 +20478,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:26",
-        "patternScore": 70.33,
-        "patternText": "350.401/498.190",
+        "patternScore": 70.34,
+        "patternText": "350.443/498.232",
         "patternInfo": {
             "m": 85,
             "s": 8,
@@ -20538,8 +20508,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:26",
-        "patternScore": 70.14,
-        "patternText": "112.069/159.769",
+        "patternScore": 70.15,
+        "patternText": "112.117/159.817",
         "patternInfo": {
             "m": 61,
             "s": 10,
@@ -20569,7 +20539,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:27",
         "patternScore": 70.52,
-        "patternText": "339.172/480.988",
+        "patternText": "339.194/481.010",
         "patternInfo": {
             "m": 89,
             "s": 7,
@@ -20599,7 +20569,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:27",
         "patternScore": 68.46,
-        "patternText": "235.684/344.250",
+        "patternText": "235.698/344.264",
         "patternInfo": {
             "m": 68,
             "s": 4,
@@ -20628,8 +20598,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:28",
-        "patternScore": 70.08,
-        "patternText": "159.226/227.191",
+        "patternScore": 70.09,
+        "patternText": "159.236/227.201",
         "patternInfo": {
             "m": 67,
             "s": 9,
@@ -20659,7 +20629,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:28",
         "patternScore": 69.49,
-        "patternText": "271.106/390.141",
+        "patternText": "271.132/390.167",
         "patternInfo": {
             "m": 78,
             "s": 3,
@@ -20688,8 +20658,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:28",
-        "patternScore": 69.22,
-        "patternText": "275.218/397.573",
+        "patternScore": 69.23,
+        "patternText": "275.232/397.587",
         "patternInfo": {
             "m": 77,
             "s": 3,
@@ -20718,8 +20688,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:28",
-        "patternScore": 68.14,
-        "patternText": "260.692/382.555",
+        "patternScore": 68.15,
+        "patternText": "260.706/382.569",
         "patternInfo": {
             "m": 77,
             "s": 1,
@@ -20748,8 +20718,8 @@
         "mbs": 3,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:28",
-        "patternScore": 70.11,
-        "patternText": "163.004/232.488",
+        "patternScore": 70.12,
+        "patternText": "163.026/232.510",
         "patternInfo": {
             "m": 71,
             "s": 4,
@@ -20779,7 +20749,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:28",
         "patternScore": 57.7,
-        "patternText": "245.042/424.676",
+        "patternText": "245.048/424.682",
         "patternInfo": {
             "m": 67,
             "s": 2,
@@ -20803,13 +20773,13 @@
         "matchCount": "6",
         "matchLink": "4517093",
         "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "3/6",
+        "predictedScore": "0-0",
+        "predictedScoreText": "2/4",
         "mbs": 1,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "28.12.2026 14:29",
+        "tahminUpdatedAt": "28.12.2026 15:02",
         "patternScore": 60.16,
-        "patternText": "155.909/259.142",
+        "patternText": "155.915/259.148",
         "patternInfo": {
             "m": 63,
             "s": 3,
@@ -20833,13 +20803,13 @@
         "matchCount": "6",
         "matchLink": "4517093",
         "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "3/6",
+        "predictedScore": "0-0",
+        "predictedScoreText": "2/4",
         "mbs": 1,
         "tahminUpdated": true,
-        "tahminUpdatedAt": "28.12.2026 14:29",
+        "tahminUpdatedAt": "28.12.2026 15:02",
         "patternScore": 64.95,
-        "patternText": "229.785/353.780",
+        "patternText": "229.795/353.790",
         "patternInfo": {
             "m": 80,
             "s": 3,
@@ -20869,7 +20839,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:45",
         "patternScore": 70.32,
-        "patternText": "330.195/469.593",
+        "patternText": "330.217/469.615",
         "patternInfo": {
             "m": 69,
             "s": 2,
@@ -20898,8 +20868,8 @@
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:45",
-        "patternScore": 69.89,
-        "patternText": "268.809/384.595",
+        "patternScore": 69.9,
+        "patternText": "268.823/384.609",
         "patternInfo": {
             "m": 60,
             "s": 4,
@@ -20928,8 +20898,8 @@
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:45",
-        "patternScore": 69.65,
-        "patternText": "272.023/390.539",
+        "patternScore": 69.66,
+        "patternText": "272.057/390.573",
         "patternInfo": {
             "m": 62,
             "s": 5,
@@ -20959,7 +20929,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:45",
         "patternScore": 67.22,
-        "patternText": "165.669/246.457",
+        "patternText": "165.679/246.467",
         "patternInfo": {
             "m": 46,
             "s": 2,
@@ -20989,7 +20959,7 @@
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:45",
         "patternScore": 61.54,
-        "patternText": "158.207/257.100",
+        "patternText": "158.213/257.106",
         "patternInfo": {
             "m": 52,
             "s": 2,
@@ -21018,8 +20988,8 @@
         "mbs": 2,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:45",
-        "patternScore": 61.9,
-        "patternText": "160.993/260.066",
+        "patternScore": 61.91,
+        "patternText": "161.007/260.080",
         "patternInfo": {
             "m": 50,
             "s": 2,
@@ -21044,12 +21014,12 @@
         "matchLink": "4517092",
         "status": "Pending",
         "predictedScore": "1-0",
-        "predictedScoreText": "10/68",
+        "predictedScoreText": "5/30",
         "mbs": 1,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:46",
         "patternScore": 68.95,
-        "patternText": "251.264/364.420",
+        "patternText": "251.278/364.434",
         "patternInfo": {
             "m": 75,
             "s": 6,
@@ -21074,12 +21044,12 @@
         "matchLink": "4517092",
         "status": "Pending",
         "predictedScore": "1-0",
-        "predictedScoreText": "10/68",
+        "predictedScoreText": "5/30",
         "mbs": 1,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:46",
         "patternScore": 69.02,
-        "patternText": "267.633/387.766",
+        "patternText": "267.647/387.780",
         "patternInfo": {
             "m": 74,
             "s": 1,
@@ -21104,12 +21074,12 @@
         "matchLink": "4517092",
         "status": "Pending",
         "predictedScore": "1-0",
-        "predictedScoreText": "10/68",
+        "predictedScoreText": "5/30",
         "mbs": 1,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:46",
-        "patternScore": 69.8,
-        "patternText": "269.978/386.763",
+        "patternScore": 69.81,
+        "patternText": "269.996/386.781",
         "patternInfo": {
             "m": 76,
             "s": 3,
@@ -21134,12 +21104,12 @@
         "matchLink": "4517092",
         "status": "Pending",
         "predictedScore": "1-0",
-        "predictedScoreText": "10/68",
+        "predictedScoreText": "5/30",
         "mbs": 1,
         "tahminUpdated": true,
         "tahminUpdatedAt": "28.12.2026 14:46",
-        "patternScore": 67.99,
-        "patternText": "246.456/362.463",
+        "patternScore": 68.0,
+        "patternText": "246.470/362.477",
         "patternInfo": {
             "m": 70,
             "s": 3,
