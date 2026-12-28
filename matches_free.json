@@ -2517,7 +2517,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 79
     },
     {
         "date": "28.12.2026 15:00",
@@ -5877,7 +5877,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "27.12.2026 15:00",
@@ -6357,7 +6357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "27.12.2026 12:00",
@@ -11937,7 +11937,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 77
     },
     {
         "date": "29.12.2026 19:45",
@@ -11967,7 +11967,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 78
     },
     {
         "date": "29.12.2026 19:45",
@@ -19800,66 +19800,6 @@
         "aiScore": 91
     },
     {
-        "date": "28.12.2026 08:30",
-        "league": "ENDL1",
-        "matchCode": "4550467",
-        "home": "Arema FC",
-        "away": "Persita Tangerang",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "74.36",
-        "odds": "1.10",
-        "matchCount": "39",
-        "matchLink": "4550467",
-        "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "7/40",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "28.12.2026 07:36",
-        "patternScore": 70.82,
-        "patternText": "284.465/401.685",
-        "patternInfo": {
-            "m": 79,
-            "s": 5,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 79
-    },
-    {
-        "date": "28.12.2026 08:30",
-        "league": "ENDL1",
-        "matchCode": "4550467",
-        "home": "Arema FC",
-        "away": "Persita Tangerang",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "82.05",
-        "odds": "1.23",
-        "matchCount": "39",
-        "matchLink": "4550467",
-        "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "7/40",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "28.12.2026 07:36",
-        "patternScore": 70.8,
-        "patternText": "126.933/179.296",
-        "patternInfo": {
-            "m": 54,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 92.31
-        },
-        "aiScore": 74
-    },
-    {
         "date": "28.12.2026 13:00",
         "league": "KATYK",
         "matchCode": "4564576",
@@ -20788,5 +20728,65 @@
             "b": 100.0
         },
         "aiScore": 86
+    },
+    {
+        "date": "28.12.2026 08:30",
+        "league": "ENDL1",
+        "matchCode": "4550467",
+        "home": "Arema FC",
+        "away": "Persita Tangerang",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "72.5",
+        "odds": "1.10",
+        "matchCount": "40",
+        "matchLink": "4550467",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "7/40",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "28.12.2026 07:36",
+        "patternScore": 70.75,
+        "patternText": "282.745/399.661",
+        "patternInfo": {
+            "m": 80,
+            "s": 4,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 76
+    },
+    {
+        "date": "28.12.2026 08:30",
+        "league": "ENDL1",
+        "matchCode": "4550467",
+        "home": "Arema FC",
+        "away": "Persita Tangerang",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance X2",
+        "ihtimal": "77.5",
+        "odds": "1.11",
+        "matchCount": "40",
+        "matchLink": "4550467",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "7/40",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "28.12.2026 07:36",
+        "patternScore": 69.56,
+        "patternText": "220.951/317.657",
+        "patternInfo": {
+            "m": 72,
+            "s": 4,
+            "f": 0,
+            "e": 85,
+            "b": 86.67
+        },
+        "aiScore": 76
     }
 ]
