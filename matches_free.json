@@ -1393,8 +1393,8 @@
         "matchCount": "47",
         "matchLink": "4576106",
         "status": "Pending",
-        "predictedScore": "3-2",
-        "predictedScoreText": "5/47",
+        "predictedScore": "2-1",
+        "predictedScoreText": "7/36",
         "mbs": 2,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -1423,8 +1423,8 @@
         "matchCount": "47",
         "matchLink": "4576106",
         "status": "Pending",
-        "predictedScore": "3-2",
-        "predictedScoreText": "5/47",
+        "predictedScore": "2-1",
+        "predictedScoreText": "7/36",
         "mbs": 2,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -1437,7 +1437,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 83
     },
     {
         "date": "30.12.2026 13:00",
@@ -1827,7 +1827,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 93
     },
     {
         "date": "30.12.2026 18:00",
@@ -2817,7 +2817,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 87
     },
     {
         "date": "31.12.2026 08:00",
@@ -3076,8 +3076,8 @@
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "30.12.2026 06:59",
         "patternScore": 67.63,
         "patternText": "233.570/345.354",
         "patternInfo": {
@@ -3106,8 +3106,8 @@
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "30.12.2026 06:59",
         "patternScore": 67.44,
         "patternText": "232.288/344.438",
         "patternInfo": {
@@ -3136,8 +3136,8 @@
         "predictedScore": null,
         "predictedScoreText": null,
         "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "30.12.2026 06:59",
         "patternScore": 69.82,
         "patternText": "171.591/245.750",
         "patternInfo": {
@@ -3853,11 +3853,11 @@
         "matchCount": "126",
         "matchLink": "4595018",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "0-1",
+        "predictedScoreText": "8/37",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "30.12.2026 06:58",
         "patternScore": 69.92,
         "patternText": "250.463/358.209",
         "patternInfo": {
@@ -3898,36 +3898,6 @@
             "b": 100.0
         },
         "aiScore": 76
-    },
-    {
-        "date": "29.12.2026 01:00",
-        "league": "JAM",
-        "matchCode": "4588233",
-        "home": "Arnett Gardens",
-        "away": "Cavalier Sc",
-        "firstHalf": "0 - 0",
-        "finalScore": "1 - 1",
-        "prediction": "Double Chance 12",
-        "ihtimal": "85.11",
-        "odds": "1.09",
-        "matchCount": "47",
-        "matchLink": "4588233",
-        "status": "Lost",
-        "predictedScore": "2-1",
-        "predictedScoreText": "8/47",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "29.12.2026 00:20",
-        "patternScore": 72.75,
-        "patternText": "189.287/260.181",
-        "patternInfo": {
-            "m": 55,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 94
     },
     {
         "date": "30.12.2026 19:00",
@@ -4527,7 +4497,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "29.12.2026 12:15",
@@ -6717,7 +6687,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 92
     },
     {
         "date": "29.12.2026 19:45",
@@ -6747,7 +6717,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 79
+        "aiScore": 80
     },
     {
         "date": "29.12.2026 19:45",
@@ -6837,7 +6807,7 @@
             "e": 85,
             "b": 86.84
         },
-        "aiScore": 68
+        "aiScore": 69
     },
     {
         "date": "29.12.2026 19:45",
@@ -7077,7 +7047,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 94
     },
     {
         "date": "29.12.2026 15:25",
@@ -7407,7 +7377,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 66
     },
     {
         "date": "29.12.2026 18:45",
@@ -8247,7 +8217,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 76
     },
     {
         "date": "29.12.2026 19:45",
@@ -9237,7 +9207,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 90
     },
     {
         "date": "29.12.2026 19:30",
@@ -10197,7 +10167,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 58
+        "aiScore": 59
     },
     {
         "date": "29.12.2026 19:45",
@@ -10437,7 +10407,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 82
     },
     {
         "date": "29.12.2026 19:45",
@@ -10767,7 +10737,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 73
     },
     {
         "date": "29.12.2026 19:45",
@@ -11937,7 +11907,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 79
     },
     {
         "date": "29.12.2026 19:45",
@@ -12297,7 +12267,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 89
     },
     {
         "date": "30.12.2026 08:40",
@@ -12687,7 +12657,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 72
     },
     {
         "date": "30.12.2026 12:30",
