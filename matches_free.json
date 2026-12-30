@@ -2577,7 +2577,7 @@
             "e": 85,
             "b": 90.48
         },
-        "aiScore": 83
+        "aiScore": 82
     },
     {
         "date": "31.12.2026 13:10",
@@ -3357,7 +3357,7 @@
             "e": 85,
             "b": 96.0
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "30.12.2026 20:00",
@@ -5637,7 +5637,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "29.12.2026 19:45",
@@ -7917,7 +7917,7 @@
             "e": 85,
             "b": 83.33
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "29.12.2026 20:00",
@@ -9777,7 +9777,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "29.12.2026 19:45",
@@ -10137,7 +10137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "29.12.2026 19:45",
@@ -10257,7 +10257,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "29.12.2026 19:45",
@@ -11400,36 +11400,6 @@
         "aiScore": 95
     },
     {
-        "date": "30.12.2026 12:55",
-        "league": "BAE",
-        "matchCode": "4576107",
-        "home": "Al Wahda",
-        "away": "Hatta Club",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "72.22",
-        "odds": "1.09",
-        "matchCount": "36",
-        "matchLink": "4576107",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "30.12.2026 06:59",
-        "patternScore": 69.87,
-        "patternText": "262.212/375.293",
-        "patternInfo": {
-            "m": 81,
-            "s": 4,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 82
-    },
-    {
         "date": "30.12.2026 13:00",
         "league": "CZYR2",
         "matchCode": "4588929",
@@ -11667,7 +11637,7 @@
             "e": 85,
             "b": 90.48
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "30.12.2026 13:00",
@@ -13018,5 +12988,35 @@
             "b": 100.0
         },
         "aiScore": 72
+    },
+    {
+        "date": "30.12.2026 12:55",
+        "league": "BAE",
+        "matchCode": "4576107",
+        "home": "Al Wahda",
+        "away": "Hatta Club",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "81.25",
+        "odds": "1.10",
+        "matchCount": "32",
+        "matchLink": "4576107",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "30.12.2026 11:55",
+        "patternScore": 70.34,
+        "patternText": "151.623/215.554",
+        "patternInfo": {
+            "m": 68,
+            "s": 8,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 90
     }
 ]
