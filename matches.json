@@ -7617,7 +7617,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "02.01.2027 13:00",
@@ -11577,7 +11577,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "02.01.2027 13:30",
@@ -13497,7 +13497,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "02.01.2027 15:00",
@@ -15777,7 +15777,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "02.01.2027 15:00",
@@ -34502,36 +34502,6 @@
     {
         "date": "31.12.2026 20:00",
         "league": "JAM",
-        "matchCode": "4588245",
-        "home": "Portmore Unite",
-        "away": "Arnett Gardens",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "78.33",
-        "odds": "1.10",
-        "matchCount": "60",
-        "matchLink": "4588245",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "10/54",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "31.12.2026 18:42",
-        "patternScore": 70.5,
-        "patternText": "284.596/403.664",
-        "patternInfo": {
-            "m": 63,
-            "s": 6,
-            "f": 4,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 89
-    },
-    {
-        "date": "31.12.2026 20:00",
-        "league": "JAM",
         "matchCode": "4588241",
         "home": "Tivoli Gardens",
         "away": "Tru-Juice",
@@ -34678,5 +34648,35 @@
             "b": 88.89
         },
         "aiScore": 72
+    },
+    {
+        "date": "31.12.2026 20:00",
+        "league": "JAM",
+        "matchCode": "4588245",
+        "home": "Portmore Unite",
+        "away": "Arnett Gardens",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 1X",
+        "ihtimal": "83.33",
+        "odds": "1.06",
+        "matchCount": "54",
+        "matchLink": "4588245",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "10/54",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "31.12.2026 18:42",
+        "patternScore": 70.89,
+        "patternText": "143.830/202.898",
+        "patternInfo": {
+            "m": 52,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 90.91
+        },
+        "aiScore": 93
     }
 ]
