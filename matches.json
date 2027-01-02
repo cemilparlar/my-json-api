@@ -717,7 +717,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 97
+        "aiScore": 96
     },
     {
         "date": "02.01.2027 17:30",
@@ -1467,7 +1467,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "02.01.2027 20:00",
@@ -1527,7 +1527,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "02.01.2027 20:00",
@@ -2187,7 +2187,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 99
+        "aiScore": 98
     },
     {
         "date": "03.01.2027 15:00",
@@ -2397,7 +2397,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "03.01.2027 15:00",
@@ -2803,11 +2803,11 @@
         "matchCount": "21",
         "matchLink": "4518369",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "1-1",
+        "predictedScoreText": "7/43",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:16",
         "patternScore": 70.34,
         "patternText": "508.074/722.329",
         "patternInfo": {
@@ -2833,11 +2833,11 @@
         "matchCount": "53",
         "matchLink": "4515675",
         "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "8/53",
+        "predictedScore": "1-2",
+        "predictedScoreText": "7/55",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:18",
         "patternScore": 69.64,
         "patternText": "274.134/393.666",
         "patternInfo": {
@@ -2863,11 +2863,11 @@
         "matchCount": "53",
         "matchLink": "4515675",
         "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "8/53",
+        "predictedScore": "1-2",
+        "predictedScoreText": "7/55",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:18",
         "patternScore": 69.75,
         "patternText": "413.116/592.291",
         "patternInfo": {
@@ -2878,96 +2878,6 @@
             "b": 100.0
         },
         "aiScore": 86
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "KİRL1",
-        "matchCode": "4520132",
-        "home": "Annagh United",
-        "away": "Dundela",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 2.5 Goals",
-        "ihtimal": "84.0",
-        "odds": "1.23",
-        "matchCount": "25",
-        "matchLink": "4520132",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:10",
-        "patternScore": 68.55,
-        "patternText": "239.749/349.721",
-        "patternInfo": {
-            "m": 72,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 88.24
-        },
-        "aiScore": 62
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "KİRL1",
-        "matchCode": "4520132",
-        "home": "Annagh United",
-        "away": "Dundela",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 4.5 Goals",
-        "ihtimal": "84.0",
-        "odds": "1.11",
-        "matchCount": "25",
-        "matchLink": "4520132",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:10",
-        "patternScore": 69.85,
-        "patternText": "260.851/373.433",
-        "patternInfo": {
-            "m": 90,
-            "s": 10,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 92
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "KİRL1",
-        "matchCode": "4520132",
-        "home": "Annagh United",
-        "away": "Dundela",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Both Teams to Score - Yes",
-        "ihtimal": "76.0",
-        "odds": "1.35",
-        "matchCount": "25",
-        "matchLink": "4520132",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:10",
-        "patternScore": 68.0,
-        "patternText": "362.945/533.717",
-        "patternInfo": {
-            "m": 82,
-            "s": 6,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 55
     },
     {
         "date": "02.01.2027 15:00",
@@ -2984,10 +2894,10 @@
         "matchLink": "4515677",
         "status": "Pending",
         "predictedScore": "1-2",
-        "predictedScoreText": "4/30",
+        "predictedScoreText": "8/56",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:18",
         "patternScore": 70.46,
         "patternText": "501.623/711.942",
         "patternInfo": {
@@ -3014,10 +2924,10 @@
         "matchLink": "4515677",
         "status": "Pending",
         "predictedScore": "1-2",
-        "predictedScoreText": "4/30",
+        "predictedScoreText": "8/56",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:18",
         "patternScore": 70.09,
         "patternText": "266.400/380.068",
         "patternInfo": {
@@ -3044,10 +2954,10 @@
         "matchLink": "4515677",
         "status": "Pending",
         "predictedScore": "1-2",
-        "predictedScoreText": "4/30",
+        "predictedScoreText": "8/56",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:18",
         "patternScore": 69.64,
         "patternText": "424.191/609.088",
         "patternInfo": {
@@ -3087,7 +2997,7 @@
             "e": 85,
             "b": 86.67
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "02.01.2027 15:00",
@@ -3301,156 +3211,6 @@
     },
     {
         "date": "02.01.2027 15:00",
-        "league": "İNP",
-        "matchCode": "4481199",
-        "home": "Nottingham Forest",
-        "away": "Fulham",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 1X",
-        "ihtimal": "84.85",
-        "odds": "1.09",
-        "matchCount": "33",
-        "matchLink": "4481199",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "7/36",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:09",
-        "patternScore": 70.31,
-        "patternText": "298.632/424.736",
-        "patternInfo": {
-            "m": 103,
-            "s": 5,
-            "f": 0,
-            "e": 85,
-            "b": 88.89
-        },
-        "aiScore": 91
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İNP",
-        "matchCode": "4481199",
-        "home": "Nottingham Forest",
-        "away": "Fulham",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (0:2) 2",
-        "ihtimal": "78.78787878787878",
-        "odds": "1.11",
-        "matchCount": "33",
-        "matchLink": "4481199",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "7/36",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:09",
-        "patternScore": 69.14,
-        "patternText": "385.100/557.008",
-        "patternInfo": {
-            "m": 108,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 73
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İNP",
-        "matchCode": "4481199",
-        "home": "Nottingham Forest",
-        "away": "Fulham",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (1:0) 1",
-        "ihtimal": "84.84848484848484",
-        "odds": "1.06",
-        "matchCount": "33",
-        "matchLink": "4481199",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "7/36",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:09",
-        "patternScore": 69.88,
-        "patternText": "263.242/376.731",
-        "patternInfo": {
-            "m": 102,
-            "s": 5,
-            "f": 0,
-            "e": 85,
-            "b": 92.0
-        },
-        "aiScore": 88
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İNP",
-        "matchCode": "4481199",
-        "home": "Nottingham Forest",
-        "away": "Fulham",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "75.76",
-        "odds": "1.14",
-        "matchCount": "33",
-        "matchLink": "4481199",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "7/36",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:09",
-        "patternScore": 68.91,
-        "patternText": "410.226/595.287",
-        "patternInfo": {
-            "m": 108,
-            "s": 2,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 68
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İNP",
-        "matchCode": "4481199",
-        "home": "Nottingham Forest",
-        "away": "Fulham",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "84.85",
-        "odds": "1.05",
-        "matchCount": "33",
-        "matchLink": "4481199",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "7/36",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:09",
-        "patternScore": 70.38,
-        "patternText": "280.034/397.895",
-        "patternInfo": {
-            "m": 108,
-            "s": 17,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 98
-    },
-    {
-        "date": "02.01.2027 15:00",
         "league": "İK2",
         "matchCode": "4482692",
         "home": "Forfar Athletic",
@@ -3553,11 +3313,11 @@
         "matchCount": "123",
         "matchLink": "4516229",
         "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "22/123",
+        "predictedScore": "2-1",
+        "predictedScoreText": "16/119",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:18",
         "patternScore": 69.29,
         "patternText": "407.169/587.648",
         "patternInfo": {
@@ -3583,11 +3343,11 @@
         "matchCount": "123",
         "matchLink": "4516229",
         "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "22/123",
+        "predictedScore": "2-1",
+        "predictedScoreText": "16/119",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:18",
         "patternScore": 69.61,
         "patternText": "394.620/566.921",
         "patternInfo": {
@@ -3613,11 +3373,11 @@
         "matchCount": "123",
         "matchLink": "4516229",
         "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "22/123",
+        "predictedScore": "2-1",
+        "predictedScoreText": "16/119",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:18",
         "patternScore": 68.71,
         "patternText": "381.960/555.891",
         "patternInfo": {
@@ -3643,11 +3403,11 @@
         "matchCount": "123",
         "matchLink": "4516229",
         "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "22/123",
+        "predictedScore": "2-1",
+        "predictedScoreText": "16/119",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:18",
         "patternScore": 69.95,
         "patternText": "411.428/588.200",
         "patternInfo": {
@@ -3673,11 +3433,11 @@
         "matchCount": "123",
         "matchLink": "4516229",
         "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "22/123",
+        "predictedScore": "2-1",
+        "predictedScoreText": "16/119",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:18",
         "patternScore": 68.25,
         "patternText": "368.103/539.342",
         "patternInfo": {
@@ -3870,156 +3630,6 @@
         "aiScore": 68
     },
     {
-        "date": "02.01.2027 14:00",
-        "league": "GALFAW",
-        "matchCode": "4508983",
-        "home": "Cardiff Dracon",
-        "away": "Caerphilly Athl",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "100.0",
-        "odds": "1.06",
-        "matchCount": "4",
-        "matchLink": "4508983",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "6/36",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:07",
-        "patternScore": 62.46,
-        "patternText": "436.210/698.360",
-        "patternInfo": {
-            "m": 91,
-            "s": 12,
-            "f": 0,
-            "e": 85,
-            "b": 93.75
-        },
-        "aiScore": 97
-    },
-    {
-        "date": "02.01.2027 14:00",
-        "league": "GALFAW",
-        "matchCode": "4508983",
-        "home": "Cardiff Dracon",
-        "away": "Caerphilly Athl",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "75.0",
-        "odds": "1.42",
-        "matchCount": "4",
-        "matchLink": "4508983",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "6/36",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:07",
-        "patternScore": 65.49,
-        "patternText": "446.464/681.728",
-        "patternInfo": {
-            "m": 82,
-            "s": 6,
-            "f": 5,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 56
-    },
-    {
-        "date": "02.01.2027 14:00",
-        "league": "GALFAW",
-        "matchCode": "4508983",
-        "home": "Cardiff Dracon",
-        "away": "Caerphilly Athl",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "75.0",
-        "odds": "1.28",
-        "matchCount": "4",
-        "matchLink": "4508983",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "6/36",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:07",
-        "patternScore": 65.67,
-        "patternText": "436.866/665.202",
-        "patternInfo": {
-            "m": 75,
-            "s": 8,
-            "f": 6,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 66
-    },
-    {
-        "date": "02.01.2027 14:30",
-        "league": "FAS2",
-        "matchCode": "4589862",
-        "home": "Chabab",
-        "away": "Olympique Dchei",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "81.82",
-        "odds": "1.14",
-        "matchCount": "11",
-        "matchLink": "4589862",
-        "status": "Pending",
-        "predictedScore": "0-0",
-        "predictedScoreText": "4/13",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:08",
-        "patternScore": 70.31,
-        "patternText": "346.335/492.598",
-        "patternInfo": {
-            "m": 82,
-            "s": 5,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 89
-    },
-    {
-        "date": "02.01.2027 14:30",
-        "league": "FAS2",
-        "matchCode": "4589862",
-        "home": "Chabab",
-        "away": "Olympique Dchei",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "81.82",
-        "odds": "1.29",
-        "matchCount": "11",
-        "matchLink": "4589862",
-        "status": "Pending",
-        "predictedScore": "0-0",
-        "predictedScoreText": "4/13",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:08",
-        "patternScore": 68.93,
-        "patternText": "273.255/396.421",
-        "patternInfo": {
-            "m": 67,
-            "s": 1,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 63
-    },
-    {
         "date": "02.01.2027 15:00",
         "league": "İNGNLP",
         "matchCode": "4518364",
@@ -4033,11 +3643,11 @@
         "matchCount": "17",
         "matchLink": "4518364",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "4-4",
+        "predictedScoreText": "2/12",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:17",
         "patternScore": 70.23,
         "patternText": "504.629/718.496",
         "patternInfo": {
@@ -4063,11 +3673,11 @@
         "matchCount": "17",
         "matchLink": "4518364",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "4-4",
+        "predictedScoreText": "2/12",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:17",
         "patternScore": 67.89,
         "patternText": "381.227/561.546",
         "patternInfo": {
@@ -4153,11 +3763,11 @@
         "matchCount": "60",
         "matchLink": "4519309",
         "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "6/60",
+        "predictedScore": "2-0",
+        "predictedScoreText": "11/72",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:20",
         "patternScore": 71.12,
         "patternText": "335.414/471.630",
         "patternInfo": {
@@ -4183,8 +3793,8 @@
         "matchCount": "9",
         "matchLink": "4519305",
         "status": "Pending",
-        "predictedScore": "1-3",
-        "predictedScoreText": "4/9",
+        "predictedScore": null,
+        "predictedScoreText": null,
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -4213,8 +3823,8 @@
         "matchCount": "9",
         "matchLink": "4519305",
         "status": "Pending",
-        "predictedScore": "1-3",
-        "predictedScoreText": "4/9",
+        "predictedScore": null,
+        "predictedScoreText": null,
         "mbs": 3,
         "tahminUpdated": false,
         "tahminUpdatedAt": null,
@@ -4287,7 +3897,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 98
+        "aiScore": 97
     },
     {
         "date": "02.01.2027 15:00",
@@ -4317,7 +3927,7 @@
             "e": 85,
             "b": 94.44
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "02.01.2027 15:00",
@@ -4617,7 +4227,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 52
+        "aiScore": 51
     },
     {
         "date": "02.01.2027 15:00",
@@ -4663,11 +4273,11 @@
         "matchCount": "48",
         "matchLink": "4515674",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "1-1",
+        "predictedScoreText": "11/69",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:19",
         "patternScore": 70.44,
         "patternText": "491.556/697.806",
         "patternInfo": {
@@ -4693,11 +4303,11 @@
         "matchCount": "48",
         "matchLink": "4515674",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "1-1",
+        "predictedScoreText": "11/69",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:19",
         "patternScore": 68.7,
         "patternText": "390.797/568.884",
         "patternInfo": {
@@ -4723,11 +4333,11 @@
         "matchCount": "48",
         "matchLink": "4515674",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "1-1",
+        "predictedScoreText": "11/69",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:19",
         "patternScore": 69.09,
         "patternText": "387.524/560.889",
         "patternInfo": {
@@ -4797,7 +4407,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "02.01.2027 15:00",
@@ -5221,36 +4831,6 @@
     },
     {
         "date": "02.01.2027 15:00",
-        "league": "İNGNLP",
-        "matchCode": "4519303",
-        "home": "Hitchin Town",
-        "away": "Bishops Stortfo",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 1X",
-        "ihtimal": "76.6",
-        "odds": "1.12",
-        "matchCount": "47",
-        "matchLink": "4519303",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "8/47",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.35,
-        "patternText": "413.696/596.531",
-        "patternInfo": {
-            "m": 103,
-            "s": 10,
-            "f": 0,
-            "e": 85,
-            "b": 92.86
-        },
-        "aiScore": 76
-    },
-    {
-        "date": "02.01.2027 15:00",
         "league": "İCON",
         "matchCode": "4516236",
         "home": "Weston-S-Mare",
@@ -5293,11 +4873,11 @@
         "matchCount": "78",
         "matchLink": "4515676",
         "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "10/78",
+        "predictedScore": "2-1",
+        "predictedScoreText": "16/119",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:18",
         "patternScore": 70.45,
         "patternText": "484.749/688.078",
         "patternInfo": {
@@ -5323,11 +4903,11 @@
         "matchCount": "78",
         "matchLink": "4515676",
         "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "10/78",
+        "predictedScore": "2-1",
+        "predictedScoreText": "16/119",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:18",
         "patternScore": 70.14,
         "patternText": "269.926/384.816",
         "patternInfo": {
@@ -5338,456 +4918,6 @@
             "b": 92.31
         },
         "aiScore": 85
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İBSL",
-        "matchCode": "4515140",
-        "home": "Sutton United",
-        "away": "Harrogate Town",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "73.91",
-        "odds": "1.11",
-        "matchCount": "23",
-        "matchLink": "4515140",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "5/23",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.21,
-        "patternText": "508.465/724.206",
-        "patternInfo": {
-            "m": 122,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 75
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İBSL",
-        "matchCode": "4515140",
-        "home": "Sutton United",
-        "away": "Harrogate Town",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "82.61",
-        "odds": "1.06",
-        "matchCount": "23",
-        "matchLink": "4515140",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "5/23",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.25,
-        "patternText": "283.417/403.446",
-        "patternInfo": {
-            "m": 95,
-            "s": 13,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 97
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İBSL",
-        "matchCode": "4515140",
-        "home": "Sutton United",
-        "away": "Harrogate Town",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "78.26",
-        "odds": "1.18",
-        "matchCount": "23",
-        "matchLink": "4515140",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "5/23",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.67,
-        "patternText": "399.161/581.293",
-        "patternInfo": {
-            "m": 100,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 91.67
-        },
-        "aiScore": 68
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İBSL",
-        "matchCode": "4515134",
-        "home": "Altrincham",
-        "away": "Yeovil Town",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 1X",
-        "ihtimal": "83.56",
-        "odds": "1.16",
-        "matchCount": "73",
-        "matchLink": "4515134",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "14/73",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.51,
-        "patternText": "481.970/693.333",
-        "patternInfo": {
-            "m": 87,
-            "s": 3,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 83
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İBSL",
-        "matchCode": "4515134",
-        "home": "Altrincham",
-        "away": "Yeovil Town",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (1:0) 1",
-        "ihtimal": "83.56164383561644",
-        "odds": "1.15",
-        "matchCount": "73",
-        "matchLink": "4515134",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "14/73",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.24,
-        "patternText": "457.484/660.725",
-        "patternInfo": {
-            "m": 99,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 85.29
-        },
-        "aiScore": 72
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İBSL",
-        "matchCode": "4515134",
-        "home": "Altrincham",
-        "away": "Yeovil Town",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "82.19",
-        "odds": "1.09",
-        "matchCount": "73",
-        "matchLink": "4515134",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "14/73",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.44,
-        "patternText": "520.770/739.325",
-        "patternInfo": {
-            "m": 120,
-            "s": 12,
-            "f": 5,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 91
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İBSL",
-        "matchCode": "4515134",
-        "home": "Altrincham",
-        "away": "Yeovil Town",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "73.97",
-        "odds": "1.12",
-        "matchCount": "73",
-        "matchLink": "4515134",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "14/73",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.24,
-        "patternText": "615.797/889.372",
-        "patternInfo": {
-            "m": 128,
-            "s": 8,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 78
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İKCL",
-        "matchCode": "4480397",
-        "home": "Raith Rovers",
-        "away": "Arbroath",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "75.51",
-        "odds": "1.07",
-        "matchCount": "49",
-        "matchLink": "4480397",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "9/49",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 70.44,
-        "patternText": "478.339/679.093",
-        "patternInfo": {
-            "m": 94,
-            "s": 2,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 84
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İKCL",
-        "matchCode": "4480397",
-        "home": "Raith Rovers",
-        "away": "Arbroath",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (0:2) 2",
-        "ihtimal": "73.46938775510205",
-        "odds": "1.18",
-        "matchCount": "49",
-        "matchLink": "4480397",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "9/49",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.74,
-        "patternText": "355.627/517.317",
-        "patternInfo": {
-            "m": 76,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 63
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İKCL",
-        "matchCode": "4480397",
-        "home": "Raith Rovers",
-        "away": "Arbroath",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "71.43",
-        "odds": "1.22",
-        "matchCount": "49",
-        "matchLink": "4480397",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "9/49",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.72,
-        "patternText": "378.451/550.691",
-        "patternInfo": {
-            "m": 86,
-            "s": 6,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 64
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İKCL",
-        "matchCode": "4480397",
-        "home": "Raith Rovers",
-        "away": "Arbroath",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "73.47",
-        "odds": "1.18",
-        "matchCount": "49",
-        "matchLink": "4480397",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "9/49",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.4,
-        "patternText": "379.232/554.431",
-        "patternInfo": {
-            "m": 89,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 92.31
-        },
-        "aiScore": 62
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İKCL",
-        "matchCode": "4480394",
-        "home": "Morton FC",
-        "away": "Livingston",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (2:0) 1",
-        "ihtimal": "76.47058823529412",
-        "odds": "1.25",
-        "matchCount": "17",
-        "matchLink": "4480394",
-        "status": "Pending",
-        "predictedScore": "0-0",
-        "predictedScoreText": "3/17",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.39,
-        "patternText": "364.881/533.530",
-        "patternInfo": {
-            "m": 73,
-            "s": 2,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 63
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İKCL",
-        "matchCode": "4480394",
-        "home": "Morton FC",
-        "away": "Livingston",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "70.59",
-        "odds": "1.07",
-        "matchCount": "17",
-        "matchLink": "4480394",
-        "status": "Pending",
-        "predictedScore": "0-0",
-        "predictedScoreText": "3/17",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 69.42,
-        "patternText": "422.758/609.021",
-        "patternInfo": {
-            "m": 97,
-            "s": 9,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 83
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İKCL",
-        "matchCode": "4480394",
-        "home": "Morton FC",
-        "away": "Livingston",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "70.59",
-        "odds": "1.15",
-        "matchCount": "17",
-        "matchLink": "4480394",
-        "status": "Pending",
-        "predictedScore": "0-0",
-        "predictedScoreText": "3/17",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.83,
-        "patternText": "421.981/613.038",
-        "patternInfo": {
-            "m": 101,
-            "s": 8,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 72
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İNGNLP",
-        "matchCode": "4519771",
-        "home": "Workington",
-        "away": "Lancaster City",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 1X",
-        "ihtimal": "76.92",
-        "odds": "1.21",
-        "matchCount": "26",
-        "matchLink": "4519771",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "6/26",
-        "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
-        "patternScore": 68.92,
-        "patternText": "413.353/599.789",
-        "patternInfo": {
-            "m": 94,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 91.67
-        },
-        "aiScore": 65
     },
     {
         "date": "02.01.2027 15:00",
@@ -5833,11 +4963,11 @@
         "matchCount": "72",
         "matchLink": "4519302",
         "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "8/72",
+        "predictedScore": null,
+        "predictedScoreText": null,
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:15",
         "patternScore": 70.76,
         "patternText": "585.062/826.817",
         "patternInfo": {
@@ -5863,11 +4993,11 @@
         "matchCount": "78",
         "matchLink": "4518843",
         "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "9/78",
+        "predictedScore": null,
+        "predictedScoreText": null,
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:15",
         "patternScore": 70.85,
         "patternText": "327.708/462.536",
         "patternInfo": {
@@ -5877,7 +5007,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 85
+        "aiScore": 84
     },
     {
         "date": "02.01.2027 15:00",
@@ -5893,11 +5023,11 @@
         "matchCount": "34",
         "matchLink": "4518367",
         "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "6/34",
+        "predictedScore": "1-2",
+        "predictedScoreText": "3/20",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:17",
         "patternScore": 70.39,
         "patternText": "491.825/698.684",
         "patternInfo": {
@@ -5923,11 +5053,11 @@
         "matchCount": "40",
         "matchLink": "4516234",
         "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "6/40",
+        "predictedScore": "1-1",
+        "predictedScoreText": "9/70",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:17",
         "patternScore": 70.39,
         "patternText": "493.595/701.198",
         "patternInfo": {
@@ -5953,11 +5083,11 @@
         "matchCount": "40",
         "matchLink": "4516234",
         "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "6/40",
+        "predictedScore": "1-1",
+        "predictedScoreText": "9/70",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:17",
         "patternScore": 69.44,
         "patternText": "401.346/577.988",
         "patternInfo": {
@@ -6043,11 +5173,11 @@
         "matchCount": "25",
         "matchLink": "4489503",
         "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "7/25",
+        "predictedScore": "0-0",
+        "predictedScoreText": "4/31",
         "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:19",
         "patternScore": 70.49,
         "patternText": "503.790/714.702",
         "patternInfo": {
@@ -6073,11 +5203,11 @@
         "matchCount": "25",
         "matchLink": "4489503",
         "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "7/25",
+        "predictedScore": "0-0",
+        "predictedScoreText": "4/31",
         "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:19",
         "patternScore": 69.78,
         "patternText": "270.284/387.336",
         "patternInfo": {
@@ -6103,11 +5233,11 @@
         "matchCount": "25",
         "matchLink": "4489503",
         "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "7/25",
+        "predictedScore": "0-0",
+        "predictedScoreText": "4/31",
         "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:19",
         "patternScore": 69.51,
         "patternText": "250.798/360.825",
         "patternInfo": {
@@ -6133,11 +5263,11 @@
         "matchCount": "25",
         "matchLink": "4489503",
         "status": "Pending",
-        "predictedScore": "1-2",
-        "predictedScoreText": "7/25",
+        "predictedScore": "0-0",
+        "predictedScoreText": "4/31",
         "mbs": 2,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:19",
         "patternScore": 69.67,
         "patternText": "410.710/589.486",
         "patternInfo": {
@@ -6163,11 +5293,11 @@
         "matchCount": "39",
         "matchLink": "4481200",
         "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "8/39",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/14",
         "mbs": 1,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:19",
         "patternScore": 70.57,
         "patternText": "317.791/450.303",
         "patternInfo": {
@@ -6193,11 +5323,11 @@
         "matchCount": "39",
         "matchLink": "4481200",
         "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "8/39",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/14",
         "mbs": 1,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:19",
         "patternScore": 69.68,
         "patternText": "258.326/370.757",
         "patternInfo": {
@@ -6223,11 +5353,11 @@
         "matchCount": "39",
         "matchLink": "4481200",
         "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "8/39",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/14",
         "mbs": 1,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:19",
         "patternScore": 69.47,
         "patternText": "256.817/369.664",
         "patternInfo": {
@@ -6253,11 +5383,11 @@
         "matchCount": "39",
         "matchLink": "4481200",
         "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "8/39",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/14",
         "mbs": 1,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:19",
         "patternScore": 69.26,
         "patternText": "408.698/590.123",
         "patternInfo": {
@@ -6283,11 +5413,11 @@
         "matchCount": "39",
         "matchLink": "4481200",
         "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "8/39",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/14",
         "mbs": 1,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:19",
         "patternScore": 68.72,
         "patternText": "381.245/554.794",
         "patternInfo": {
@@ -6313,11 +5443,11 @@
         "matchCount": "41",
         "matchLink": "4482689",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "2-1",
+        "predictedScoreText": "6/44",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:20",
         "patternScore": 70.32,
         "patternText": "491.679/699.237",
         "patternInfo": {
@@ -6343,11 +5473,11 @@
         "matchCount": "41",
         "matchLink": "4482689",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "2-1",
+        "predictedScoreText": "6/44",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:20",
         "patternScore": 69.27,
         "patternText": "395.583/571.067",
         "patternInfo": {
@@ -6373,11 +5503,11 @@
         "matchCount": "92",
         "matchLink": "4480395",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/48",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:20",
         "patternScore": 69.72,
         "patternText": "270.711/388.261",
         "patternInfo": {
@@ -6403,11 +5533,11 @@
         "matchCount": "92",
         "matchLink": "4480395",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/48",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:20",
         "patternScore": 69.6,
         "patternText": "394.915/567.403",
         "patternInfo": {
@@ -6417,7 +5547,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 86
+        "aiScore": 85
     },
     {
         "date": "02.01.2027 15:00",
@@ -6433,11 +5563,11 @@
         "matchCount": "92",
         "matchLink": "4480395",
         "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/48",
         "mbs": 3,
-        "tahminUpdated": false,
-        "tahminUpdatedAt": null,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:20",
         "patternScore": 68.51,
         "patternText": "381.794/557.282",
         "patternInfo": {
@@ -6447,7 +5577,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "02.01.2027 15:00",
@@ -6477,7 +5607,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 87
+        "aiScore": 86
     },
     {
         "date": "02.01.2027 15:45",
@@ -6567,7 +5697,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 98
+        "aiScore": 97
     },
     {
         "date": "02.01.2027 16:00",
@@ -6597,7 +5727,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "02.01.2027 16:00",
@@ -6867,7 +5997,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "02.01.2027 16:30",
@@ -6957,7 +6087,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "02.01.2027 16:30",
@@ -7287,7 +6417,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "02.01.2027 17:30",
@@ -7437,7 +6567,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 79
+        "aiScore": 78
     },
     {
         "date": "02.01.2027 18:00",
@@ -7527,7 +6657,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "02.01.2027 18:00",
@@ -8037,7 +7167,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 57
+        "aiScore": 56
     },
     {
         "date": "02.01.2027 18:00",
@@ -8517,7 +7647,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "02.01.2027 20:00",
@@ -9177,7 +8307,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "03.01.2027 06:00",
@@ -9327,7 +8457,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "03.01.2027 11:30",
@@ -9627,7 +8757,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "03.01.2027 11:30",
@@ -9747,7 +8877,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 58
+        "aiScore": 59
     },
     {
         "date": "03.01.2027 12:00",
@@ -9987,7 +9117,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "03.01.2027 12:55",
@@ -10227,7 +9357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "03.01.2027 13:30",
@@ -10557,7 +9687,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "03.01.2027 13:30",
@@ -10647,7 +9777,7 @@
             "e": 85,
             "b": 88.24
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "03.01.2027 14:00",
@@ -10677,7 +9807,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "03.01.2027 14:00",
@@ -11247,7 +10377,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "03.01.2027 14:00",
@@ -11397,7 +10527,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "03.01.2027 14:30",
@@ -11727,7 +10857,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "03.01.2027 15:45",
@@ -12057,7 +11187,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "03.01.2027 16:15",
@@ -12267,7 +11397,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "03.01.2027 16:30",
@@ -12357,7 +11487,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "03.01.2027 16:30",
@@ -12687,7 +11817,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "03.01.2027 16:30",
@@ -12717,7 +11847,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "03.01.2027 16:30",
@@ -12987,7 +12117,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "03.01.2027 17:15",
@@ -13647,7 +12777,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 99
+        "aiScore": 98
     },
     {
         "date": "03.01.2027 17:30",
@@ -13707,7 +12837,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 58
+        "aiScore": 57
     },
     {
         "date": "03.01.2027 17:30",
@@ -14097,7 +13227,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "03.01.2027 20:00",
@@ -14457,7 +13587,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "04.01.2027 18:00",
@@ -14577,7 +13707,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "04.01.2027 18:00",
@@ -14757,7 +13887,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "04.01.2027 19:30",
@@ -14877,7 +14007,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 98
+        "aiScore": 97
     },
     {
         "date": "04.01.2027 19:30",
@@ -15117,7 +14247,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "04.01.2027 19:45",
@@ -15147,7 +14277,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "04.01.2027 19:45",
@@ -15597,7 +14727,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 54
+        "aiScore": 53
     },
     {
         "date": "03.01.2027 16:00",
@@ -15657,7 +14787,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "03.01.2027 16:00",
@@ -15867,7 +14997,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "03.01.2027 15:45",
@@ -15897,7 +15027,7 @@
             "e": 85,
             "b": 94.12
         },
-        "aiScore": 60
+        "aiScore": 61
     },
     {
         "date": "03.01.2027 15:45",
@@ -15927,7 +15057,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "03.01.2027 15:45",
@@ -15990,186 +15120,6 @@
         "aiScore": 91
     },
     {
-        "date": "02.01.2027 12:00",
-        "league": "İTAPŞ1",
-        "matchCode": "4544817",
-        "home": "AC Milan U20",
-        "away": "Como U20",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "83.02",
-        "odds": "1.07",
-        "matchCount": "53",
-        "matchLink": "4544817",
-        "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "7/50",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:03",
-        "patternScore": 71.07,
-        "patternText": "304.103/427.902",
-        "patternInfo": {
-            "m": 63,
-            "s": 5,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 94
-    },
-    {
-        "date": "02.01.2027 12:00",
-        "league": "İTAPŞ1",
-        "matchCode": "4544817",
-        "home": "AC Milan U20",
-        "away": "Como U20",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "71.7",
-        "odds": "1.29",
-        "matchCount": "53",
-        "matchLink": "4544817",
-        "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "7/50",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:03",
-        "patternScore": 68.09,
-        "patternText": "346.760/509.252",
-        "patternInfo": {
-            "m": 57,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 57
-    },
-    {
-        "date": "02.01.2027 13:00",
-        "league": "TUN1",
-        "matchCode": "4539689",
-        "home": "Olympique Beja",
-        "away": "Club Africain",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Match Result 2",
-        "ihtimal": "100.0",
-        "odds": "1.35",
-        "matchCount": "1",
-        "matchLink": "4539689",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:07",
-        "patternScore": 58.45,
-        "patternText": "329.326/563.442",
-        "patternInfo": {
-            "m": 81,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 85.71
-        },
-        "aiScore": 52
-    },
-    {
-        "date": "02.01.2027 13:00",
-        "league": "TUN1",
-        "matchCode": "4539689",
-        "home": "Olympique Beja",
-        "away": "Club Africain",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "100.0",
-        "odds": "1.09",
-        "matchCount": "1",
-        "matchLink": "4539689",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:07",
-        "patternScore": 62.4,
-        "patternText": "435.244/697.526",
-        "patternInfo": {
-            "m": 87,
-            "s": 9,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 92
-    },
-    {
-        "date": "02.01.2027 13:00",
-        "league": "TUN1",
-        "matchCode": "4539689",
-        "home": "Olympique Beja",
-        "away": "Club Africain",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Both Teams to Score - No",
-        "ihtimal": "100.0",
-        "odds": "1.24",
-        "matchCount": "1",
-        "matchLink": "4539689",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:07",
-        "patternScore": 58.24,
-        "patternText": "333.446/572.504",
-        "patternInfo": {
-            "m": 83,
-            "s": 7,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 57
-    },
-    {
-        "date": "02.01.2027 13:00",
-        "league": "TUN1",
-        "matchCode": "4539689",
-        "home": "Olympique Beja",
-        "away": "Club Africain",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Under 0.5",
-        "ihtimal": "100.0",
-        "odds": "2.05",
-        "matchCount": "1",
-        "matchLink": "4539689",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:07",
-        "patternScore": 58.11,
-        "patternText": "316.368/544.404",
-        "patternInfo": {
-            "m": 66,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 50
-    },
-    {
         "date": "02.01.2027 16:30",
         "league": "SEN",
         "matchCode": "4595425",
@@ -16197,7 +15147,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 82
+        "aiScore": 81
     },
     {
         "date": "03.01.2027 14:00",
@@ -16287,7 +15237,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "03.01.2027 20:30",
@@ -16377,7 +15327,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 97
+        "aiScore": 96
     },
     {
         "date": "03.01.2027 10:00",
@@ -16497,7 +15447,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "03.01.2027 11:00",
@@ -16587,7 +15537,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "03.01.2027 15:00",
@@ -16617,7 +15567,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 96
+        "aiScore": 95
     },
     {
         "date": "03.01.2027 15:00",
@@ -16797,7 +15747,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "03.01.2027 18:00",
@@ -17127,7 +16077,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "01.01.2027 07:00",
@@ -17157,7 +16107,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 99
+        "aiScore": 98
     },
     {
         "date": "01.01.2027 07:00",
@@ -17187,7 +16137,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "01.01.2027 08:00",
@@ -17217,7 +16167,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "01.01.2027 12:15",
@@ -17277,7 +16227,7 @@
             "e": 85,
             "b": 89.47
         },
-        "aiScore": 84
+        "aiScore": 83
     },
     {
         "date": "01.01.2027 12:30",
@@ -17307,7 +16257,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "01.01.2027 12:35",
@@ -17337,7 +16287,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
+        "aiScore": 89
     },
     {
         "date": "01.01.2027 12:50",
@@ -17607,7 +16557,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "01.01.2027 15:00",
@@ -17787,7 +16737,7 @@
             "e": 85,
             "b": 86.36
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "01.01.2027 15:00",
@@ -18027,7 +16977,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 88
+        "aiScore": 87
     },
     {
         "date": "01.01.2027 12:30",
@@ -18297,7 +17247,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "01.01.2027 15:00",
@@ -18837,7 +17787,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "01.01.2027 15:00",
@@ -18987,7 +17937,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "01.01.2027 12:50",
@@ -19107,7 +18057,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "01.01.2027 14:30",
@@ -19227,7 +18177,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "01.01.2027 14:30",
@@ -19287,7 +18237,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "02.01.2027 16:00",
@@ -19317,7 +18267,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 99
+        "aiScore": 98
     },
     {
         "date": "02.01.2027 16:00",
@@ -19677,7 +18627,7 @@
             "e": 85,
             "b": 90.0
         },
-        "aiScore": 68
+        "aiScore": 67
     },
     {
         "date": "01.01.2027 16:00",
@@ -19737,7 +18687,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "01.01.2027 14:00",
@@ -20037,7 +18987,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "01.01.2027 15:00",
@@ -20097,7 +19047,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 99
+        "aiScore": 98
     },
     {
         "date": "01.01.2027 15:00",
@@ -20337,7 +19287,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "01.01.2027 15:00",
@@ -20847,7 +19797,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 89
+        "aiScore": 88
     },
     {
         "date": "01.01.2027 15:00",
@@ -20997,7 +19947,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 81
+        "aiScore": 80
     },
     {
         "date": "01.01.2027 15:00",
@@ -21027,7 +19977,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "01.01.2027 15:00",
@@ -21147,7 +20097,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 70
+        "aiScore": 69
     },
     {
         "date": "01.01.2027 15:00",
@@ -21207,7 +20157,7 @@
             "e": 85,
             "b": 93.75
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "01.01.2027 15:00",
@@ -21477,7 +20427,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "01.01.2027 15:00",
@@ -21567,7 +20517,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "01.01.2027 15:00",
@@ -21717,7 +20667,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "01.01.2027 15:00",
@@ -21777,7 +20727,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 62
+        "aiScore": 63
     },
     {
         "date": "01.01.2027 15:00",
@@ -21807,7 +20757,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "01.01.2027 15:00",
@@ -22797,7 +21747,7 @@
             "e": 85,
             "b": 92.86
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "02.01.2027 04:00",
@@ -23247,7 +22197,7 @@
             "e": 85,
             "b": 88.64
         },
-        "aiScore": 95
+        "aiScore": 94
     },
     {
         "date": "03.01.2027 14:00",
@@ -23307,7 +22257,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "03.01.2027 20:00",
@@ -23367,7 +22317,7 @@
             "e": 85,
             "b": 72.0
         },
-        "aiScore": 53
+        "aiScore": 52
     },
     {
         "date": "02.01.2027 07:00",
@@ -23547,7 +22497,7 @@
             "e": 85,
             "b": 93.33
         },
-        "aiScore": 71
+        "aiScore": 70
     },
     {
         "date": "02.01.2027 12:00",
@@ -23668,96 +22618,6 @@
             "b": 100.0
         },
         "aiScore": 69
-    },
-    {
-        "date": "02.01.2027 12:00",
-        "league": "GALFAW",
-        "matchCode": "4508747",
-        "home": "Guilsfield Fc",
-        "away": "Newtown AFC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance X2",
-        "ihtimal": "74.47",
-        "odds": "1.11",
-        "matchCount": "47",
-        "matchLink": "4508747",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:03",
-        "patternScore": 69.14,
-        "patternText": "366.180/529.616",
-        "patternInfo": {
-            "m": 67,
-            "s": 5,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 75
-    },
-    {
-        "date": "02.01.2027 12:00",
-        "league": "GALFAW",
-        "matchCode": "4508747",
-        "home": "Guilsfield Fc",
-        "away": "Newtown AFC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "80.85",
-        "odds": "1.07",
-        "matchCount": "47",
-        "matchLink": "4508747",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:03",
-        "patternScore": 70.06,
-        "patternText": "243.871/348.079",
-        "patternInfo": {
-            "m": 69,
-            "s": 9,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 96
-    },
-    {
-        "date": "02.01.2027 12:05",
-        "league": "SUUD2",
-        "matchCode": "4572913",
-        "home": "Al Rawdhah",
-        "away": "Jerash Fc",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance X2",
-        "ihtimal": "75.56",
-        "odds": "1.25",
-        "matchCount": "45",
-        "matchLink": "4572913",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "6/33",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:04",
-        "patternScore": 68.6,
-        "patternText": "343.300/500.472",
-        "patternInfo": {
-            "m": 58,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 90.91
-        },
-        "aiScore": 63
     },
     {
         "date": "03.01.2027 16:00",
@@ -24477,67 +23337,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 90
-    },
-    {
-        "date": "02.01.2027 12:50",
-        "league": "BAE2",
-        "matchCode": "4574681",
-        "home": "Emirates Club",
-        "away": "Gulf Heroes",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "72.9",
-        "odds": "1.10",
-        "matchCount": "107",
-        "matchLink": "4574681",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "10/56",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:05",
-        "patternScore": 70.44,
-        "patternText": "445.705/632.759",
-        "patternInfo": {
-            "m": 93,
-            "s": 7,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 76
-    },
-    {
-        "date": "02.01.2027 12:55",
-        "league": "BAE2",
-        "matchCode": "4574683",
-        "home": "Al Ittifaq",
-        "away": "Al Bataeh",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "71.88",
-        "odds": "1.10",
-        "matchCount": "32",
-        "matchLink": "4574683",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:06",
-        "patternScore": 70.45,
-        "patternText": "464.796/659.773",
-        "patternInfo": {
-            "m": 94,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 75
+        "aiScore": 89
     },
     {
         "date": "02.01.2027 13:00",
@@ -24897,7 +23697,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "02.01.2027 13:00",
@@ -25317,7 +24117,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 51
+        "aiScore": 50
     },
     {
         "date": "02.01.2027 13:00",
@@ -25377,7 +24177,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "02.01.2027 13:00",
@@ -25617,7 +24417,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 53
+        "aiScore": 52
     },
     {
         "date": "02.01.2027 11:00",
@@ -25647,7 +24447,7 @@
             "e": 85,
             "b": 94.12
         },
-        "aiScore": 60
+        "aiScore": 61
     },
     {
         "date": "02.01.2027 11:00",
@@ -25857,7 +24657,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 69
+        "aiScore": 68
     },
     {
         "date": "02.01.2027 13:30",
@@ -26217,7 +25017,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "02.01.2027 13:30",
@@ -26337,7 +25137,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 93
+        "aiScore": 92
     },
     {
         "date": "02.01.2027 08:40",
@@ -26427,7 +25227,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 65
+        "aiScore": 64
     },
     {
         "date": "02.01.2027 09:00",
@@ -26757,7 +25557,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "02.01.2027 14:00",
@@ -27087,7 +25887,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 61
+        "aiScore": 62
     },
     {
         "date": "02.01.2027 14:00",
@@ -27117,7 +25917,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 98
+        "aiScore": 97
     },
     {
         "date": "02.01.2027 14:00",
@@ -27330,126 +26130,6 @@
         "aiScore": 55
     },
     {
-        "date": "02.01.2027 14:00",
-        "league": "İTA",
-        "matchCode": "4475205",
-        "home": "ACF Fiorentina",
-        "away": "SS Lazio",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "73.33",
-        "odds": "1.11",
-        "matchCount": "15",
-        "matchLink": "4475205",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "2/13",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:08",
-        "patternScore": 70.16,
-        "patternText": "510.538/727.706",
-        "patternInfo": {
-            "m": 93,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 79
-    },
-    {
-        "date": "02.01.2027 14:00",
-        "league": "İTA",
-        "matchCode": "4475205",
-        "home": "ACF Fiorentina",
-        "away": "SS Lazio",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (2:0) 1",
-        "ihtimal": "80.0",
-        "odds": "1.12",
-        "matchCount": "15",
-        "matchLink": "4475205",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "2/13",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:08",
-        "patternScore": 69.27,
-        "patternText": "257.992/372.433",
-        "patternInfo": {
-            "m": 77,
-            "s": 12,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 85
-    },
-    {
-        "date": "02.01.2027 14:00",
-        "league": "İTA",
-        "matchCode": "4475205",
-        "home": "ACF Fiorentina",
-        "away": "SS Lazio",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "73.33",
-        "odds": "1.33",
-        "matchCount": "15",
-        "matchLink": "4475205",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "2/13",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:08",
-        "patternScore": 68.13,
-        "patternText": "368.285/540.565",
-        "patternInfo": {
-            "m": 80,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 56
-    },
-    {
-        "date": "02.01.2027 14:00",
-        "league": "İTA",
-        "matchCode": "4475205",
-        "home": "ACF Fiorentina",
-        "away": "SS Lazio",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "80.0",
-        "odds": "1.11",
-        "matchCount": "15",
-        "matchLink": "4475205",
-        "status": "Pending",
-        "predictedScore": "1-0",
-        "predictedScoreText": "2/13",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:08",
-        "patternScore": 69.39,
-        "patternText": "285.229/411.036",
-        "patternInfo": {
-            "m": 86,
-            "s": 11,
-            "f": 4,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 93
-    },
-    {
         "date": "02.01.2027 14:30",
         "league": "FAS2",
         "matchCode": "4589861",
@@ -27477,7 +26157,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 74
+        "aiScore": 73
     },
     {
         "date": "02.01.2027 14:30",
@@ -27630,396 +26310,6 @@
         "aiScore": 80
     },
     {
-        "date": "02.01.2027 12:15",
-        "league": "MALES",
-        "matchCode": "4537680",
-        "home": "Melaka United FC",
-        "away": "Terengganu FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "77.78",
-        "odds": "1.08",
-        "matchCount": "27",
-        "matchLink": "4537680",
-        "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "6/22",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:04",
-        "patternScore": 70.51,
-        "patternText": "468.971/665.092",
-        "patternInfo": {
-            "m": 82,
-            "s": 8,
-            "f": 4,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 89
-    },
-    {
-        "date": "02.01.2027 12:15",
-        "league": "MALES",
-        "matchCode": "4537680",
-        "home": "Melaka United FC",
-        "away": "Terengganu FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "70.37",
-        "odds": "1.37",
-        "matchCount": "27",
-        "matchLink": "4537680",
-        "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "6/22",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:04",
-        "patternScore": 68.53,
-        "patternText": "366.017/534.084",
-        "patternInfo": {
-            "m": 70,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 93.33
-        },
-        "aiScore": 55
-    },
-    {
-        "date": "02.01.2027 12:15",
-        "league": "MALES",
-        "matchCode": "4537680",
-        "home": "Melaka United FC",
-        "away": "Terengganu FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance X2",
-        "ihtimal": "77.78",
-        "odds": "1.07",
-        "matchCount": "27",
-        "matchLink": "4537680",
-        "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "6/22",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:04",
-        "patternScore": 69.4,
-        "patternText": "377.511/543.958",
-        "patternInfo": {
-            "m": 74,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 93.33
-        },
-        "aiScore": 81
-    },
-    {
-        "date": "02.01.2027 12:15",
-        "league": "MALES",
-        "matchCode": "4537680",
-        "home": "Melaka United FC",
-        "away": "Terengganu FC",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "70.37",
-        "odds": "1.40",
-        "matchCount": "27",
-        "matchLink": "4537680",
-        "status": "Pending",
-        "predictedScore": "0-1",
-        "predictedScoreText": "6/22",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:04",
-        "patternScore": 68.18,
-        "patternText": "356.973/523.568",
-        "patternInfo": {
-            "m": 69,
-            "s": 5,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 58
-    },
-    {
-        "date": "02.01.2027 12:30",
-        "league": "İNP",
-        "matchCode": "4481194",
-        "home": "Brighton & Hove Albion",
-        "away": "Manchester United",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "71.43",
-        "odds": "1.10",
-        "matchCount": "7",
-        "matchLink": "4481194",
-        "status": "Pending",
-        "predictedScore": "2-2",
-        "predictedScoreText": "2/7",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:04",
-        "patternScore": 69.63,
-        "patternText": "493.295/708.499",
-        "patternInfo": {
-            "m": 100,
-            "s": 16,
-            "f": 7,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 94
-    },
-    {
-        "date": "02.01.2027 12:30",
-        "league": "İNP",
-        "matchCode": "4481194",
-        "home": "Brighton & Hove Albion",
-        "away": "Manchester United",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (0:2) 2",
-        "ihtimal": "71.42857142857143",
-        "odds": "1.18",
-        "matchCount": "7",
-        "matchLink": "4481194",
-        "status": "Pending",
-        "predictedScore": "2-2",
-        "predictedScoreText": "2/7",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:04",
-        "patternScore": 67.71,
-        "patternText": "367.883/543.327",
-        "patternInfo": {
-            "m": 84,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 66
-    },
-    {
-        "date": "02.01.2027 12:30",
-        "league": "İNP",
-        "matchCode": "4481194",
-        "home": "Brighton & Hove Albion",
-        "away": "Manchester United",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (1:0) 1",
-        "ihtimal": "71.42857142857143",
-        "odds": "1.08",
-        "matchCount": "7",
-        "matchLink": "4481194",
-        "status": "Pending",
-        "predictedScore": "2-2",
-        "predictedScoreText": "2/7",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:04",
-        "patternScore": 68.18,
-        "patternText": "393.051/576.450",
-        "patternInfo": {
-            "m": 90,
-            "s": 10,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 92
-    },
-    {
-        "date": "02.01.2027 12:30",
-        "league": "İNP",
-        "matchCode": "4481194",
-        "home": "Brighton & Hove Albion",
-        "away": "Manchester United",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 2.5 Goals",
-        "ihtimal": "71.43",
-        "odds": "1.32",
-        "matchCount": "7",
-        "matchLink": "4481194",
-        "status": "Pending",
-        "predictedScore": "2-2",
-        "predictedScoreText": "2/7",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:04",
-        "patternScore": 67.13,
-        "patternText": "362.986/540.705",
-        "patternInfo": {
-            "m": 85,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 88.89
-        },
-        "aiScore": 55
-    },
-    {
-        "date": "02.01.2027 12:30",
-        "league": "İNP",
-        "matchCode": "4481194",
-        "home": "Brighton & Hove Albion",
-        "away": "Manchester United",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 4.5 Goals",
-        "ihtimal": "71.43",
-        "odds": "1.10",
-        "matchCount": "7",
-        "matchLink": "4481194",
-        "status": "Pending",
-        "predictedScore": "2-2",
-        "predictedScoreText": "2/7",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:04",
-        "patternScore": 68.45,
-        "patternText": "390.010/569.736",
-        "patternInfo": {
-            "m": 90,
-            "s": 10,
-            "f": 4,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 90
-    },
-    {
-        "date": "02.01.2027 12:30",
-        "league": "İNP",
-        "matchCode": "4481194",
-        "home": "Brighton & Hove Albion",
-        "away": "Manchester United",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Both Teams to Score - Yes",
-        "ihtimal": "71.43",
-        "odds": "1.33",
-        "matchCount": "7",
-        "matchLink": "4481194",
-        "status": "Pending",
-        "predictedScore": "2-2",
-        "predictedScoreText": "2/7",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:04",
-        "patternScore": 66.99,
-        "patternText": "367.936/549.255",
-        "patternInfo": {
-            "m": 85,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 88.89
-        },
-        "aiScore": 55
-    },
-    {
-        "date": "02.01.2027 12:30",
-        "league": "İNP",
-        "matchCode": "4481194",
-        "home": "Brighton & Hove Albion",
-        "away": "Manchester United",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "85.71",
-        "odds": "1.08",
-        "matchCount": "7",
-        "matchLink": "4481194",
-        "status": "Pending",
-        "predictedScore": "2-2",
-        "predictedScoreText": "2/7",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:04",
-        "patternScore": 69.0,
-        "patternText": "309.476/448.538",
-        "patternInfo": {
-            "m": 99,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 91.67
-        },
-        "aiScore": 91
-    },
-    {
-        "date": "02.01.2027 12:30",
-        "league": "İNP",
-        "matchCode": "4481194",
-        "home": "Brighton & Hove Albion",
-        "away": "Manchester United",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "100.0",
-        "odds": "1.10",
-        "matchCount": "7",
-        "matchLink": "4481194",
-        "status": "Pending",
-        "predictedScore": "2-2",
-        "predictedScoreText": "2/7",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:04",
-        "patternScore": 63.97,
-        "patternText": "267.708/418.488",
-        "patternInfo": {
-            "m": 89,
-            "s": 6,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 90
-    },
-    {
-        "date": "02.01.2027 12:30",
-        "league": "İNP",
-        "matchCode": "4481194",
-        "home": "Brighton & Hove Albion",
-        "away": "Manchester United",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 1.5",
-        "ihtimal": "71.43",
-        "odds": "1.93",
-        "matchCount": "7",
-        "matchLink": "4481194",
-        "status": "Pending",
-        "predictedScore": "2-2",
-        "predictedScoreText": "2/7",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:04",
-        "patternScore": 67.15,
-        "patternText": "348.060/518.330",
-        "patternInfo": {
-            "m": 65,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 88.89
-        },
-        "aiScore": 51
-    },
-    {
         "date": "02.01.2027 12:35",
         "league": "SUUD2",
         "matchCode": "4581335",
@@ -28048,96 +26338,6 @@
             "b": 100.0
         },
         "aiScore": 70
-    },
-    {
-        "date": "02.01.2027 13:00",
-        "league": "İS1",
-        "matchCode": "4492435",
-        "home": "Rayo Vallecano",
-        "away": "Atletico Madrid",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "90.91",
-        "odds": "1.09",
-        "matchCount": "11",
-        "matchLink": "4492435",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "3/12",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:07",
-        "patternScore": 70.65,
-        "patternText": "262.044/370.911",
-        "patternInfo": {
-            "m": 93,
-            "s": 8,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 98
-    },
-    {
-        "date": "02.01.2027 13:00",
-        "league": "İS1",
-        "matchCode": "4492435",
-        "home": "Rayo Vallecano",
-        "away": "Atletico Madrid",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "72.73",
-        "odds": "1.05",
-        "matchCount": "11",
-        "matchLink": "4492435",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "3/12",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:07",
-        "patternScore": 68.85,
-        "patternText": "400.890/582.308",
-        "patternInfo": {
-            "m": 99,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 88
-    },
-    {
-        "date": "02.01.2027 13:00",
-        "league": "İS1",
-        "matchCode": "4492435",
-        "home": "Rayo Vallecano",
-        "away": "Atletico Madrid",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "81.82",
-        "odds": "1.29",
-        "matchCount": "11",
-        "matchLink": "4492435",
-        "status": "Pending",
-        "predictedScore": "2-1",
-        "predictedScoreText": "3/12",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:07",
-        "patternScore": 68.23,
-        "patternText": "262.546/384.768",
-        "patternInfo": {
-            "m": 91,
-            "s": 5,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 62
     },
     {
         "date": "02.01.2027 13:00",
@@ -28827,7 +27027,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "02.01.2027 14:00",
@@ -28887,7 +27087,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 73
+        "aiScore": 72
     },
     {
         "date": "02.01.2027 14:00",
@@ -28947,7 +27147,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 78
+        "aiScore": 77
     },
     {
         "date": "02.01.2027 15:00",
@@ -28977,7 +27177,7 @@
             "e": 85,
             "b": 88.24
         },
-        "aiScore": 58
+        "aiScore": 57
     },
     {
         "date": "02.01.2027 15:00",
@@ -29157,7 +27357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 92
+        "aiScore": 91
     },
     {
         "date": "02.01.2027 15:00",
@@ -29187,7 +27387,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "02.01.2027 15:00",
@@ -29307,7 +27507,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 94
+        "aiScore": 93
     },
     {
         "date": "02.01.2027 15:00",
@@ -29337,337 +27537,7 @@
             "e": 85,
             "b": 94.74
         },
-        "aiScore": 92
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İN1",
-        "matchCode": "4489506",
-        "home": "Stockport County",
-        "away": "Burton Albion",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Match Result 1",
-        "ihtimal": "75.0",
-        "odds": "1.08",
-        "matchCount": "4",
-        "matchLink": "4489506",
-        "status": "Pending",
-        "predictedScore": "0-0",
-        "predictedScoreText": "2/4",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:08",
-        "patternScore": 65.93,
-        "patternText": "450.627/683.532",
-        "patternInfo": {
-            "m": 86,
-            "s": 3,
-            "f": 0,
-            "e": 85,
-            "b": 88.89
-        },
-        "aiScore": 84
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İN1",
-        "matchCode": "4489506",
-        "home": "Stockport County",
-        "away": "Burton Albion",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Both Teams to Score - No",
-        "ihtimal": "75.0",
-        "odds": "1.43",
-        "matchCount": "4",
-        "matchLink": "4489506",
-        "status": "Pending",
-        "predictedScore": "0-0",
-        "predictedScoreText": "2/4",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:08",
-        "patternScore": 64.67,
-        "patternText": "410.902/635.338",
-        "patternInfo": {
-            "m": 74,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 86.96
-        },
-        "aiScore": 52
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İN1",
-        "matchCode": "4489506",
-        "home": "Stockport County",
-        "away": "Burton Albion",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Result 1",
-        "ihtimal": "75.0",
-        "odds": "1.43",
-        "matchCount": "4",
-        "matchLink": "4489506",
-        "status": "Pending",
-        "predictedScore": "0-0",
-        "predictedScoreText": "2/4",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:08",
-        "patternScore": 64.84,
-        "patternText": "405.532/625.422",
-        "patternInfo": {
-            "m": 69,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 86.96
-        },
-        "aiScore": 52
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İN1",
-        "matchCode": "4489506",
-        "home": "Stockport County",
-        "away": "Burton Albion",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 12",
-        "ihtimal": "75.0",
-        "odds": "1.18",
-        "matchCount": "4",
-        "matchLink": "4489506",
-        "status": "Pending",
-        "predictedScore": "0-0",
-        "predictedScoreText": "2/4",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:08",
-        "patternScore": 65.27,
-        "patternText": "420.562/644.298",
-        "patternInfo": {
-            "m": 80,
-            "s": 2,
-            "f": 0,
-            "e": 85,
-            "b": 86.96
-        },
-        "aiScore": 64
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İN1",
-        "matchCode": "4489506",
-        "home": "Stockport County",
-        "away": "Burton Albion",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Over 0.5",
-        "ihtimal": "75.0",
-        "odds": "1.09",
-        "matchCount": "4",
-        "matchLink": "4489506",
-        "status": "Pending",
-        "predictedScore": "0-0",
-        "predictedScoreText": "2/4",
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:08",
-        "patternScore": 66.58,
-        "patternText": "484.924/728.375",
-        "patternInfo": {
-            "m": 104,
-            "s": 9,
-            "f": 3,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 90
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İN1",
-        "matchCode": "4489501",
-        "home": "Cambridge United",
-        "away": "Mansfield Town",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "77.95",
-        "odds": "1.11",
-        "matchCount": "127",
-        "matchLink": "4489501",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:09",
-        "patternScore": 70.29,
-        "patternText": "479.294/681.855",
-        "patternInfo": {
-            "m": 111,
-            "s": 1,
-            "f": 0,
-            "e": 85,
-            "b": 90.0
-        },
-        "aiScore": 74
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İN1",
-        "matchCode": "4489501",
-        "home": "Cambridge United",
-        "away": "Mansfield Town",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Handicap (1:0) 1",
-        "ihtimal": "70.07874015748031",
-        "odds": "1.14",
-        "matchCount": "127",
-        "matchLink": "4489501",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:09",
-        "patternScore": 68.73,
-        "patternText": "363.843/529.372",
-        "patternInfo": {
-            "m": 89,
-            "s": 2,
-            "f": 2,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 63
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İN1",
-        "matchCode": "4489501",
-        "home": "Cambridge United",
-        "away": "Mansfield Town",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "77.95",
-        "odds": "1.10",
-        "matchCount": "127",
-        "matchLink": "4489501",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:09",
-        "patternScore": 69.55,
-        "patternText": "395.149/568.176",
-        "patternInfo": {
-            "m": 97,
-            "s": 6,
-            "f": 0,
-            "e": 85,
-            "b": 89.66
-        },
-        "aiScore": 79
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İN1",
-        "matchCode": "4489501",
-        "home": "Cambridge United",
-        "away": "Mansfield Town",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Under 3.5 Goals",
-        "ihtimal": "70.87",
-        "odds": "1.14",
-        "matchCount": "127",
-        "matchLink": "4489501",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:09",
-        "patternScore": 68.87,
-        "patternText": "390.510/567.013",
-        "patternInfo": {
-            "m": 96,
-            "s": 4,
-            "f": 4,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 65
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İN1",
-        "matchCode": "4489501",
-        "home": "Cambridge United",
-        "away": "Mansfield Town",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Double Chance 1X",
-        "ihtimal": "74.8",
-        "odds": "1.07",
-        "matchCount": "127",
-        "matchLink": "4489501",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:09",
-        "patternScore": 69.81,
-        "patternText": "401.765/575.543",
-        "patternInfo": {
-            "m": 94,
-            "s": 4,
-            "f": 0,
-            "e": 85,
-            "b": 87.5
-        },
-        "aiScore": 77
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İN1",
-        "matchCode": "4489501",
-        "home": "Cambridge United",
-        "away": "Mansfield Town",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "1st Half Under 1.5",
-        "ihtimal": "70.87",
-        "odds": "1.23",
-        "matchCount": "127",
-        "matchLink": "4489501",
-        "status": "Pending",
-        "predictedScore": null,
-        "predictedScoreText": null,
-        "mbs": 2,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:09",
-        "patternScore": 68.33,
-        "patternText": "370.735/542.552",
-        "patternInfo": {
-            "m": 87,
-            "s": 8,
-            "f": 4,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 62
+        "aiScore": 91
     },
     {
         "date": "02.01.2027 15:00",
@@ -29817,7 +27687,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "02.01.2027 15:00",
@@ -29907,7 +27777,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 64
+        "aiScore": 63
     },
     {
         "date": "02.01.2027 15:00",
@@ -30057,7 +27927,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 96
+        "aiScore": 95
     },
     {
         "date": "02.01.2027 15:00",
@@ -30537,7 +28407,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "02.01.2027 15:00",
@@ -30601,66 +28471,6 @@
     },
     {
         "date": "02.01.2027 15:00",
-        "league": "İCON",
-        "matchCode": "4515680",
-        "home": "Scarborough At",
-        "away": "Chester",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "70.0",
-        "odds": "1.11",
-        "matchCount": "20",
-        "matchLink": "4515680",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "6/24",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:09",
-        "patternScore": 70.17,
-        "patternText": "510.426/727.430",
-        "patternInfo": {
-            "m": 117,
-            "s": 5,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 74
-    },
-    {
-        "date": "02.01.2027 15:00",
-        "league": "İCON",
-        "matchCode": "4515680",
-        "home": "Scarborough At",
-        "away": "Chester",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Over 1.5 Goals",
-        "ihtimal": "75.0",
-        "odds": "1.10",
-        "matchCount": "20",
-        "matchLink": "4515680",
-        "status": "Pending",
-        "predictedScore": "1-1",
-        "predictedScoreText": "6/24",
-        "mbs": 3,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:09",
-        "patternScore": 69.45,
-        "patternText": "423.902/610.406",
-        "patternInfo": {
-            "m": 105,
-            "s": 9,
-            "f": 0,
-            "e": 85,
-            "b": 88.89
-        },
-        "aiScore": 82
-    },
-    {
-        "date": "02.01.2027 15:00",
         "league": "İK2",
         "matchCode": "4482693",
         "home": "Stirling Albion",
@@ -30687,7 +28497,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "02.01.2027 15:00",
@@ -30807,7 +28617,7 @@
             "e": 85,
             "b": 92.31
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "02.01.2027 15:00",
@@ -31107,7 +28917,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 62
+        "aiScore": 63
     },
     {
         "date": "02.01.2027 15:00",
@@ -31137,7 +28947,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "02.01.2027 15:00",
@@ -31167,7 +28977,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 72
+        "aiScore": 71
     },
     {
         "date": "02.01.2027 15:00",
@@ -31227,7 +29037,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "02.01.2027 15:00",
@@ -31287,7 +29097,7 @@
             "e": 85,
             "b": 89.47
         },
-        "aiScore": 56
+        "aiScore": 55
     },
     {
         "date": "02.01.2027 15:00",
@@ -31557,7 +29367,7 @@
             "e": 85,
             "b": 91.67
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "02.01.2027 15:00",
@@ -31647,7 +29457,7 @@
             "e": 85,
             "b": 92.0
         },
-        "aiScore": 75
+        "aiScore": 74
     },
     {
         "date": "02.01.2027 15:00",
@@ -31947,7 +29757,7 @@
             "e": 85,
             "b": 87.5
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "02.01.2027 15:00",
@@ -32007,7 +29817,7 @@
             "e": 85,
             "b": 88.89
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "02.01.2027 15:00",
@@ -32037,7 +29847,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 76
+        "aiScore": 75
     },
     {
         "date": "02.01.2027 15:00",
@@ -32097,7 +29907,7 @@
             "e": 85,
             "b": 85.71
         },
-        "aiScore": 53
+        "aiScore": 52
     },
     {
         "date": "02.01.2027 15:00",
@@ -32187,7 +29997,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "02.01.2027 15:00",
@@ -32307,7 +30117,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "02.01.2027 15:00",
@@ -32431,36 +30241,6 @@
     },
     {
         "date": "02.01.2027 15:00",
-        "league": "İNP",
-        "matchCode": "4481193",
-        "home": "Brentford",
-        "away": "Crystal Palace",
-        "firstHalf": "-",
-        "finalScore": "-",
-        "prediction": "Double Chance 12",
-        "ihtimal": "89.47",
-        "odds": "1.07",
-        "matchCount": "19",
-        "matchLink": "4481193",
-        "status": "Pending",
-        "predictedScore": "2-0",
-        "predictedScoreText": "5/23",
-        "mbs": 1,
-        "tahminUpdated": true,
-        "tahminUpdatedAt": "02.01.2027 10:10",
-        "patternScore": 70.94,
-        "patternText": "355.118/500.562",
-        "patternInfo": {
-            "m": 122,
-            "s": 8,
-            "f": 1,
-            "e": 85,
-            "b": 100.0
-        },
-        "aiScore": 97
-    },
-    {
-        "date": "02.01.2027 15:00",
         "league": "İK1",
         "matchCode": "4482518",
         "home": "Queen of the South",
@@ -32487,7 +30267,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 80
+        "aiScore": 79
     },
     {
         "date": "02.01.2027 15:00",
@@ -32577,7 +30357,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 100
+        "aiScore": 99
     },
     {
         "date": "02.01.2027 15:00",
@@ -32667,7 +30447,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 77
+        "aiScore": 76
     },
     {
         "date": "02.01.2027 15:00",
@@ -32697,7 +30477,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 96
+        "aiScore": 95
     },
     {
         "date": "02.01.2027 15:00",
@@ -32787,7 +30567,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 97
+        "aiScore": 96
     },
     {
         "date": "02.01.2027 15:00",
@@ -32817,7 +30597,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 66
+        "aiScore": 65
     },
     {
         "date": "02.01.2027 15:00",
@@ -32877,7 +30657,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 91
+        "aiScore": 90
     },
     {
         "date": "02.01.2027 15:00",
@@ -32997,7 +30777,7 @@
             "e": 85,
             "b": 100.0
         },
-        "aiScore": 59
+        "aiScore": 60
     },
     {
         "date": "02.01.2027 15:00",
@@ -33477,7 +31257,7 @@
             "e": 85,
             "b": 90.91
         },
-        "aiScore": 67
+        "aiScore": 66
     },
     {
         "date": "02.01.2027 15:00",
@@ -33507,6 +31287,2269 @@
             "e": 85,
             "b": 92.31
         },
+        "aiScore": 72
+    },
+    {
+        "date": "02.01.2027 11:00",
+        "league": "VİETK",
+        "matchCode": "4593150",
+        "home": "FK SLNA Nitra",
+        "away": "Pho Hien FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Match Result 2",
+        "ihtimal": "86.67",
+        "odds": "1.24",
+        "matchCount": "15",
+        "matchLink": "4593150",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "5/15",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:02",
+        "patternScore": 68.3,
+        "patternText": "217.124/317.893",
+        "patternInfo": {
+            "m": 50,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 90.91
+        },
+        "aiScore": 62
+    },
+    {
+        "date": "02.01.2027 11:00",
+        "league": "VİETK",
+        "matchCode": "4593150",
+        "home": "FK SLNA Nitra",
+        "away": "Pho Hien FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Under 1.5",
+        "ihtimal": "80.0",
+        "odds": "1.23",
+        "matchCount": "15",
+        "matchLink": "4593150",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "5/15",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:02",
+        "patternScore": 68.21,
+        "patternText": "238.140/349.107",
+        "patternInfo": {
+            "m": 57,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 94.12
+        },
+        "aiScore": 68
+    },
+    {
+        "date": "02.01.2027 12:00",
+        "league": "İTAPŞ1",
+        "matchCode": "4544817",
+        "home": "AC Milan U20",
+        "away": "Como U20",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "84.0",
+        "odds": "1.08",
+        "matchCount": "50",
+        "matchLink": "4544817",
+        "status": "Pending",
+        "predictedScore": "2-0",
+        "predictedScoreText": "7/50",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:03",
+        "patternScore": 71.14,
+        "patternText": "309.113/434.518",
+        "patternInfo": {
+            "m": 67,
+            "s": 4,
+            "f": 0,
+            "e": 85,
+            "b": 89.47
+        },
+        "aiScore": 94
+    },
+    {
+        "date": "02.01.2027 12:00",
+        "league": "GALFAW",
+        "matchCode": "4508747",
+        "home": "Guilsfield Fc",
+        "away": "Newtown AFC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "79.31",
+        "odds": "1.09",
+        "matchCount": "29",
+        "matchLink": "4508747",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:03",
+        "patternScore": 70.75,
+        "patternText": "487.930/689.654",
+        "patternInfo": {
+            "m": 79,
+            "s": 8,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 92
+    },
+    {
+        "date": "02.01.2027 12:05",
+        "league": "SUUD2",
+        "matchCode": "4572913",
+        "home": "Al Rawdhah",
+        "away": "Jerash Fc",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "78.79",
+        "odds": "1.13",
+        "matchCount": "33",
+        "matchLink": "4572913",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "6/33",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:04",
+        "patternScore": 70.23,
+        "patternText": "463.014/659.294",
+        "patternInfo": {
+            "m": 83,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 77
+    },
+    {
+        "date": "02.01.2027 12:15",
+        "league": "MALES",
+        "matchCode": "4537680",
+        "home": "Melaka United FC",
+        "away": "Terengganu FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "86.36",
+        "odds": "1.07",
+        "matchCount": "22",
+        "matchLink": "4537680",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "6/22",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:04",
+        "patternScore": 71.07,
+        "patternText": "321.799/452.819",
+        "patternInfo": {
+            "m": 73,
+            "s": 8,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 97
+    },
+    {
+        "date": "02.01.2027 12:15",
+        "league": "MALES",
+        "matchCode": "4537680",
+        "home": "Melaka United FC",
+        "away": "Terengganu FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "81.82",
+        "odds": "1.37",
+        "matchCount": "22",
+        "matchLink": "4537680",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "6/22",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:04",
+        "patternScore": 68.71,
+        "patternText": "241.643/351.681",
+        "patternInfo": {
+            "m": 61,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 58
+    },
+    {
+        "date": "02.01.2027 12:15",
+        "league": "MALES",
+        "matchCode": "4537680",
+        "home": "Melaka United FC",
+        "away": "Terengganu FC",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance X2",
+        "ihtimal": "77.27",
+        "odds": "1.05",
+        "matchCount": "22",
+        "matchLink": "4537680",
+        "status": "Pending",
+        "predictedScore": "0-1",
+        "predictedScoreText": "6/22",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:04",
+        "patternScore": 69.17,
+        "patternText": "372.395/538.414",
+        "patternInfo": {
+            "m": 72,
+            "s": 7,
+            "f": 0,
+            "e": 85,
+            "b": 93.33
+        },
+        "aiScore": 90
+    },
+    {
+        "date": "02.01.2027 12:30",
+        "league": "İNP",
+        "matchCode": "4481194",
+        "home": "Brighton & Hove Albion",
+        "away": "Manchester United",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 1X",
+        "ihtimal": "71.43",
+        "odds": "1.11",
+        "matchCount": "7",
+        "matchLink": "4481194",
+        "status": "Pending",
+        "predictedScore": "2-2",
+        "predictedScoreText": "2/7",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:04",
+        "patternScore": 68.53,
+        "patternText": "425.100/620.357",
+        "patternInfo": {
+            "m": 92,
+            "s": 9,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 83
+    },
+    {
+        "date": "02.01.2027 12:30",
+        "league": "İNP",
+        "matchCode": "4481194",
+        "home": "Brighton & Hove Albion",
+        "away": "Manchester United",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (0:1) 2",
+        "ihtimal": "85.71428571428571",
+        "odds": "1.69",
+        "matchCount": "7",
+        "matchLink": "4481194",
+        "status": "Pending",
+        "predictedScore": "2-2",
+        "predictedScoreText": "2/7",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:04",
+        "patternScore": 67.06,
+        "patternText": "250.294/373.232",
+        "patternInfo": {
+            "m": 72,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 91.67
+        },
+        "aiScore": 52
+    },
+    {
+        "date": "02.01.2027 12:30",
+        "league": "İNP",
+        "matchCode": "4481194",
+        "home": "Brighton & Hove Albion",
+        "away": "Manchester United",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (1:0) 1",
+        "ihtimal": "71.42857142857143",
+        "odds": "1.08",
+        "matchCount": "7",
+        "matchLink": "4481194",
+        "status": "Pending",
+        "predictedScore": "2-2",
+        "predictedScoreText": "2/7",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:04",
+        "patternScore": 68.18,
+        "patternText": "393.051/576.450",
+        "patternInfo": {
+            "m": 90,
+            "s": 10,
+            "f": 3,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 91
+    },
+    {
+        "date": "02.01.2027 12:30",
+        "league": "İNP",
+        "matchCode": "4481194",
+        "home": "Brighton & Hove Albion",
+        "away": "Manchester United",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 4.5 Goals",
+        "ihtimal": "100.0",
+        "odds": "1.10",
+        "matchCount": "7",
+        "matchLink": "4481194",
+        "status": "Pending",
+        "predictedScore": "2-2",
+        "predictedScoreText": "2/7",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:04",
+        "patternScore": 63.92,
+        "patternText": "255.414/399.598",
+        "patternInfo": {
+            "m": 84,
+            "s": 5,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 92
+    },
+    {
+        "date": "02.01.2027 12:30",
+        "league": "İNP",
+        "matchCode": "4481194",
+        "home": "Brighton & Hove Albion",
+        "away": "Manchester United",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Both Teams to Score - Yes",
+        "ihtimal": "71.43",
+        "odds": "1.33",
+        "matchCount": "7",
+        "matchLink": "4481194",
+        "status": "Pending",
+        "predictedScore": "2-2",
+        "predictedScoreText": "2/7",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:04",
+        "patternScore": 66.99,
+        "patternText": "367.936/549.255",
+        "patternInfo": {
+            "m": 85,
+            "s": 4,
+            "f": 0,
+            "e": 85,
+            "b": 88.89
+        },
+        "aiScore": 55
+    },
+    {
+        "date": "02.01.2027 12:30",
+        "league": "İNP",
+        "matchCode": "4481194",
+        "home": "Brighton & Hove Albion",
+        "away": "Manchester United",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "71.43",
+        "odds": "1.10",
+        "matchCount": "7",
+        "matchLink": "4481194",
+        "status": "Pending",
+        "predictedScore": "2-2",
+        "predictedScoreText": "2/7",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:04",
+        "patternScore": 68.3,
+        "patternText": "409.420/599.478",
+        "patternInfo": {
+            "m": 96,
+            "s": 9,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 81
+    },
+    {
+        "date": "02.01.2027 12:50",
+        "league": "BAE2",
+        "matchCode": "4574680",
+        "home": "Dibba Al Fujairah",
+        "away": "Dubai City",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Match Result 1",
+        "ihtimal": "71.43",
+        "odds": "1.19",
+        "matchCount": "14",
+        "matchLink": "4574680",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/14",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:05",
+        "patternScore": 68.1,
+        "patternText": "363.002/533.045",
+        "patternInfo": {
+            "m": 69,
+            "s": 1,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 66
+    },
+    {
+        "date": "02.01.2027 12:50",
+        "league": "BAE2",
+        "matchCode": "4574680",
+        "home": "Dibba Al Fujairah",
+        "away": "Dubai City",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (0:2) 2",
+        "ihtimal": "71.42857142857143",
+        "odds": "1.57",
+        "matchCount": "14",
+        "matchLink": "4574680",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/14",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:05",
+        "patternScore": 68.14,
+        "patternText": "347.092/509.383",
+        "patternInfo": {
+            "m": 57,
+            "s": 4,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 54
+    },
+    {
+        "date": "02.01.2027 12:50",
+        "league": "BAE2",
+        "matchCode": "4574680",
+        "home": "Dibba Al Fujairah",
+        "away": "Dubai City",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "71.43",
+        "odds": "1.34",
+        "matchCount": "14",
+        "matchLink": "4574680",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/14",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:05",
+        "patternScore": 68.15,
+        "patternText": "381.964/560.465",
+        "patternInfo": {
+            "m": 72,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 92.31
+        },
+        "aiScore": 58
+    },
+    {
+        "date": "02.01.2027 12:50",
+        "league": "BAE2",
+        "matchCode": "4574681",
+        "home": "Emirates Club",
+        "away": "Gulf Heroes",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "75.0",
+        "odds": "1.11",
+        "matchCount": "56",
+        "matchLink": "4574681",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "10/56",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:05",
+        "patternScore": 70.47,
+        "patternText": "457.549/649.309",
+        "patternInfo": {
+            "m": 83,
+            "s": 4,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 77
+    },
+    {
+        "date": "02.01.2027 12:55",
+        "league": "BAE2",
+        "matchCode": "4574683",
+        "home": "Al Ittifaq",
+        "away": "Al Bataeh",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance X2",
+        "ihtimal": "77.14",
+        "odds": "1.10",
+        "matchCount": "35",
+        "matchLink": "4574683",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:06",
+        "patternScore": 69.19,
+        "patternText": "367.925/531.736",
+        "patternInfo": {
+            "m": 74,
+            "s": 5,
+            "f": 3,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 83
+    },
+    {
+        "date": "02.01.2027 13:00",
+        "league": "TUN1",
+        "matchCode": "4539689",
+        "home": "Olympique Beja",
+        "away": "Club Africain",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "70.0",
+        "odds": "1.30",
+        "matchCount": "10",
+        "matchLink": "4539689",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:07",
+        "patternScore": 68.34,
+        "patternText": "386.974/566.261",
+        "patternInfo": {
+            "m": 83,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 57
+    },
+    {
+        "date": "02.01.2027 13:00",
+        "league": "TUN1",
+        "matchCode": "4539689",
+        "home": "Olympique Beja",
+        "away": "Club Africain",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 2.5 Goals",
+        "ihtimal": "70.0",
+        "odds": "1.26",
+        "matchCount": "10",
+        "matchLink": "4539689",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:07",
+        "patternScore": 67.59,
+        "patternText": "354.812/524.975",
+        "patternInfo": {
+            "m": 77,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 87.5
+        },
+        "aiScore": 55
+    },
+    {
+        "date": "02.01.2027 13:00",
+        "league": "TUN1",
+        "matchCode": "4539689",
+        "home": "Olympique Beja",
+        "away": "Club Africain",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "80.0",
+        "odds": "1.35",
+        "matchCount": "10",
+        "matchLink": "4539689",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:07",
+        "patternScore": 68.28,
+        "patternText": "254.870/373.267",
+        "patternInfo": {
+            "m": 72,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 88.89
+        },
+        "aiScore": 58
+    },
+    {
+        "date": "02.01.2027 13:00",
+        "league": "İS1",
+        "matchCode": "4492435",
+        "home": "Rayo Vallecano",
+        "away": "Atletico Madrid",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (2:0) 1",
+        "ihtimal": "83.33333333333334",
+        "odds": "1.24",
+        "matchCount": "12",
+        "matchLink": "4492435",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/12",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:07",
+        "patternScore": 68.25,
+        "patternText": "235.911/345.633",
+        "patternInfo": {
+            "m": 77,
+            "s": 5,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 67
+    },
+    {
+        "date": "02.01.2027 13:00",
+        "league": "İS1",
+        "matchCode": "4492435",
+        "home": "Rayo Vallecano",
+        "away": "Atletico Madrid",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "75.0",
+        "odds": "1.07",
+        "matchCount": "12",
+        "matchLink": "4492435",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/12",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:07",
+        "patternScore": 68.96,
+        "patternText": "410.038/594.620",
+        "patternInfo": {
+            "m": 99,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 88.89
+        },
+        "aiScore": 82
+    },
+    {
+        "date": "02.01.2027 13:00",
+        "league": "İS1",
+        "matchCode": "4492435",
+        "home": "Rayo Vallecano",
+        "away": "Atletico Madrid",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "75.0",
+        "odds": "1.26",
+        "matchCount": "12",
+        "matchLink": "4492435",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "3/12",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:07",
+        "patternScore": 68.04,
+        "patternText": "391.840/575.933",
+        "patternInfo": {
+            "m": 93,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 90.48
+        },
+        "aiScore": 60
+    },
+    {
+        "date": "02.01.2027 14:00",
+        "league": "GALFAW",
+        "matchCode": "4508983",
+        "home": "Cardiff Dracon",
+        "away": "Caerphilly Athl",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "77.78",
+        "odds": "1.07",
+        "matchCount": "36",
+        "matchLink": "4508983",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "6/36",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:07",
+        "patternScore": 70.47,
+        "patternText": "482.322/684.466",
+        "patternInfo": {
+            "m": 98,
+            "s": 10,
+            "f": 7,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 92
+    },
+    {
+        "date": "02.01.2027 14:00",
+        "league": "GALFAW",
+        "matchCode": "4508983",
+        "home": "Cardiff Dracon",
+        "away": "Caerphilly Athl",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 1X",
+        "ihtimal": "83.33",
+        "odds": "1.10",
+        "matchCount": "36",
+        "matchLink": "4508983",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "6/36",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:07",
+        "patternScore": 70.52,
+        "patternText": "279.608/396.484",
+        "patternInfo": {
+            "m": 81,
+            "s": 13,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 95
+    },
+    {
+        "date": "02.01.2027 14:00",
+        "league": "İTA",
+        "matchCode": "4475205",
+        "home": "ACF Fiorentina",
+        "away": "SS Lazio",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "84.62",
+        "odds": "1.11",
+        "matchCount": "13",
+        "matchLink": "4475205",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "2/13",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:08",
+        "patternScore": 70.49,
+        "patternText": "358.104/507.993",
+        "patternInfo": {
+            "m": 89,
+            "s": 9,
+            "f": 3,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 96
+    },
+    {
+        "date": "02.01.2027 14:00",
+        "league": "İTA",
+        "matchCode": "4475205",
+        "home": "ACF Fiorentina",
+        "away": "SS Lazio",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (2:0) 1",
+        "ihtimal": "84.61538461538461",
+        "odds": "1.11",
+        "matchCount": "13",
+        "matchLink": "4475205",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "2/13",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:08",
+        "patternScore": 68.97,
+        "patternText": "264.831/384.004",
+        "patternInfo": {
+            "m": 77,
+            "s": 7,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 86
+    },
+    {
+        "date": "02.01.2027 14:00",
+        "league": "İTA",
+        "matchCode": "4475205",
+        "home": "ACF Fiorentina",
+        "away": "SS Lazio",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 12",
+        "ihtimal": "84.62",
+        "odds": "1.33",
+        "matchCount": "13",
+        "matchLink": "4475205",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "2/13",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:08",
+        "patternScore": 68.13,
+        "patternText": "250.505/367.682",
+        "patternInfo": {
+            "m": 80,
+            "s": 6,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 62
+    },
+    {
+        "date": "02.01.2027 14:00",
+        "league": "İTA",
+        "matchCode": "4475205",
+        "home": "ACF Fiorentina",
+        "away": "SS Lazio",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "84.62",
+        "odds": "1.11",
+        "matchCount": "13",
+        "matchLink": "4475205",
+        "status": "Pending",
+        "predictedScore": "1-0",
+        "predictedScoreText": "2/13",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:08",
+        "patternScore": 69.05,
+        "patternText": "289.844/419.739",
+        "patternInfo": {
+            "m": 85,
+            "s": 7,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 94
+    },
+    {
+        "date": "02.01.2027 14:30",
+        "league": "FAS2",
+        "matchCode": "4589862",
+        "home": "Chabab",
+        "away": "Olympique Dchei",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance X2",
+        "ihtimal": "76.92",
+        "odds": "1.10",
+        "matchCount": "13",
+        "matchLink": "4589862",
+        "status": "Pending",
+        "predictedScore": "0-0",
+        "predictedScoreText": "4/13",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:08",
+        "patternScore": 68.79,
+        "patternText": "415.084/603.375",
+        "patternInfo": {
+            "m": 75,
+            "s": 2,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 80
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İN1",
+        "matchCode": "4489506",
+        "home": "Stockport County",
+        "away": "Burton Albion",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (0:2) 2",
+        "ihtimal": "75.0",
+        "odds": "1.65",
+        "matchCount": "4",
+        "matchLink": "4489506",
+        "status": "Pending",
+        "predictedScore": "0-0",
+        "predictedScoreText": "2/4",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:08",
+        "patternScore": 65.3,
+        "patternText": "412.708/632.056",
+        "patternInfo": {
+            "m": 75,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 86.96
+        },
+        "aiScore": 52
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İN1",
+        "matchCode": "4489506",
+        "home": "Stockport County",
+        "away": "Burton Albion",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance X2",
+        "ihtimal": "75.0",
+        "odds": "1.71",
+        "matchCount": "4",
+        "matchLink": "4489506",
+        "status": "Pending",
+        "predictedScore": "0-0",
+        "predictedScoreText": "2/4",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:08",
+        "patternScore": 65.61,
+        "patternText": "430.511/656.216",
+        "patternInfo": {
+            "m": 70,
+            "s": 2,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 51
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İN1",
+        "matchCode": "4489506",
+        "home": "Stockport County",
+        "away": "Burton Albion",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Under 1.5",
+        "ihtimal": "75.0",
+        "odds": "1.37",
+        "matchCount": "4",
+        "matchLink": "4489506",
+        "status": "Pending",
+        "predictedScore": "0-0",
+        "predictedScoreText": "2/4",
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:08",
+        "patternScore": 65.16,
+        "patternText": "441.692/677.858",
+        "patternInfo": {
+            "m": 85,
+            "s": 3,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 55
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İN1",
+        "matchCode": "4489501",
+        "home": "Cambridge United",
+        "away": "Mansfield Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 1X",
+        "ihtimal": "86.21",
+        "odds": "1.15",
+        "matchCount": "29",
+        "matchLink": "4489501",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:09",
+        "patternScore": 69.74,
+        "patternText": "284.341/407.718",
+        "patternInfo": {
+            "m": 89,
+            "s": 5,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 82
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İN1",
+        "matchCode": "4489501",
+        "home": "Cambridge United",
+        "away": "Mansfield Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (1:0) 1",
+        "ihtimal": "86.20689655172413",
+        "odds": "1.13",
+        "matchCount": "29",
+        "matchLink": "4489501",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:09",
+        "patternScore": 69.3,
+        "patternText": "257.720/371.881",
+        "patternInfo": {
+            "m": 89,
+            "s": 3,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 78
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İN1",
+        "matchCode": "4489501",
+        "home": "Cambridge United",
+        "away": "Mansfield Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "82.76",
+        "odds": "1.09",
+        "matchCount": "29",
+        "matchLink": "4489501",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:09",
+        "patternScore": 70.03,
+        "patternText": "295.436/421.886",
+        "patternInfo": {
+            "m": 99,
+            "s": 8,
+            "f": 7,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 92
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İN1",
+        "matchCode": "4489501",
+        "home": "Cambridge United",
+        "away": "Mansfield Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 1X",
+        "ihtimal": "79.31",
+        "odds": "1.06",
+        "matchCount": "29",
+        "matchLink": "4489501",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:09",
+        "patternScore": 70.09,
+        "patternText": "431.165/615.163",
+        "patternInfo": {
+            "m": 105,
+            "s": 5,
+            "f": 0,
+            "e": 85,
+            "b": 92.31
+        },
+        "aiScore": 92
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İN1",
+        "matchCode": "4489501",
+        "home": "Cambridge United",
+        "away": "Mansfield Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "79.31",
+        "odds": "1.23",
+        "matchCount": "29",
+        "matchLink": "4489501",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 2,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:09",
+        "patternScore": 68.76,
+        "patternText": "395.830/575.682",
+        "patternInfo": {
+            "m": 97,
+            "s": 3,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 66
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İCON",
+        "matchCode": "4515680",
+        "home": "Scarborough At",
+        "away": "Chester",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance X2",
+        "ihtimal": "75.0",
+        "odds": "1.08",
+        "matchCount": "24",
+        "matchLink": "4515680",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "6/24",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:09",
+        "patternScore": 69.09,
+        "patternText": "410.179/593.720",
+        "patternInfo": {
+            "m": 93,
+            "s": 8,
+            "f": 0,
+            "e": 85,
+            "b": 91.3
+        },
+        "aiScore": 80
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İCON",
+        "matchCode": "4515680",
+        "home": "Scarborough At",
+        "away": "Chester",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "83.33",
+        "odds": "1.10",
+        "matchCount": "24",
+        "matchLink": "4515680",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "6/24",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:09",
+        "patternScore": 69.93,
+        "patternText": "284.616/406.999",
+        "patternInfo": {
+            "m": 99,
+            "s": 8,
+            "f": 4,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 88
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İCON",
+        "matchCode": "4515680",
+        "home": "Scarborough At",
+        "away": "Chester",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "70.83",
+        "odds": "1.15",
+        "matchCount": "24",
+        "matchLink": "4515680",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "6/24",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:09",
+        "patternScore": 68.92,
+        "patternText": "427.211/619.874",
+        "patternInfo": {
+            "m": 102,
+            "s": 6,
+            "f": 0,
+            "e": 85,
+            "b": 90.0
+        },
+        "aiScore": 68
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İNP",
+        "matchCode": "4481199",
+        "home": "Nottingham Forest",
+        "away": "Fulham",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "86.11",
+        "odds": "1.15",
+        "matchCount": "36",
+        "matchLink": "4481199",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "7/36",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:09",
+        "patternScore": 70.73,
+        "patternText": "332.066/469.502",
+        "patternInfo": {
+            "m": 101,
+            "s": 1,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 82
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İNP",
+        "matchCode": "4481199",
+        "home": "Nottingham Forest",
+        "away": "Fulham",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (0:2) 2",
+        "ihtimal": "72.22222222222221",
+        "odds": "1.11",
+        "matchCount": "36",
+        "matchLink": "4481199",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "7/36",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:09",
+        "patternScore": 69.19,
+        "patternText": "381.111/550.820",
+        "patternInfo": {
+            "m": 97,
+            "s": 2,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 68
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İNP",
+        "matchCode": "4481199",
+        "home": "Nottingham Forest",
+        "away": "Fulham",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (1:0) 1",
+        "ihtimal": "77.77777777777779",
+        "odds": "1.05",
+        "matchCount": "36",
+        "matchLink": "4481199",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "7/36",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:09",
+        "patternScore": 69.06,
+        "patternText": "373.708/541.144",
+        "patternInfo": {
+            "m": 90,
+            "s": 16,
+            "f": 8,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 95
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İNP",
+        "matchCode": "4481199",
+        "home": "Nottingham Forest",
+        "away": "Fulham",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "72.22",
+        "odds": "1.17",
+        "matchCount": "36",
+        "matchLink": "4481199",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "7/36",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:09",
+        "patternScore": 69.25,
+        "patternText": "395.295/570.817",
+        "patternInfo": {
+            "m": 100,
+            "s": 9,
+            "f": 4,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 72
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İNP",
+        "matchCode": "4481199",
+        "home": "Nottingham Forest",
+        "away": "Fulham",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "77.78",
+        "odds": "1.11",
+        "matchCount": "36",
+        "matchLink": "4481199",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "7/36",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:09",
+        "patternScore": 69.21,
+        "patternText": "414.190/598.492",
+        "patternInfo": {
+            "m": 98,
+            "s": 8,
+            "f": 3,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 92
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İNP",
+        "matchCode": "4481193",
+        "home": "Brentford",
+        "away": "Crystal Palace",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "73.91",
+        "odds": "1.07",
+        "matchCount": "23",
+        "matchLink": "4481193",
+        "status": "Pending",
+        "predictedScore": "2-0",
+        "predictedScoreText": "5/23",
+        "mbs": 1,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:10",
+        "patternScore": 70.26,
+        "patternText": "497.235/707.716",
+        "patternInfo": {
+            "m": 110,
+            "s": 5,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 84
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "KİRL1",
+        "matchCode": "4520132",
+        "home": "Annagh United",
+        "away": "Dundela",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 4.5 Goals",
+        "ihtimal": "83.33",
+        "odds": "1.16",
+        "matchCount": "30",
+        "matchLink": "4520132",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:10",
+        "patternScore": 69.45,
+        "patternText": "247.029/355.687",
+        "patternInfo": {
+            "m": 78,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 88.24
+        },
+        "aiScore": 77
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İNGNLP",
+        "matchCode": "4519303",
+        "home": "Hitchin Town",
+        "away": "Bishops Stortfo",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 1X",
+        "ihtimal": "71.43",
+        "odds": "1.10",
+        "matchCount": "56",
+        "matchLink": "4519303",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "7/56",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:11",
+        "patternScore": 69.55,
+        "patternText": "412.846/593.617",
+        "patternInfo": {
+            "m": 101,
+            "s": 4,
+            "f": 0,
+            "e": 85,
+            "b": 92.31
+        },
+        "aiScore": 72
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İNGNLP",
+        "matchCode": "4518842",
+        "home": "Gosport Boroug",
+        "away": "Sholing",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "74.29",
+        "odds": "1.10",
+        "matchCount": "35",
+        "matchLink": "4518842",
+        "status": "Pending",
+        "predictedScore": "0-2",
+        "predictedScoreText": "6/35",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:11",
+        "patternScore": 70.43,
+        "patternText": "495.141/703.005",
+        "patternInfo": {
+            "m": 108,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 85.37
+        },
+        "aiScore": 75
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İNGNLP",
+        "matchCode": "4518373",
+        "home": "St Albans",
+        "away": "Cheshunt",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Both Teams to Score - Yes",
+        "ihtimal": "75.0",
+        "odds": "1.37",
+        "matchCount": "8",
+        "matchLink": "4518373",
+        "status": "Pending",
+        "predictedScore": "3-0",
+        "predictedScoreText": "2/8",
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": 67.01,
+        "patternText": "389.030/580.548",
+        "patternInfo": {
+            "m": 93,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 85.71
+        },
+        "aiScore": 53
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İCON",
+        "matchCode": "4516227",
+        "home": "Braintree",
+        "away": "Ebbsfleet",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Both Teams to Score - Yes",
+        "ihtimal": "80.0",
+        "odds": "1.43",
+        "matchCount": "10",
+        "matchLink": "4516227",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:12",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 58
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İCON",
+        "matchCode": "4516227",
+        "home": "Braintree",
+        "away": "Ebbsfleet",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 1X",
+        "ihtimal": "80.0",
+        "odds": "1.45",
+        "matchCount": "10",
+        "matchLink": "4516227",
+        "status": "Pending",
+        "predictedScore": null,
+        "predictedScoreText": null,
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:12",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 57
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İBSL",
+        "matchCode": "4515140",
+        "home": "Sutton United",
+        "away": "Harrogate Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance X2",
+        "ihtimal": "77.61",
+        "odds": "1.11",
+        "matchCount": "67",
+        "matchLink": "4515140",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "11/67",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:12",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 98
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İBSL",
+        "matchCode": "4515140",
+        "home": "Sutton United",
+        "away": "Harrogate Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (0:1) 2",
+        "ihtimal": "77.61194029850746",
+        "odds": "1.09",
+        "matchCount": "67",
+        "matchLink": "4515140",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "11/67",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:12",
+        "patternScore": 68.81,
+        "patternText": "392.648/570.611",
+        "patternInfo": {
+            "m": 94,
+            "s": 0,
+            "f": 0,
+            "e": 85,
+            "b": 84.62
+        },
         "aiScore": 73
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İBSL",
+        "matchCode": "4515140",
+        "home": "Sutton United",
+        "away": "Harrogate Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (2:0) 1",
+        "ihtimal": "80.59701492537313",
+        "odds": "1.06",
+        "matchCount": "67",
+        "matchLink": "4515140",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "11/67",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:12",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 99
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İBSL",
+        "matchCode": "4515140",
+        "home": "Sutton United",
+        "away": "Harrogate Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "76.12",
+        "odds": "1.08",
+        "matchCount": "67",
+        "matchLink": "4515140",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "11/67",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:12",
+        "patternScore": 70.27,
+        "patternText": "299.143/425.718",
+        "patternInfo": {
+            "m": 102,
+            "s": 0,
+            "f": 0,
+            "e": 85,
+            "b": 83.33
+        },
+        "aiScore": 76
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İBSL",
+        "matchCode": "4515140",
+        "home": "Sutton United",
+        "away": "Harrogate Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "71.64",
+        "odds": "1.17",
+        "matchCount": "67",
+        "matchLink": "4515140",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "11/67",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:12",
+        "patternScore": 68.74,
+        "patternText": "413.331/601.286",
+        "patternInfo": {
+            "m": 100,
+            "s": 0,
+            "f": 0,
+            "e": 85,
+            "b": 84.62
+        },
+        "aiScore": 61
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İBSL",
+        "matchCode": "4515140",
+        "home": "Sutton United",
+        "away": "Harrogate Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance X2",
+        "ihtimal": "83.58",
+        "odds": "1.05",
+        "matchCount": "67",
+        "matchLink": "4515140",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "11/67",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:12",
+        "patternScore": 70.25,
+        "patternText": "283.417/403.446",
+        "patternInfo": {
+            "m": 95,
+            "s": 13,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 97
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İBSL",
+        "matchCode": "4515140",
+        "home": "Sutton United",
+        "away": "Harrogate Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "74.63",
+        "odds": "1.17",
+        "matchCount": "67",
+        "matchLink": "4515140",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "11/67",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:12",
+        "patternScore": 68.67,
+        "patternText": "399.161/581.293",
+        "patternInfo": {
+            "m": 100,
+            "s": 3,
+            "f": 0,
+            "e": 85,
+            "b": 91.67
+        },
+        "aiScore": 65
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İBSL",
+        "matchCode": "4515134",
+        "home": "Altrincham",
+        "away": "Yeovil Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 1X",
+        "ihtimal": "73.81",
+        "odds": "1.16",
+        "matchCount": "42",
+        "matchLink": "4515134",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/42",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:13",
+        "patternScore": 69.51,
+        "patternText": "481.970/693.333",
+        "patternInfo": {
+            "m": 87,
+            "s": 3,
+            "f": 1,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 73
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İBSL",
+        "matchCode": "4515134",
+        "home": "Altrincham",
+        "away": "Yeovil Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "71.43",
+        "odds": "1.09",
+        "matchCount": "42",
+        "matchLink": "4515134",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/42",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:13",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 97
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İBSL",
+        "matchCode": "4515134",
+        "home": "Altrincham",
+        "away": "Yeovil Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Handicap (1:0) 1",
+        "ihtimal": "73.80952380952381",
+        "odds": "1.16",
+        "matchCount": "42",
+        "matchLink": "4515134",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/42",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:13",
+        "patternScore": 69.24,
+        "patternText": "457.484/660.725",
+        "patternInfo": {
+            "m": 99,
+            "s": 1,
+            "f": 0,
+            "e": 85,
+            "b": 85.29
+        },
+        "aiScore": 64
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İBSL",
+        "matchCode": "4515134",
+        "home": "Altrincham",
+        "away": "Yeovil Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "71.43",
+        "odds": "1.29",
+        "matchCount": "42",
+        "matchLink": "4515134",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/42",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:13",
+        "patternScore": 68.89,
+        "patternText": "597.430/867.269",
+        "patternInfo": {
+            "m": 106,
+            "s": 0,
+            "f": 0,
+            "e": 85,
+            "b": 82.76
+        },
+        "aiScore": 56
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İBSL",
+        "matchCode": "4515134",
+        "home": "Altrincham",
+        "away": "Yeovil Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Double Chance 1X",
+        "ihtimal": "76.19",
+        "odds": "1.10",
+        "matchCount": "42",
+        "matchLink": "4515134",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/42",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:13",
+        "patternScore": 70.44,
+        "patternText": "520.770/739.325",
+        "patternInfo": {
+            "m": 120,
+            "s": 12,
+            "f": 5,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 84
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İBSL",
+        "matchCode": "4515134",
+        "home": "Altrincham",
+        "away": "Yeovil Town",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "73.81",
+        "odds": "1.11",
+        "matchCount": "42",
+        "matchLink": "4515134",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/42",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:13",
+        "patternScore": 69.24,
+        "patternText": "615.797/889.372",
+        "patternInfo": {
+            "m": 128,
+            "s": 8,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 80
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İKCL",
+        "matchCode": "4480397",
+        "home": "Raith Rovers",
+        "away": "Arbroath",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "83.67",
+        "odds": "1.15",
+        "matchCount": "49",
+        "matchLink": "4480397",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "10/49",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:14",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 99
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İKCL",
+        "matchCode": "4480397",
+        "home": "Raith Rovers",
+        "away": "Arbroath",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Under 1.5",
+        "ihtimal": "71.43",
+        "odds": "1.18",
+        "matchCount": "49",
+        "matchLink": "4480397",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "10/49",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:14",
+        "patternScore": 68.4,
+        "patternText": "379.232/554.431",
+        "patternInfo": {
+            "m": 89,
+            "s": 4,
+            "f": 0,
+            "e": 85,
+            "b": 92.31
+        },
+        "aiScore": 62
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İKCL",
+        "matchCode": "4480394",
+        "home": "Morton FC",
+        "away": "Livingston",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "76.92",
+        "odds": "1.05",
+        "matchCount": "13",
+        "matchLink": "4480394",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "3/13",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:14",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 100
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İKCL",
+        "matchCode": "4480394",
+        "home": "Morton FC",
+        "away": "Livingston",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Over 1.5 Goals",
+        "ihtimal": "76.92",
+        "odds": "1.07",
+        "matchCount": "13",
+        "matchLink": "4480394",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "3/13",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:14",
+        "patternScore": 69.42,
+        "patternText": "422.758/609.021",
+        "patternInfo": {
+            "m": 97,
+            "s": 9,
+            "f": 2,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 90
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İKCL",
+        "matchCode": "4480394",
+        "home": "Morton FC",
+        "away": "Livingston",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Under 3.5 Goals",
+        "ihtimal": "84.62",
+        "odds": "1.18",
+        "matchCount": "13",
+        "matchLink": "4480394",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "3/13",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:14",
+        "patternScore": 68.51,
+        "patternText": "409.720/598.017",
+        "patternInfo": {
+            "m": 99,
+            "s": 0,
+            "f": 0,
+            "e": 85,
+            "b": 84.21
+        },
+        "aiScore": 70
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İKCL",
+        "matchCode": "4480394",
+        "home": "Morton FC",
+        "away": "Livingston",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Over 0.5",
+        "ihtimal": "76.92",
+        "odds": "1.15",
+        "matchCount": "13",
+        "matchLink": "4480394",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "3/13",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:14",
+        "patternScore": 68.83,
+        "patternText": "421.981/613.038",
+        "patternInfo": {
+            "m": 101,
+            "s": 8,
+            "f": 3,
+            "e": 85,
+            "b": 100.0
+        },
+        "aiScore": 78
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İKCL",
+        "matchCode": "4480394",
+        "home": "Morton FC",
+        "away": "Livingston",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "1st Half Under 1.5",
+        "ihtimal": "76.92",
+        "odds": "1.27",
+        "matchCount": "13",
+        "matchLink": "4480394",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "3/13",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:14",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 75
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İNGNLP",
+        "matchCode": "4519771",
+        "home": "Workington",
+        "away": "Lancaster City",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance 12",
+        "ihtimal": "82.61",
+        "odds": "1.09",
+        "matchCount": "46",
+        "matchLink": "4519771",
+        "status": "Pending",
+        "predictedScore": "2-1",
+        "predictedScoreText": "7/46",
+        "mbs": 3,
+        "tahminUpdated": true,
+        "tahminUpdatedAt": "02.01.2027 10:14",
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 99
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İNGNLP",
+        "matchCode": "4519762",
+        "home": "Ashton United",
+        "away": "Curzon Ashton",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Double Chance X2",
+        "ihtimal": "75.86",
+        "odds": "1.05",
+        "matchCount": "29",
+        "matchLink": "4519762",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/29",
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 99
+    },
+    {
+        "date": "02.01.2027 15:00",
+        "league": "İNGNLP",
+        "matchCode": "4519762",
+        "home": "Ashton United",
+        "away": "Curzon Ashton",
+        "firstHalf": "-",
+        "finalScore": "-",
+        "prediction": "Both Teams to Score - Yes",
+        "ihtimal": "72.41",
+        "odds": "1.41",
+        "matchCount": "29",
+        "matchLink": "4519762",
+        "status": "Pending",
+        "predictedScore": "1-1",
+        "predictedScoreText": "8/29",
+        "mbs": 3,
+        "tahminUpdated": false,
+        "tahminUpdatedAt": null,
+        "patternScore": null,
+        "patternText": null,
+        "aiScore": 56
     }
 ]
